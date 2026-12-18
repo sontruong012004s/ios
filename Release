@@ -3,12 +3,12 @@ Label: Son Truong Rootless
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm64
+Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Personal rootless packages
 MD5Sum:
- b61aeceaa7c9a2c9a557f868b066bdf8 427 Packages
- 731679bf54fa8e00843d6ffbda4cdf3d 332 Packages.gz
+ f04e3fda7146c45e3a47e92373fe68fd 1225 Packages
+ 1dd04ac514cf9bdf687ab0303211c97d 683 Packages.gz
 SHA256:
- 8e587e56c4501e617cf51d93f6d18fbdc73b746bfd88026954db0cfd0f83a4b8 427 Packages
- 6bde50e8a7e1c1949e387b4ba39d0a7a27ed6cd328c2899d3c0616d47609cf45 332 Packages.gz
+ bb0b6ea354d883fe2debb8ba29fd00c7ce58786da5a61e7e67ef0bca59b34104 1225 Packages
+ 4d02f30d7f59ebced32745c210152baa802510d42284ff0d7e5e5eee57a8568c 683 Packages.gz

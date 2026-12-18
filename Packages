@@ -1,3 +1,21 @@
+Package: com.foxfort.vizage
+Name: Vizage
+Description: Unlock your device with your face
+Maintainer: FoxfortMobile
+Author: FoxfortMobile
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.1), preferenceloader, com.foxfort.foxforttools (>= 1.4.8)
+Conflicts: me.krit.lockdown, org.mr.lockdown, com.hackyouriphone.lockdown, com.wxhbts.lockdown, com.trappledestek.lockdown, net.cadoth.fakepass, com.foxfort.checkl0ck
+Icon: file:///Library/PreferenceBundles/vizagesettings.bundle/icon@3x.png
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Installed-Size: 36568
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: ./com.foxfort.vizage_1.0.2_iphoneos-arm64e.deb
+Size: 35091960
+MD5sum: 69a39d08392747e5898b699c3b474b00
+SHA256: 05ca161e93c894fb6d86151fa87055bbc768206a6b7f10cae03567270514cda2
+
 Package: com.trieudz.ioscontrol
 Name: Sơn
 Description: Sơn - iPhone automation with Lua app management
