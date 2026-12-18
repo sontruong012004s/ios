@@ -31,3 +31,18 @@ Size: 15385914
 MD5sum: 5ace754a7460eea8f5f94bbec32ba981
 SHA256: 331f6f7580ca44ce6682b064a256c2dd5ff3ade0daeac656b84bbc8cea958d3f
 
+Package: com.yourepo.desn.vcamiosrootless
+Architecture: iphoneos-arm64e
+Name: VCAM iOS (Rootless)
+Version: 1.0.2
+Description: VCAM4iOS- Cách dùng:Nhấn nhanh cộng trừ (nút âm lượng + -, Volumn + -)
+Author: trizau <vcam@gmail.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Maintainer: Vcam iOS <vcam@gmail.com>
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: ./vcam.deb
+Size: 70086
+MD5sum: fbd7f911039230a2b9f5d4739dbea05a
+SHA256: a228c88753b43b2eb62d110dcf2fb85a68da1715573610df3821ae11691bf911
+
