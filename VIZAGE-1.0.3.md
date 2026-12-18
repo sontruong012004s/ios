@@ -2,7 +2,7 @@
 
 [Tải gói rootless 1.0.3](com.foxfort.vizage_1.0.3_iphoneos-arm64.deb)
 
-**Đây là bản sửa cục bộ thử nghiệm, không phải bản phát hành chính thức của FoxfortMobile. Chưa kiểm thử cài đặt hoặc chạy trên iPhone.** Bản 1.0.2 trong chỉ mục Sileo được giữ nguyên; 1.0.3 là gói tải riêng.
+**Đây là bản sửa cục bộ thử nghiệm, không phải bản phát hành chính thức của FoxfortMobile. Chưa kiểm thử cài đặt hoặc chạy trên iPhone.** Bản 1.0.3 đã được đưa vào chỉ mục Sileo theo yêu cầu. Các gói 1.0.2 cũ vẫn được giữ trên GitHub để tải lại.
 
 ## Bằng chứng và phạm vi sửa
 
