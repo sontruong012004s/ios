@@ -1,0 +1,15 @@
+Package: com.trieudz.ioscontrol
+Name: Sơn
+Description: Sơn - iPhone automation with Lua app management
+Maintainer: trieudz
+Author: trieudz
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.7.7-3
+Installed-Size: 25272
+Filename: ./ioscontrol.deb
+Size: 15385914
+MD5sum: 5ace754a7460eea8f5f94bbec32ba981
+SHA256: 331f6f7580ca44ce6682b064a256c2dd5ff3ade0daeac656b84bbc8cea958d3f
+
