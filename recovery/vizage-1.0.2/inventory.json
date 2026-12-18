@@ -1,0 +1,598 @@
+{
+  "source": "ios-repo\\com.foxfort.vizage_1.0.2_iphoneos-arm64.deb",
+  "sha256": "109976b3f51a0fba1091a7c072225ebc62a7f4d0b2631d15baad09be7426576a",
+  "files": [
+    {
+      "path": "control/control",
+      "size": 573,
+      "sha256": "5b31c8b30eeb56ad36c4f7a043554ab7440a09037ce46d2c7669b8d3b2649a8e"
+    },
+    {
+      "path": "payload/var/jb/Library/MobileSubstrate/DynamicLibraries/vizage.dylib",
+      "size": 15588880,
+      "sha256": "f3d1d3c0bbaf72ce3a1b4f4036ed9b580272725350ebf89bdbd397421d749f0a",
+      "fat_architectures": [
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x0",
+          "offset": 16384,
+          "size": 7736960
+        },
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x80000002",
+          "offset": 7766016,
+          "size": 7822864
+        }
+      ]
+    },
+    {
+      "path": "payload/var/jb/Library/MobileSubstrate/DynamicLibraries/vizage.plist",
+      "size": 143,
+      "sha256": "d1083aa090aa0d0d300cf432050092c3f76e42fe67530865443977eeef1df1ad"
+    },
+    {
+      "path": "payload/var/jb/Library/MobileSubstrate/DynamicLibraries/vizage_managed_conf.dylib",
+      "size": 167744,
+      "sha256": "92d1febd7634bf1c2b76d913a992f53d6ee785fdabe0eb665cc1ceb46ccdc0d7",
+      "fat_architectures": [
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x0",
+          "offset": 16384,
+          "size": 69504
+        },
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x80000002",
+          "offset": 98304,
+          "size": 69440
+        }
+      ]
+    },
+    {
+      "path": "payload/var/jb/Library/MobileSubstrate/DynamicLibraries/vizage_managed_conf.plist",
+      "size": 102,
+      "sha256": "ec9fd8bf8369597f1397f0888b7d95ad4058c1ca3309671ee76a313c67289ee6"
+    },
+    {
+      "path": "payload/var/jb/Library/MobileSubstrate/DynamicLibraries/vizage_mediaserverd.dylib",
+      "size": 165936,
+      "sha256": "47fed4f2f567d26f7ec52d0aebeca9085c37727027936ff6580016eb5dd4496c",
+      "fat_architectures": [
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x0",
+          "offset": 16384,
+          "size": 67632
+        },
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x80000002",
+          "offset": 98304,
+          "size": 67632
+        }
+      ]
+    },
+    {
+      "path": "payload/var/jb/Library/MobileSubstrate/DynamicLibraries/vizage_mediaserverd.plist",
+      "size": 86,
+      "sha256": "a4e9e95e43b1b1f1306214f5c8c1e1c0ee8f76a9f52bb748715573b243902d34"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/Info.plist",
+      "size": 407,
+      "sha256": "7d9e7aa6efa209cc4e8d4e6c8b7bbd7ce775aebe6db6b74c7f6baa5387de4c96"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/Root.plist",
+      "size": 1255,
+      "sha256": "dfada1c46e5f509c3a26b597e046bbf0ae79f2a3737f03c1b2194091d2a0d27a"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/amaonite@2x.png",
+      "size": 4741,
+      "sha256": "312f15d36ee32328a3292d29d8c67380de0b267df76c949d6aac1dcd36894d49"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/amaonite@3x.png",
+      "size": 2634,
+      "sha256": "6a8797711ca63b5e58cf4c2d236586e72c536713bccef71f3bbcaba803eb0ce4"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/aperturize@2x.png",
+      "size": 13536,
+      "sha256": "f942d13bf708db8322ae2959a938005f0e756255ef6c250dde28549836f6e3f1"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/aperturize@3x.png",
+      "size": 18313,
+      "sha256": "4fa3a9fb7fdaed9a8eb9b52c293b15e1989416158d4dcb755a40e6b84b15e781"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/backtrix@2x.png",
+      "size": 5729,
+      "sha256": "8d17a6378638a4d83411defd1ae9045f1a8dceb958587ebd79a358ee54f7c5af"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/backtrix@3x.png",
+      "size": 6453,
+      "sha256": "c4172fe65b5ed94c08be2e4451a6c1af60bd1b9a7e048d05e546ce377b3e6b92"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/camcontrolsx@2x.png",
+      "size": 10520,
+      "sha256": "bdcf19e8588695be404e93bcf1c2bbe9bb5e8385daa8eb6b2f91f8fdef12ffac"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/camcontrolsx@3x.png",
+      "size": 11577,
+      "sha256": "985e42edd35c9a42afeddee6006a32d093f7f43764f45d452232b7d3581d5f40"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/checkl0ck@2x.png",
+      "size": 3025,
+      "sha256": "8ec29304ff61cabb91273a8505bae62d4f03726f23f8c63a4f03fa4feb97fcca"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/checkl0ck@3x.png",
+      "size": 5159,
+      "sha256": "d69ab54770c7dcb3605fd308caf2e686fa094428a23e6ff9c7601e064d12e0af"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/custom_colors.plist",
+      "size": 627,
+      "sha256": "572c16e95ba2b4872e0ee3c167646cc5b3faa5f9c1dcf0587d8752838acf1887"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/darkadmin@2x.png",
+      "size": 33202,
+      "sha256": "8c15dabfe6ca76549d4d7131efc6dc5bcd93aa50718a0785818c4a2f4b2d3701"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/darkadmin@3x.png",
+      "size": 26970,
+      "sha256": "48c3d14f735c0a038d0a13a3332978caa61ebf3365e6de661e6a44c3ebfc525d"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/darkgmaps@2x.png",
+      "size": 9659,
+      "sha256": "ba6e0588254456020e2de50ef7bb7c50b0d25c7fe29de90b69d0bede2e2c9d20"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/darkgmaps@3x.png",
+      "size": 13190,
+      "sha256": "8f765cb51bb0084ffefb0556365571d96edd241251d74ddde27ade2aa3862582"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/darksounds@2x.png",
+      "size": 7026,
+      "sha256": "0ebde66fa18558c762d9de8ae5179ee74b7487e3c112db0c9bee22ab1b0e9c81"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/darksounds@3x.png",
+      "size": 9241,
+      "sha256": "610722bf22a781cd9042e631041bdaaea3ab4f74502dfb8cde2d5edb3c7056f2"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/deluminator@2x.png",
+      "size": 11264,
+      "sha256": "e9a015a064de4995ed221a8a629668774ce53a123a6b78bc5616a58661f67f3a"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/dimage@2x.png",
+      "size": 5170,
+      "sha256": "1d5f0454b32afa12ce3b64192bdc8a9e731f4044ff18535ca7277c48f7b29e7c"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/dimage@3x.png",
+      "size": 4610,
+      "sha256": "12ec42326bfb286ceb322f68d3c2c8b3cbde4d2394a4ce4050480d3c202a97e9"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/email@2x.png",
+      "size": 8752,
+      "sha256": "93cdf5692ff0288517ab225223f54b7a9a37ae73a54ad7a90860225a1fd90460"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/email@3x.png",
+      "size": 8897,
+      "sha256": "eb47c22e88cbdf11592ccf41e178341fd3d75856540d3407aa36f60568a4cb69"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/exiwall@2x.png",
+      "size": 5109,
+      "sha256": "be6288066c8f29f267ee47780e7892a4b1799e87289466bf7f343ca4a218f811"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/exiwall@3x.png",
+      "size": 9399,
+      "sha256": "a32d547bdeb65134bad7148101f4389913dcc8cdf6f383f4767b9c6a6c39367e"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/fbdarkmode@2x.png",
+      "size": 32547,
+      "sha256": "dc27aae1d68ff71a77b3e9020c332d8ddfd09e590877b88b66e8b8e347d57980"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/fbdarkmode@3x.png",
+      "size": 25699,
+      "sha256": "1518c53e58eddf2dc192f7fd3e26d31c9069b79b6c4ddb4563f18e3209ac6061"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/gmail@2x.png",
+      "size": 1560,
+      "sha256": "96b455342be99f3a4afa887714ea643d68ec6ef2dd7ac9287fe36ac6e52bc323"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/gmail@3x.png",
+      "size": 2827,
+      "sha256": "52f4b37ae4a2015b950755fcc5627730dcdc96a2cd0b3eb6d68678fa63d35100"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/icon-glyph.png",
+      "size": 16112,
+      "sha256": "b5d7432622d3637fabee0339af276a5c812a06cf6d6b202654703f2281cc5778"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/icon@2x.png",
+      "size": 5335,
+      "sha256": "c122b923c9d656fd4e9d74c51ebc261832a57e43548dd7ac258cd973840b9daa"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/icon@3x.png",
+      "size": 7880,
+      "sha256": "95ded2cc020ebd5204853d2a910dc78c3cfa6c062a4bac9bc8a5993718eb51c9"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/icons_sprite.png",
+      "size": 16686,
+      "sha256": "053bf81e3344878f4fd7ace3c2e6832ed06fb9519dc34a41c3a782faa2a64eaf"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/lumi@2x.png",
+      "size": 4804,
+      "sha256": "44a4fea3a65a7c06e03eb5b31ed38f730e3cfb8f519ab4d9334236a343220ad7"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/lumi@3x.png",
+      "size": 7441,
+      "sha256": "a6444ff24093b621c6ef1b4d1f885ba30203cf252b0b2ecad35e518e12ed273d"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/messenger@2x.png",
+      "size": 6757,
+      "sha256": "7970027418afa0541491ae0e3f66e1f9c1f653c52f97a1043bc9c21a24f1fc06"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/messenger@3x.png",
+      "size": 8712,
+      "sha256": "03ba8e84d2bc8241113ed55d579d872a5a699925138638f1e5dd804724246eec"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/models/det1.bin",
+      "size": 26548,
+      "sha256": "8dedfdc5e37378d23131a6cb91d1e0a446ecb7751e2d3eadd5f086fdf18b5cec"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/models/det1.param",
+      "size": 943,
+      "sha256": "a9338e207dbbaa7ad56625492b551aeb4ecaf10ac279d098b02f17b0a62b1e0b"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/models/det2.bin",
+      "size": 400736,
+      "sha256": "15a3f7df9dc7cc1ec0976fad36ef58128bf1b5de8c2abfb42ae722e803dbd842"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/models/det2.param",
+      "size": 1122,
+      "sha256": "e9f614c923b3fede02c236be0246465e83a34b37ceed0bc2bcb6bfda32461d25"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/models/det3.bin",
+      "size": 1556192,
+      "sha256": "93fd2eb8f470ddaaa9733e5fe1322bddb1a38407b90bdec1cd380885c1525962"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/models/det3.param",
+      "size": 1522,
+      "sha256": "b7fe7677d4840677aa0ea5690c7018630cc8d4a661be95290fe26814920bfad4"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/models/ncnn.bin",
+      "size": 4091592,
+      "sha256": "9638dcfee63785b87a5ab0b0ed9f9dffe93e4b3718e5ea1b537dd5243a661b87"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/models/ncnn.param",
+      "size": 20288,
+      "sha256": "dfea20c1a5c2adef2126296f42771ecf33bfa9a50cbe0f7ca8864c7bd1a4bbeb"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/my_tweaks.plist",
+      "size": 1312,
+      "sha256": "da31d7b778d3ee3a98e789b2861ae31c2e18d50b265b792a0f324d34d0180050"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/netfence@2x.png",
+      "size": 7315,
+      "sha256": "030c8a43d30fa8889a9167e458f040c5f64b849d3846daa18bbdfaf43aa04247"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/netfence@3x.png",
+      "size": 11311,
+      "sha256": "854eafac28df17183f372a3d91a3316353df169503ddea141bac3e6984759ff8"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/nightmaps@2x.png",
+      "size": 12401,
+      "sha256": "06c43653a60f011525a5e6e116532280a65c77732197955e9655aa0342da7378"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/nightmaps@3x.png",
+      "size": 14305,
+      "sha256": "0862a8e9e5b652fd27d99fb32c1e21c9abed8430779be3481ae0fbd15649e03d"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/paypal@2x.png",
+      "size": 4702,
+      "sha256": "8e4daf6b0b01e585b7a1eca2a70658e1378e2812ce18309749f222408be94a95"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/paypal@3x.png",
+      "size": 7845,
+      "sha256": "d012c20596212f9e4269df899c01ddb5e7995c1a33c11b829b22f8bd6d2e509a"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/picarize@2x.png",
+      "size": 5485,
+      "sha256": "a86e5070a337374e60d4c218fd3cde7999020ed09e2a80346ccf2fff72c43191"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/picarize@3x.png",
+      "size": 9642,
+      "sha256": "2ccf5191c3701c359f34b30add04ea9b3fdf8ba667febbeb959ae1179bb62df8"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/portraitxi@2x.png",
+      "size": 9420,
+      "sha256": "cf1c4cf23312554b6c80ad41644b4080352066c627fd96e1417c5901327e74d9"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/portraitxi@3x.png",
+      "size": 4549,
+      "sha256": "f52df480720b86f56f5a0e8739967500a563532c51df2a5a955e20aaf9e929c7"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/translomatic@2x.png",
+      "size": 13493,
+      "sha256": "e4ded9877c25b7b038be996ab52942df531499bb92f92fdcfe3625370a5734e4"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/translomatic@3x.png",
+      "size": 17140,
+      "sha256": "cff788b7f18a934b6d7b0256a2a1cabec6584653c0fe7a44d56fc009fe784235"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/tweak@2x.png",
+      "size": 3140,
+      "sha256": "66f94021bef6864ebe82bd4377fb6946c806755964f26951353335a5fbb6af55"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/tweak@3x.png",
+      "size": 3158,
+      "sha256": "9fb52938a608e2b9cbf5cde659a8755fceee3a25941dbb74c56097260fdd717a"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/twitter@2x.png",
+      "size": 8738,
+      "sha256": "601de0edf9abc1f5dcaeeac4f1cf9f534a3435f88b7e7f016be9d5936fdc9336"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/twitter@3x.png",
+      "size": 8882,
+      "sha256": "e619748558137a031f07540e2bfe56755bcb15204ed0547b1f990d2717974ec4"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/vizage@2x.png",
+      "size": 5335,
+      "sha256": "c122b923c9d656fd4e9d74c51ebc261832a57e43548dd7ac258cd973840b9daa"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/vizage@3x.png",
+      "size": 7880,
+      "sha256": "95ded2cc020ebd5204853d2a910dc78c3cfa6c062a4bac9bc8a5993718eb51c9"
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/vizagesettings",
+      "size": 14708256,
+      "sha256": "92a83f5da110fd169bffa8252c4bf1db9c6f42bb25dd90cb50faa8cb403408a2",
+      "fat_architectures": [
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x0",
+          "offset": 16384,
+          "size": 7299088
+        },
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x80000002",
+          "offset": 7323648,
+          "size": 7384608
+        }
+      ]
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceLoader/Preferences/vizagesettings.plist",
+      "size": 187,
+      "sha256": "eebf884df96b057166a7ad5eb494f21a36fac4a587f0e14281a6963c4dbb6767"
+    },
+    {
+      "path": "payload/var/jb/Library/libSandy/vizage_profile.plist",
+      "size": 389,
+      "sha256": "d593a4d4f5f394cb101c151e3be2f2ff27cdbe42a559649ac66a318596568365"
+    }
+  ],
+  "binaries": [
+    {
+      "path": "payload/var/jb/Library/MobileSubstrate/DynamicLibraries/vizage.dylib",
+      "size": 15588880,
+      "sha256": "f3d1d3c0bbaf72ce3a1b4f4036ed9b580272725350ebf89bdbd397421d749f0a",
+      "fat_architectures": [
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x0",
+          "offset": 16384,
+          "size": 7736960
+        },
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x80000002",
+          "offset": 7766016,
+          "size": 7822864
+        }
+      ],
+      "cpu_type": "0x100000c",
+      "cpu_subtype": "0x0",
+      "file_type": 6,
+      "load_commands": 43,
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/System/Library/Frameworks/UIKit.framework/UIKit",
+        "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+        "/System/Library/Frameworks/CoreVideo.framework/CoreVideo",
+        "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+        "/System/Library/Frameworks/CoreImage.framework/CoreImage",
+        "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+        "/System/Library/Frameworks/AVFoundation.framework/AVFoundation",
+        "/System/Library/Frameworks/CoreML.framework/CoreML",
+        "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+        "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+        "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication",
+        "/System/Library/Frameworks/Security.framework/Security",
+        "@rpath/libfoxfortutils.dylib",
+        "@rpath/libsandy.dylib",
+        "/usr/lib/libMobileGestalt.dylib",
+        "/System/Library/PrivateFrameworks/SpringBoardUIServices.framework/SpringBoardUIServices",
+        "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+        "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+        "/usr/lib/libc++.1.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/Vision.framework/Vision"
+      ],
+      "printable_strings": 13981
+    },
+    {
+      "path": "payload/var/jb/Library/MobileSubstrate/DynamicLibraries/vizage_managed_conf.dylib",
+      "size": 167744,
+      "sha256": "92d1febd7634bf1c2b76d913a992f53d6ee785fdabe0eb665cc1ceb46ccdc0d7",
+      "fat_architectures": [
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x0",
+          "offset": 16384,
+          "size": 69504
+        },
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x80000002",
+          "offset": 98304,
+          "size": 69440
+        }
+      ],
+      "cpu_type": "0x100000c",
+      "cpu_subtype": "0x0",
+      "file_type": 6,
+      "load_commands": 23,
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+        "/usr/lib/libc++.1.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "printable_strings": 207
+    },
+    {
+      "path": "payload/var/jb/Library/MobileSubstrate/DynamicLibraries/vizage_mediaserverd.dylib",
+      "size": 165936,
+      "sha256": "47fed4f2f567d26f7ec52d0aebeca9085c37727027936ff6580016eb5dd4496c",
+      "fat_architectures": [
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x0",
+          "offset": 16384,
+          "size": 67632
+        },
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x80000002",
+          "offset": 98304,
+          "size": 67632
+        }
+      ],
+      "cpu_type": "0x100000c",
+      "cpu_subtype": "0x0",
+      "file_type": 6,
+      "load_commands": 23,
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+        "/usr/lib/libc++.1.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "printable_strings": 56
+    },
+    {
+      "path": "payload/var/jb/Library/PreferenceBundles/vizagesettings.bundle/vizagesettings",
+      "size": 14708256,
+      "sha256": "92a83f5da110fd169bffa8252c4bf1db9c6f42bb25dd90cb50faa8cb403408a2",
+      "fat_architectures": [
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x0",
+          "offset": 16384,
+          "size": 7299088
+        },
+        {
+          "cpu_type": "0x100000c",
+          "cpu_subtype": "0x80000002",
+          "offset": 7323648,
+          "size": 7384608
+        }
+      ],
+      "cpu_type": "0x100000c",
+      "cpu_subtype": "0x0",
+      "file_type": 6,
+      "load_commands": 36,
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/System/Library/Frameworks/UIKit.framework/UIKit",
+        "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+        "/System/Library/Frameworks/CoreVideo.framework/CoreVideo",
+        "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+        "/System/Library/Frameworks/CoreImage.framework/CoreImage",
+        "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+        "/System/Library/Frameworks/AVFoundation.framework/AVFoundation",
+        "/System/Library/Frameworks/CoreML.framework/CoreML",
+        "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+        "/usr/lib/libMobileGestalt.dylib",
+        "@rpath/libfoxfortutils.dylib",
+        "/System/Library/PrivateFrameworks/Preferences.framework/Preferences",
+        "/usr/lib/libc++.1.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/Vision.framework/Vision"
+      ],
+      "printable_strings": 13329
+    }
+  ]
+}

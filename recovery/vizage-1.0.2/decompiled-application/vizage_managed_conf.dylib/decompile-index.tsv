@@ -1,0 +1,27 @@
+address	name	status	error
+00006964	sharedInstance	ok	
+000069bc	isNativePasscodeSet	ok	
+000069dc	isPasscodeSet	ok	
+00006a18	getPasscode	ok	
+00006a90	isPasscodeNumeric:	ok	
+00006ae0	setPasscode:	ok	
+00006b74	changePasscodeFrom:to:outError:	ok	
+00006b90	doesPasscodeMatch:	ok	
+00006bb8	encryptData:key:iv:	ok	
+00006cec	decryptData:key:iv:	ok	
+00006e20	sharedInstance	ok	
+00006e78	isTweak	ok	
+00006ea8	prefsPath	ok	
+00006eec	getPrefs	ok	
+00006f30	setPrefsObject:forKey:	ok	
+00006f9c	removePrefsObjectForKey:	ok	
+00006ff0	prefsObjectForKey:	ok	
+00007020	savePrefs:	ok	
+000064ec	FUN_000064ec	ok	
+00006758	FUN_00006758	ok	
+00006768	FUN_00006768	ok	
+00006770	FUN_00006770	ok	
+00006778	FUN_00006778	ok	
+00006804	FUN_00006804	ok	
+00006848	FUN_00006848	ok	
+00006874	FUN_00006874	ok	

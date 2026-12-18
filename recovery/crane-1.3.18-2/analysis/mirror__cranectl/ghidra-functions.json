@@ -1,0 +1,310 @@
+[
+  {
+    "address": "100004000", 
+    "signature": "undefined _printUsage(void)", 
+    "external": false, 
+    "name": "_printUsage", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "10000401c", 
+    "signature": "undefined _resolveContainer(void)", 
+    "external": false, 
+    "name": "_resolveContainer", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004204", 
+    "signature": "undefined entry(void)", 
+    "external": false, 
+    "name": "entry", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004808", 
+    "signature": "noreturn undefined ___stack_chk_fail(void)", 
+    "external": false, 
+    "name": "___stack_chk_fail", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004814", 
+    "signature": "noreturn void _exit(int param_1)", 
+    "external": false, 
+    "name": "_exit", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004820", 
+    "signature": "undefined _objc_autoreleasePoolPop(void)", 
+    "external": false, 
+    "name": "_objc_autoreleasePoolPop", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "10000482c", 
+    "signature": "undefined _objc_autoreleasePoolPush(void)", 
+    "external": false, 
+    "name": "_objc_autoreleasePoolPush", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004838", 
+    "signature": "undefined _objc_autoreleaseReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_autoreleaseReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004844", 
+    "signature": "undefined _objc_enumerationMutation(void)", 
+    "external": false, 
+    "name": "_objc_enumerationMutation", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004850", 
+    "signature": "undefined _objc_release(void)", 
+    "external": false, 
+    "name": "_objc_release", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "10000485c", 
+    "signature": "undefined _objc_retain(void)", 
+    "external": false, 
+    "name": "_objc_retain", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004868", 
+    "signature": "undefined _objc_retainAutorelease(void)", 
+    "external": false, 
+    "name": "_objc_retainAutorelease", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004874", 
+    "signature": "undefined _objc_retainAutoreleasedReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_retainAutoreleasedReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004880", 
+    "signature": "int _printf(char * param_1, ...)", 
+    "external": false, 
+    "name": "_printf", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "10000488c", 
+    "signature": "int _puts(char * param_1)", 
+    "external": false, 
+    "name": "_puts", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004898", 
+    "signature": "int _strcmp(char * param_1, char * param_2)", 
+    "external": false, 
+    "name": "_strcmp", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000048c0", 
+    "signature": "undefined FUN_1000048c0(void)", 
+    "external": false, 
+    "name": "FUN_1000048c0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "1000048e0", 
+    "signature": "undefined FUN_1000048e0(void)", 
+    "external": false, 
+    "name": "FUN_1000048e0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004900", 
+    "signature": "undefined FUN_100004900(void)", 
+    "external": false, 
+    "name": "FUN_100004900", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004920", 
+    "signature": "undefined FUN_100004920(void)", 
+    "external": false, 
+    "name": "FUN_100004920", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004940", 
+    "signature": "undefined FUN_100004940(void)", 
+    "external": false, 
+    "name": "FUN_100004940", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004960", 
+    "signature": "undefined FUN_100004960(void)", 
+    "external": false, 
+    "name": "FUN_100004960", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004980", 
+    "signature": "undefined FUN_100004980(void)", 
+    "external": false, 
+    "name": "FUN_100004980", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "1000049a0", 
+    "signature": "undefined FUN_1000049a0(void)", 
+    "external": false, 
+    "name": "FUN_1000049a0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "1000049c0", 
+    "signature": "undefined FUN_1000049c0(void)", 
+    "external": false, 
+    "name": "FUN_1000049c0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "1000049e0", 
+    "signature": "undefined FUN_1000049e0(void)", 
+    "external": false, 
+    "name": "FUN_1000049e0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004a00", 
+    "signature": "undefined FUN_100004a00(void)", 
+    "external": false, 
+    "name": "FUN_100004a00", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004a20", 
+    "signature": "undefined FUN_100004a20(void)", 
+    "external": false, 
+    "name": "FUN_100004a20", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004a40", 
+    "signature": "undefined FUN_100004a40(void)", 
+    "external": false, 
+    "name": "FUN_100004a40", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004a60", 
+    "signature": "undefined FUN_100004a60(void)", 
+    "external": false, 
+    "name": "FUN_100004a60", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100014018", 
+    "signature": "noreturn undefined ___stack_chk_fail(void)", 
+    "external": false, 
+    "name": "___stack_chk_fail", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014028", 
+    "signature": "noreturn void _exit(int param_1)", 
+    "external": false, 
+    "name": "_exit", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014030", 
+    "signature": "undefined _objc_autoreleasePoolPop(void)", 
+    "external": false, 
+    "name": "_objc_autoreleasePoolPop", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014038", 
+    "signature": "undefined _objc_autoreleasePoolPush(void)", 
+    "external": false, 
+    "name": "_objc_autoreleasePoolPush", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014040", 
+    "signature": "undefined _objc_autoreleaseReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_autoreleaseReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014048", 
+    "signature": "undefined _objc_enumerationMutation(void)", 
+    "external": false, 
+    "name": "_objc_enumerationMutation", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014050", 
+    "signature": "undefined _objc_msgSend(void)", 
+    "external": false, 
+    "name": "_objc_msgSend", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014058", 
+    "signature": "undefined _objc_release(void)", 
+    "external": false, 
+    "name": "_objc_release", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014060", 
+    "signature": "undefined _objc_retain(void)", 
+    "external": false, 
+    "name": "_objc_retain", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014068", 
+    "signature": "undefined _objc_retainAutorelease(void)", 
+    "external": false, 
+    "name": "_objc_retainAutorelease", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014070", 
+    "signature": "undefined _objc_retainAutoreleasedReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_retainAutoreleasedReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014078", 
+    "signature": "int _printf(char * param_1, ...)", 
+    "external": false, 
+    "name": "_printf", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014080", 
+    "signature": "int _puts(char * param_1)", 
+    "external": false, 
+    "name": "_puts", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014088", 
+    "signature": "int _strcmp(char * param_1, char * param_2)", 
+    "external": false, 
+    "name": "_strcmp", 
+    "namespace": "<EXTERNAL>"
+  }
+]

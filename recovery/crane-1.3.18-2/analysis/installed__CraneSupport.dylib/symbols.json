@@ -1,0 +1,2562 @@
+[
+  {
+    "name": "radr://5614542",
+    "address": "0x5614542",
+    "type": 60
+  },
+  {
+    "name": "_ACDManagedObjectModel",
+    "address": "0x24e30",
+    "type": 15
+  },
+  {
+    "name": "_APSBundleIdentifier",
+    "address": "0x24e38",
+    "type": 15
+  },
+  {
+    "name": "_APSCopyHashForString",
+    "address": "0x24df8",
+    "type": 15
+  },
+  {
+    "name": "_APSCopyHashForString_reimpl",
+    "address": "0x663c",
+    "type": 15
+  },
+  {
+    "name": "_APSCopyStringRepresentationOfData",
+    "address": "0x24e00",
+    "type": 15
+  },
+  {
+    "name": "_APSCopyStringRepresentationOfData_reimpl",
+    "address": "0x66ec",
+    "type": 15
+  },
+  {
+    "name": "_CRBundle",
+    "address": "0x24e28",
+    "type": 15
+  },
+  {
+    "name": "_CRObjHasIvar",
+    "address": "0x51d8",
+    "type": 15
+  },
+  {
+    "name": "_HCHookFunctions",
+    "address": "0x103a0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_ClientContainerCache",
+    "address": "0x24998",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_ClientContainerCache._activeContainerCache",
+    "address": "0x2498c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_ClientContainerCache._activeContainerCacheQueue",
+    "address": "0x24990",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_ClientContainerCache._daemonCenter",
+    "address": "0x24988",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_ClientContainerCache",
+    "address": "0x249c0",
+    "type": 15
+  },
+  {
+    "name": "__SecItemAdd",
+    "address": "0x24e78",
+    "type": 15
+  },
+  {
+    "name": "__SecItemAdd_hook",
+    "address": "0xeb78",
+    "type": 15
+  },
+  {
+    "name": "__SecItemAdd_orig",
+    "address": "0x24e80",
+    "type": 15
+  },
+  {
+    "name": "__SecItemCopyMatching",
+    "address": "0x24e88",
+    "type": 15
+  },
+  {
+    "name": "__SecItemCopyMatching_hook",
+    "address": "0xeb18",
+    "type": 15
+  },
+  {
+    "name": "__SecItemCopyMatching_hook26",
+    "address": "0xeb44",
+    "type": 15
+  },
+  {
+    "name": "__SecItemCopyMatching_orig",
+    "address": "0x24e90",
+    "type": 15
+  },
+  {
+    "name": "__SecItemCopyMatching_orig26",
+    "address": "0x24e98",
+    "type": 15
+  },
+  {
+    "name": "__SecItemCopyMatching_sharedHook",
+    "address": "0xe92c",
+    "type": 15
+  },
+  {
+    "name": "__SecItemDelete",
+    "address": "0x24ea0",
+    "type": 15
+  },
+  {
+    "name": "__SecItemDelete_hook",
+    "address": "0xed5c",
+    "type": 15
+  },
+  {
+    "name": "__SecItemDelete_orig",
+    "address": "0x24ea8",
+    "type": 15
+  },
+  {
+    "name": "__SecItemUpdate",
+    "address": "0x24eb0",
+    "type": 15
+  },
+  {
+    "name": "__SecItemUpdate_hook",
+    "address": "0xef0c",
+    "type": 15
+  },
+  {
+    "name": "__SecItemUpdate_orig",
+    "address": "0x24eb8",
+    "type": 15
+  },
+  {
+    "name": "___LHHookFunctions",
+    "address": "0x24e20",
+    "type": 15
+  },
+  {
+    "name": "___xpc_connection_set_event_handler",
+    "address": "0x24e68",
+    "type": 15
+  },
+  {
+    "name": "__macho_parse",
+    "address": "0x14aac",
+    "type": 15
+  },
+  {
+    "name": "__memory_stream_clone",
+    "address": "0x15c7c",
+    "type": 15
+  },
+  {
+    "name": "__pfsec_run_arm64_xref_metric",
+    "address": "0x17530",
+    "type": 15
+  },
+  {
+    "name": "__pfsec_run_pattern_metric",
+    "address": "0x17344",
+    "type": 15
+  },
+  {
+    "name": "__pfsec_run_string_metric",
+    "address": "0x17434",
+    "type": 15
+  },
+  {
+    "name": "__pfsec_run_xref_metric",
+    "address": "0x175d4",
+    "type": 15
+  },
+  {
+    "name": "__xpc_connection_set_event_handler",
+    "address": "0xad4c",
+    "type": 15
+  },
+  {
+    "name": "_align_to_size",
+    "address": "0x1773c",
+    "type": 15
+  },
+  {
+    "name": "_appDictionaryForCraneDictionary",
+    "address": "0xe604",
+    "type": 15
+  },
+  {
+    "name": "_applyModificationsToClientInfo",
+    "address": "0xe278",
+    "type": 15
+  },
+  {
+    "name": "_apsd_notificationSupportEnabled",
+    "address": "0x6bcc",
+    "type": 15
+  },
+  {
+    "name": "_arm64_dec_add_imm",
+    "address": "0x10a40",
+    "type": 15
+  },
+  {
+    "name": "_arm64_dec_adr_p",
+    "address": "0x10710",
+    "type": 15
+  },
+  {
+    "name": "_arm64_dec_b_c_cond",
+    "address": "0x105c0",
+    "type": 15
+  },
+  {
+    "name": "_arm64_dec_b_l",
+    "address": "0x104a8",
+    "type": 15
+  },
+  {
+    "name": "_arm64_dec_cb_n_z",
+    "address": "0x11110",
+    "type": 15
+  },
+  {
+    "name": "_arm64_dec_ldr_imm",
+    "address": "0x10cf0",
+    "type": 15
+  },
+  {
+    "name": "_arm64_dec_ldr_lit",
+    "address": "0x10ff4",
+    "type": 15
+  },
+  {
+    "name": "_arm64_dec_ldrs_imm",
+    "address": "0x10ed8",
+    "type": 15
+  },
+  {
+    "name": "_arm64_dec_mov_imm",
+    "address": "0x108b8",
+    "type": 15
+  },
+  {
+    "name": "_arm64_dec_str_imm",
+    "address": "0x10f50",
+    "type": 15
+  },
+  {
+    "name": "_arm64_dec_tb_n_z",
+    "address": "0x11244",
+    "type": 15
+  },
+  {
+    "name": "_arm64_gen_add_imm",
+    "address": "0x10948",
+    "type": 15
+  },
+  {
+    "name": "_arm64_gen_adr_p",
+    "address": "0x1064c",
+    "type": 15
+  },
+  {
+    "name": "_arm64_gen_b_c_cond",
+    "address": "0x1052c",
+    "type": 15
+  },
+  {
+    "name": "_arm64_gen_b_l",
+    "address": "0x10448",
+    "type": 15
+  },
+  {
+    "name": "_arm64_gen_cb_n_z",
+    "address": "0x1107c",
+    "type": 15
+  },
+  {
+    "name": "_arm64_gen_ldr_imm",
+    "address": "0x10ac0",
+    "type": 15
+  },
+  {
+    "name": "_arm64_gen_ldr_lit",
+    "address": "0x10f70",
+    "type": 15
+  },
+  {
+    "name": "_arm64_gen_ldrs_imm",
+    "address": "0x10e80",
+    "type": 15
+  },
+  {
+    "name": "_arm64_gen_mov_imm",
+    "address": "0x107d8",
+    "type": 15
+  },
+  {
+    "name": "_arm64_gen_str_imm",
+    "address": "0x10ef8",
+    "type": 15
+  },
+  {
+    "name": "_arm64_gen_tb_n_z",
+    "address": "0x111a0",
+    "type": 15
+  },
+  {
+    "name": "_arm64_reg_get_type_string",
+    "address": "0x10440",
+    "type": 15
+  },
+  {
+    "name": "_arm64_reg_type_get_string",
+    "address": "0x1041c",
+    "type": 15
+  },
+  {
+    "name": "_arm64_reg_type_get_width",
+    "address": "0x103f0",
+    "type": 15
+  },
+  {
+    "name": "_base64_encode",
+    "address": "0x112ec",
+    "type": 15
+  },
+  {
+    "name": "_buffered_stream_init_from_buffer",
+    "address": "0x11544",
+    "type": 15
+  },
+  {
+    "name": "_buffered_stream_init_from_buffer_nocopy",
+    "address": "0x11440",
+    "type": 15
+  },
+  {
+    "name": "_buildCraneTopic",
+    "address": "0x50f8",
+    "type": 15
+  },
+  {
+    "name": "_clearActiveContainerCache",
+    "address": "0xfa64",
+    "type": 15
+  },
+  {
+    "name": "_containerForContainerIdentityHook",
+    "address": "0xa080",
+    "type": 15
+  },
+  {
+    "name": "_containerPathForContainer",
+    "address": "0x4680",
+    "type": 15
+  },
+  {
+    "name": "_count_digits",
+    "address": "0x17754",
+    "type": 15
+  },
+  {
+    "name": "_craneContainerStringForString",
+    "address": "0xddf4",
+    "type": 15
+  },
+  {
+    "name": "_craneDictionaryForAppDictionary",
+    "address": "0xe514",
+    "type": 15
+  },
+  {
+    "name": "_craneDylibInjectsInSafeModeEnabled",
+    "address": "0x4fb0",
+    "type": 15
+  },
+  {
+    "name": "_createDirectoryIfNotExists",
+    "address": "0x4724",
+    "type": 15
+  },
+  {
+    "name": "_createOrLookupContainerWithContainerIdentityV2V3Hook",
+    "address": "0x9e78",
+    "type": 15
+  },
+  {
+    "name": "_createUpdatedAccessGroup",
+    "address": "0xde68",
+    "type": 15
+  },
+  {
+    "name": "_cs_blob_magic_to_string",
+    "address": "0x128d8",
+    "type": 15
+  },
+  {
+    "name": "_cs_hash_type_to_string",
+    "address": "0x11d18",
+    "type": 15
+  },
+  {
+    "name": "_cs_slot_to_string",
+    "address": "0x11d40",
+    "type": 15
+  },
+  {
+    "name": "_cs_slot_type_to_string",
+    "address": "0x12a2c",
+    "type": 15
+  },
+  {
+    "name": "_csd_blob_delete",
+    "address": "0x12fd8",
+    "type": 15
+  },
+  {
+    "name": "_csd_blob_free",
+    "address": "0x13068",
+    "type": 15
+  },
+  {
+    "name": "_csd_blob_get_size",
+    "address": "0x13050",
+    "type": 15
+  },
+  {
+    "name": "_csd_blob_get_type",
+    "address": "0x13058",
+    "type": 15
+  },
+  {
+    "name": "_csd_blob_init",
+    "address": "0x12ebc",
+    "type": 15
+  },
+  {
+    "name": "_csd_blob_insert",
+    "address": "0x12fa0",
+    "type": 15
+  },
+  {
+    "name": "_csd_blob_read",
+    "address": "0x12f18",
+    "type": 15
+  },
+  {
+    "name": "_csd_blob_read_string",
+    "address": "0x13010",
+    "type": 15
+  },
+  {
+    "name": "_csd_blob_set_type",
+    "address": "0x13060",
+    "type": 15
+  },
+  {
+    "name": "_csd_blob_write",
+    "address": "0x12f20",
+    "type": 15
+  },
+  {
+    "name": "_csd_blob_write_string",
+    "address": "0x13018",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_calculate_hash",
+    "address": "0x12188",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_calculate_page_hash",
+    "address": "0x11970",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_calculate_rank",
+    "address": "0x12128",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_copy_identifier",
+    "address": "0x11d68",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_copy_team_id",
+    "address": "0x11e08",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_get_flags",
+    "address": "0x12068",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_get_hash_type",
+    "address": "0x120cc",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_print_content",
+    "address": "0x12294",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_read_slot_hash",
+    "address": "0x118e0",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_set_flags",
+    "address": "0x1209c",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_set_hash_type",
+    "address": "0x120fc",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_set_team_id",
+    "address": "0x11ea0",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_update",
+    "address": "0x1273c",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_verify_code_slot",
+    "address": "0x11b30",
+    "type": 15
+  },
+  {
+    "name": "_csd_code_directory_verify_code_slots",
+    "address": "0x11c6c",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_append_blob",
+    "address": "0x132c4",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_calculate_best_cdhash",
+    "address": "0x13408",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_decode",
+    "address": "0x130a0",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_encode",
+    "address": "0x13138",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_find_best_code_directory",
+    "address": "0x1339c",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_find_blob",
+    "address": "0x1323c",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_free",
+    "address": "0x13544",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_init",
+    "address": "0x13094",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_insert_blob_after_blob",
+    "address": "0x13270",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_insert_blob_at_index",
+    "address": "0x13284",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_print_content",
+    "address": "0x13438",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_remove_blob",
+    "address": "0x132e8",
+    "type": 15
+  },
+  {
+    "name": "_csd_superblob_remove_blob_at_index",
+    "address": "0x13320",
+    "type": 15
+  },
+  {
+    "name": "_currentPid",
+    "address": "0x24e58",
+    "type": 15
+  },
+  {
+    "name": "_dataForHexString",
+    "address": "0x6aec",
+    "type": 15
+  },
+  {
+    "name": "_dataForStringRepresentation",
+    "address": "0x67b8",
+    "type": 15
+  },
+  {
+    "name": "_decodeCraneTopic",
+    "address": "0x5154",
+    "type": 15
+  },
+  {
+    "name": "_dotCraneStringForContainerIdentifier",
+    "address": "0xdde4",
+    "type": 15
+  },
+  {
+    "name": "_enableForClientHook",
+    "address": "0xc660",
+    "type": 15
+  },
+  {
+    "name": "_enumerate_range",
+    "address": "0x177e4",
+    "type": 15
+  },
+  {
+    "name": "_fat_add_macho",
+    "address": "0x1397c",
+    "type": 15
+  },
+  {
+    "name": "_fat_create_for_macho_array",
+    "address": "0x138fc",
+    "type": 15
+  },
+  {
+    "name": "_fat_find_preferred_slice",
+    "address": "0x13f94",
+    "type": 15
+  },
+  {
+    "name": "_fat_find_slice",
+    "address": "0x137dc",
+    "type": 15
+  },
+  {
+    "name": "_fat_free",
+    "address": "0x1381c",
+    "type": 15
+  },
+  {
+    "name": "_fat_get_stream",
+    "address": "0x13584",
+    "type": 15
+  },
+  {
+    "name": "_fat_init_from_memory_stream",
+    "address": "0x13880",
+    "type": 15
+  },
+  {
+    "name": "_fat_init_from_path",
+    "address": "0x138d0",
+    "type": 15
+  },
+  {
+    "name": "_fat_parse_slices",
+    "address": "0x1358c",
+    "type": 15
+  },
+  {
+    "name": "_fat_read_at_offset",
+    "address": "0x1357c",
+    "type": 15
+  },
+  {
+    "name": "_fetchInfoFromClientInfo",
+    "address": "0xe134",
+    "type": 15
+  },
+  {
+    "name": "_fetchTopicHash",
+    "address": "0x6c40",
+    "type": 15
+  },
+  {
+    "name": "_file_stream_init_from_file_descriptor",
+    "address": "0x13d5c",
+    "type": 15
+  },
+  {
+    "name": "_file_stream_init_from_file_descriptor_nodup",
+    "address": "0x139d8",
+    "type": 15
+  },
+  {
+    "name": "_file_stream_init_from_path",
+    "address": "0x13dac",
+    "type": 15
+  },
+  {
+    "name": "_findPlugInsHook",
+    "address": "0xc88c",
+    "type": 15
+  },
+  {
+    "name": "_find_func_with_cfstring_xref",
+    "address": "0xf4dc",
+    "type": 15
+  },
+  {
+    "name": "_find_func_with_oslogstring_xref",
+    "address": "0xf7bc",
+    "type": 15
+  },
+  {
+    "name": "_gHandleSourceMessageSym",
+    "address": "0x24e08",
+    "type": 15
+  },
+  {
+    "name": "_gWithSourceForDomainHookSym",
+    "address": "0x24e10",
+    "type": 15
+  },
+  {
+    "name": "_g_craneContainerID",
+    "address": "0x24e18",
+    "type": 15
+  },
+  {
+    "name": "_getCodeFromErrorPointer",
+    "address": "0xe90c",
+    "type": 15
+  },
+  {
+    "name": "_getInjectionPlatform",
+    "address": "0x4b1c",
+    "type": 15
+  },
+  {
+    "name": "_getProcessName",
+    "address": "0x4eb8",
+    "type": 15
+  },
+  {
+    "name": "_getSecurityAccessGroupsToIgnore",
+    "address": "0x4d10",
+    "type": 15
+  },
+  {
+    "name": "_handleAppTokenGenerateResponseHook",
+    "address": "0x739c",
+    "type": 15
+  },
+  {
+    "name": "_handleMessageMessageHook",
+    "address": "0x7530",
+    "type": 15
+  },
+  {
+    "name": "_handleSourceMessageHook",
+    "address": "0x8658",
+    "type": 15
+  },
+  {
+    "name": "_handleSourceMessageHook_v2",
+    "address": "0x8840",
+    "type": 15
+  },
+  {
+    "name": "_handleSourceMessageHook_v2_orig",
+    "address": "0x24e40",
+    "type": 15
+  },
+  {
+    "name": "_hex2int",
+    "address": "0x6788",
+    "type": 15
+  },
+  {
+    "name": "_hexStringForData",
+    "address": "0x69dc",
+    "type": 15
+  },
+  {
+    "name": "_host_get_cpu_information",
+    "address": "0x13e3c",
+    "type": 15
+  },
+  {
+    "name": "_host_supported_arm64e_abi",
+    "address": "0x13edc",
+    "type": 15
+  },
+  {
+    "name": "_ignoredProcesses",
+    "address": "0x24e70",
+    "type": 15
+  },
+  {
+    "name": "_initAccountsd",
+    "address": "0x54c8",
+    "type": 15
+  },
+  {
+    "name": "_initApsd",
+    "address": "0x7878",
+    "type": 15
+  },
+  {
+    "name": "_initCfprefsd",
+    "address": "0x9584",
+    "type": 15
+  },
+  {
+    "name": "_initContainermanagerd",
+    "address": "0xa370",
+    "type": 15
+  },
+  {
+    "name": "_initCraneProxy",
+    "address": "0xaf98",
+    "type": 15
+  },
+  {
+    "name": "_initHandleSourceMessage",
+    "address": "0x9078",
+    "type": 15
+  },
+  {
+    "name": "_initLSDProtocol",
+    "address": "0x4dcc",
+    "type": 15
+  },
+  {
+    "name": "_initLsd",
+    "address": "0xb23c",
+    "type": 15
+  },
+  {
+    "name": "_initNoStartUsingiCloudHooks",
+    "address": "0x52fc",
+    "type": 15
+  },
+  {
+    "name": "_initPkd",
+    "address": "0xc9a0",
+    "type": 15
+  },
+  {
+    "name": "_initSecurityd",
+    "address": "0xf30c",
+    "type": 15
+  },
+  {
+    "name": "_initUNProtocol",
+    "address": "0x4a54",
+    "type": 15
+  },
+  {
+    "name": "_initWithSourceForDomain",
+    "address": "0x91e0",
+    "type": 15
+  },
+  {
+    "name": "_isCraneSupportDaemon",
+    "address": "0xace4",
+    "type": 15
+  },
+  {
+    "name": "_isCraneTopic",
+    "address": "0x5148",
+    "type": 15
+  },
+  {
+    "name": "_isDylibLoaded",
+    "address": "0x4efc",
+    "type": 15
+  },
+  {
+    "name": "_load_command_to_string",
+    "address": "0x14f30",
+    "type": 15
+  },
+  {
+    "name": "_localize",
+    "address": "0x44a8",
+    "type": 15
+  },
+  {
+    "name": "_macho_array_create_for_paths",
+    "address": "0x14d88",
+    "type": 15
+  },
+  {
+    "name": "_macho_enumerate_dependencies",
+    "address": "0x14608",
+    "type": 15
+  },
+  {
+    "name": "_macho_enumerate_load_commands",
+    "address": "0x142a8",
+    "type": 15
+  },
+  {
+    "name": "_macho_enumerate_rpaths",
+    "address": "0x1476c",
+    "type": 15
+  },
+  {
+    "name": "_macho_enumerate_symbols",
+    "address": "0x14444",
+    "type": 15
+  },
+  {
+    "name": "_macho_extract_cs_to_file",
+    "address": "0x12e64",
+    "type": 15
+  },
+  {
+    "name": "_macho_find_code_signature_bounds",
+    "address": "0x12bb8",
+    "type": 15
+  },
+  {
+    "name": "_macho_free",
+    "address": "0x14c14",
+    "type": 15
+  },
+  {
+    "name": "_macho_get_filetype",
+    "address": "0x140a8",
+    "type": 15
+  },
+  {
+    "name": "_macho_get_mach_header_size",
+    "address": "0x140b0",
+    "type": 15
+  },
+  {
+    "name": "_macho_get_stream",
+    "address": "0x140a0",
+    "type": 15
+  },
+  {
+    "name": "_macho_init",
+    "address": "0x14b80",
+    "type": 15
+  },
+  {
+    "name": "_macho_init_for_writing",
+    "address": "0x14cd0",
+    "type": 15
+  },
+  {
+    "name": "_macho_is_encrypted",
+    "address": "0x14e78",
+    "type": 15
+  },
+  {
+    "name": "_macho_parse_fileset_machos",
+    "address": "0x1498c",
+    "type": 15
+  },
+  {
+    "name": "_macho_parse_segments",
+    "address": "0x14894",
+    "type": 15
+  },
+  {
+    "name": "_macho_parse_signature_blob_to_der_encoded_data",
+    "address": "0x12bac",
+    "type": 15
+  },
+  {
+    "name": "_macho_read_at_offset",
+    "address": "0x14090",
+    "type": 15
+  },
+  {
+    "name": "_macho_read_at_vmaddr",
+    "address": "0x141a8",
+    "type": 15
+  },
+  {
+    "name": "_macho_read_code_signature",
+    "address": "0x12ca4",
+    "type": 15
+  },
+  {
+    "name": "_macho_replace_code_signature",
+    "address": "0x12d1c",
+    "type": 15
+  },
+  {
+    "name": "_macho_translate_fileoff_to_vmaddr",
+    "address": "0x140c8",
+    "type": 15
+  },
+  {
+    "name": "_macho_translate_vmaddr_to_fileoff",
+    "address": "0x14134",
+    "type": 15
+  },
+  {
+    "name": "_macho_write_at_offset",
+    "address": "0x14098",
+    "type": 15
+  },
+  {
+    "name": "_macho_write_at_vmaddr",
+    "address": "0x14228",
+    "type": 15
+  },
+  {
+    "name": "_memcmp_masked",
+    "address": "0x176e0",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_copy_data",
+    "address": "0x15890",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_delete",
+    "address": "0x15a7c",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_expand",
+    "address": "0x1587c",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_find_memory",
+    "address": "0x15d90",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_free",
+    "address": "0x15d60",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_get_flags",
+    "address": "0x15c74",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_get_raw_pointer",
+    "address": "0x15c60",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_get_size",
+    "address": "0x15844",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_hardclone",
+    "address": "0x15d04",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_insert",
+    "address": "0x15760",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_read",
+    "address": "0x156e8",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_read_string",
+    "address": "0x15b48",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_softclone",
+    "address": "0x15ca8",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_trim",
+    "address": "0x15b34",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_write",
+    "address": "0x15724",
+    "type": 15
+  },
+  {
+    "name": "_memory_stream_write_string",
+    "address": "0x15bf4",
+    "type": 15
+  },
+  {
+    "name": "_metadataCopyForMetadata",
+    "address": "0x9800",
+    "type": 15
+  },
+  {
+    "name": "_msleep",
+    "address": "0xf9d0",
+    "type": 15
+  },
+  {
+    "name": "_new_CFPrefsGetPathForTriplet",
+    "address": "0x8ec4",
+    "type": 15
+  },
+  {
+    "name": "_normalizedContainerID",
+    "address": "0x485c",
+    "type": 15
+  },
+  {
+    "name": "_orig_CFPrefsGetPathForTriplet",
+    "address": "0x24e48",
+    "type": 15
+  },
+  {
+    "name": "_patchfindSecurityd",
+    "address": "0xf0ec",
+    "type": 15
+  },
+  {
+    "name": "_pfmetric_free",
+    "address": "0x1762c",
+    "type": 15
+  },
+  {
+    "name": "_pfmetric_pattern_init",
+    "address": "0x173ec",
+    "type": 15
+  },
+  {
+    "name": "_pfmetric_run",
+    "address": "0x176bc",
+    "type": 15
+  },
+  {
+    "name": "_pfmetric_run_in_range",
+    "address": "0x17660",
+    "type": 15
+  },
+  {
+    "name": "_pfmetric_string_init",
+    "address": "0x174f0",
+    "type": 15
+  },
+  {
+    "name": "_pfmetric_xref_init",
+    "address": "0x175f4",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_arm64_enumerate_xrefs",
+    "address": "0x162c0",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_arm64_resolve_adrp_ldr_str_add_reference",
+    "address": "0x15f04",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_arm64_resolve_adrp_ldr_str_add_reference_auto",
+    "address": "0x15ff8",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_arm64_resolve_stub",
+    "address": "0x160e8",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_arm64_scan_register_write",
+    "address": "0x16240",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_contains_vmaddr",
+    "address": "0x172e4",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_find_function_start",
+    "address": "0x1716c",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_find_memory",
+    "address": "0x1703c",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_find_memory_rel",
+    "address": "0x16f60",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_find_next_inst",
+    "address": "0x17118",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_find_prev_inst",
+    "address": "0x170c8",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_free",
+    "address": "0x1730c",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_init_from_macho",
+    "address": "0x16a88",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_read32",
+    "address": "0x16d98",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_read32_reloff",
+    "address": "0x16c70",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_read64",
+    "address": "0x16df0",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_read_at_address",
+    "address": "0x16d5c",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_read_pointer",
+    "address": "0x16e48",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_read_reloff",
+    "address": "0x16c20",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_read_string",
+    "address": "0x16d44",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_read_string_reloff",
+    "address": "0x16c9c",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_set_cached",
+    "address": "0x16e90",
+    "type": 15
+  },
+  {
+    "name": "_pfsec_set_pointer_decoder",
+    "address": "0x16c18",
+    "type": 15
+  },
+  {
+    "name": "_print_hash",
+    "address": "0x17790",
+    "type": 15
+  },
+  {
+    "name": "_processResult",
+    "address": "0xe6b8",
+    "type": 15
+  },
+  {
+    "name": "_queryWithoutUnrestrictClass",
+    "address": "0xe4c8",
+    "type": 15
+  },
+  {
+    "name": "_raw_buffer_find_memory",
+    "address": "0x16994",
+    "type": 15
+  },
+  {
+    "name": "_redirectedContainerPathCopyForContainerPath",
+    "address": "0x9c10",
+    "type": 15
+  },
+  {
+    "name": "_redirectedURLForURL",
+    "address": "0x9b20",
+    "type": 15
+  },
+  {
+    "name": "_reloadApplication",
+    "address": "0xc45c",
+    "type": 15
+  },
+  {
+    "name": "_requestAuthentication",
+    "address": "0x48a4",
+    "type": 15
+  },
+  {
+    "name": "_revertModificationsToClientInfo",
+    "address": "0xe504",
+    "type": 15
+  },
+  {
+    "name": "_safe_getExecutablePath",
+    "address": "0x4e40",
+    "type": 15
+  },
+  {
+    "name": "_securityd_xpc_dictionary_handler",
+    "address": "0x24ec0",
+    "type": 15
+  },
+  {
+    "name": "_securityd_xpc_dictionary_handler_hook",
+    "address": "0xe7ac",
+    "type": 15
+  },
+  {
+    "name": "_securityd_xpc_dictionary_handler_orig",
+    "address": "0x24ec8",
+    "type": 15
+  },
+  {
+    "name": "_separateSystemAccountsEnabledForBundleID",
+    "address": "0x5208",
+    "type": 15
+  },
+  {
+    "name": "_shouldQueryBeUnrestricted",
+    "address": "0xe490",
+    "type": 15
+  },
+  {
+    "name": "_stripCraneContainerFromPath",
+    "address": "0x9ad4",
+    "type": 15
+  },
+  {
+    "name": "_sxt64",
+    "address": "0x176d0",
+    "type": 15
+  },
+  {
+    "name": "_terminatePlugIns",
+    "address": "0xc138",
+    "type": 15
+  },
+  {
+    "name": "_topicStorage_createKey",
+    "address": "0x7054",
+    "type": 15
+  },
+  {
+    "name": "_topicStorage_decodeKey",
+    "address": "0x70b8",
+    "type": 15
+  },
+  {
+    "name": "_topicStorage_getCranedHash",
+    "address": "0x71b4",
+    "type": 15
+  },
+  {
+    "name": "_topicStorage_getUncranedHash",
+    "address": "0x7228",
+    "type": 15
+  },
+  {
+    "name": "_topicStorage_removePair",
+    "address": "0x7320",
+    "type": 15
+  },
+  {
+    "name": "_topicStorage_writePair",
+    "address": "0x72a0",
+    "type": 15
+  },
+  {
+    "name": "_unrestrictClientInfo",
+    "address": "0xe390",
+    "type": 15
+  },
+  {
+    "name": "_update_lc_code_signature",
+    "address": "0x1537c",
+    "type": 15
+  },
+  {
+    "name": "_update_load_commands_for_coretrust_bypass",
+    "address": "0x15410",
+    "type": 15
+  },
+  {
+    "name": "_update_segment_command_64",
+    "address": "0x152a0",
+    "type": 15
+  },
+  {
+    "name": "_vendorIdentifierForNameAndBundleIdentifier",
+    "address": "0xb164",
+    "type": 15
+  },
+  {
+    "name": "_withSourceForDomainHook",
+    "address": "0x88e0",
+    "type": 15
+  },
+  {
+    "name": "_withSourceForDomainHook_v3",
+    "address": "0x8d18",
+    "type": 15
+  },
+  {
+    "name": "_withSourceForDomainHook_v3_orig",
+    "address": "0x24e50",
+    "type": 15
+  },
+  {
+    "name": "_xpc_connection_set_event_handler_hook_11_12",
+    "address": "0x9d40",
+    "type": 15
+  },
+  {
+    "name": "_xpc_connection_set_event_handler_orig",
+    "address": "0x24e60",
+    "type": 15
+  },
+  {
+    "name": "_CC_SHA1",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CC_SHA256",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CC_SHA384",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFArrayAppendValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFArrayContainsValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFArrayCreateMutableCopy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFArrayGetCount",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFArrayGetTypeID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFArrayGetValueAtIndex",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFArraySetValueAtIndex",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFDictionaryAddValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFDictionaryCreateMutable",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFDictionaryCreateMutableCopy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFDictionaryGetTypeID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFDictionaryGetValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFDictionaryRemoveValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFDictionarySetValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFEqual",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFErrorGetCode",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFGetTypeID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFNotificationCenterAddObserver",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFNotificationCenterGetDarwinNotifyCenter",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFNotificationCenterGetDistributedCenter",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFNotificationCenterGetLocalCenter",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFRelease",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFRetain",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFSetContainsValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_MSFindSymbol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_MSGetImageByName",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_MSHookFunction",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_MSHookMessageEx",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSBundleDidLoadNotification",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSClassFromString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileGroupOwnerAccountID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileOwnerAccountID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFilePosixPermissions",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSSQLiteStoreType",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSStringFromClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_CraneManager",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_LAContext",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSArray",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSBundle",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSConstantArray",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSConstantIntegerNumber",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSData",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSDictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSFileManager",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableArray",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableData",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableDictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSNumber",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSNumberFormatter",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSObject",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSPersistentStoreCoordinator",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSSet",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSThread",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSURL",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSUUID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_NSObject",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_SecItemCopyMatching",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_SecTaskCopySigningIdentifier",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_SecTaskCreateWithAuditToken",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__Block_object_assign",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__Block_object_dispose",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__NSConcreteGlobalBlock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__NSConcreteStackBlock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__NSGetExecutablePath",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__Unwind_Resume",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___CFConstantStringClassReference",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___chkstk_darwin",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___error",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___kCFBooleanTrue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___objc_personality_v0",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_fail",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_guard",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__availability_version_check",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__dispatch_main_q",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__dyld_get_image_name",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__dyld_get_image_vmaddr_slide",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__dyld_image_count",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__objc_empty_cache",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__xpc_type_connection",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__xpc_type_dictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_access",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_audit_token_to_pid",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_bzero",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_calloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_class_addMethod",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_class_addProperty",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_class_getInstanceVariable",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_close",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_async",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_get_global_queue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_once",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_once_f",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_queue_attr_make_with_qos_class",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_queue_create",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_semaphore_create",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_semaphore_signal",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_semaphore_wait",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_sync",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_time",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dlopen",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dlsym",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dup",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_fclose",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_fopen",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_fread",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_free",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_fseek",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_fstat",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_ftell",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_ftruncate",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_fwrite",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kCFBooleanTrue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kCFCoreFoundationVersionNumber",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kCFTypeDictionaryKeyCallBacks",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kCFTypeDictionaryValueCallBacks",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kSecAttrAccessGroup",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kSecAttrAccount",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kSecAttrService",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kSecClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kSecClassGenericPassword",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kSecMatchLimit",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kSecMatchLimitAll",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kSecReturnAttributes",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kSecReturnData",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kSecReturnPersistentRef",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_ldexp",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_libSandy_applyProfile",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_lseek",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_malloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_memcmp",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_memcpy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_memset",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_mmap",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_munmap",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_nanosleep",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_alloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_alloc_init",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_allocateProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autorelease",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autoreleasePoolPop",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autoreleasePoolPush",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autoreleaseReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_enumerationMutation",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_getAssociatedObject",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_getClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_getProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_msgSend",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_msgSendSuper2",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_class",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_isKindOfClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_new",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_respondsToSelector",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_registerProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_release",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retain",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutorelease",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutoreleaseReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutoreleasedReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainBlock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_setAssociatedObject",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_storeStrong",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_unsafeClaimAutoreleasedReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_object_getClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_open",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_perror",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_printf",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_proc_pidpath",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_protocol_addProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_protocol_isEqual",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_putchar",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_puts",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_read",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_realloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_rewind",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_snprintf",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_sscanf",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strcmp",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strdup",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strerror",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlcat",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlcpy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlen",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strncmp",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strncpy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strnlen",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strstr",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strtol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_sysctlbyname",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_uname",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_write",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_connection_create_mach_service",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_connection_get_audit_token",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_connection_get_pid",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_connection_resume",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_connection_send_message",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_connection_send_message_with_reply",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_connection_set_event_handler",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_copy_description",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_create",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_create_reply",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_get_bool",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_get_dictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_get_int64",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_get_remote_connection",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_get_string",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_get_value",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_set_bool",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_set_int64",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_set_string",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_set_value",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_get_type",
+    "address": "0x0",
+    "type": 1
+  }
+]

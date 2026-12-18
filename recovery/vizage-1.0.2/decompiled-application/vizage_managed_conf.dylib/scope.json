@@ -1,0 +1,26 @@
+{
+  "application_floor": "0x0", 
+  "scope": "all known Objective-C methods plus functions in the late application address region", 
+  "known_method_addresses": [
+    "0x6964", 
+    "0x69bc", 
+    "0x69dc", 
+    "0x6a18", 
+    "0x6a90", 
+    "0x6ae0", 
+    "0x6b74", 
+    "0x6b90", 
+    "0x6bb8", 
+    "0x6cec", 
+    "0x6e20", 
+    "0x6e78", 
+    "0x6ea8", 
+    "0x6eec", 
+    "0x6f30", 
+    "0x6f9c", 
+    "0x6ff0", 
+    "0x7020"
+  ], 
+  "text_ceiling": "0x7078", 
+  "limitations": "Region selection is a heuristic; unnamed code elsewhere may be omitted. Earlier third-party library functions are intentionally excluded."
+}

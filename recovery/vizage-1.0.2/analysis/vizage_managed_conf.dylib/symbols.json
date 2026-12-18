@@ -1,0 +1,182 @@
+[
+  {
+    "name": "radr://5614542",
+    "address": "0x5614542",
+    "type": 60
+  },
+  {
+    "name": "_OBJC_CLASS_$_VZPasscodeManager",
+    "address": "0xc580",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_VZPrefsManager",
+    "address": "0xc5d0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_VZPasscodeManager",
+    "address": "0xc558",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_VZPrefsManager",
+    "address": "0xc5a8",
+    "type": 15
+  },
+  {
+    "name": "_CCCrypt",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_MSHookMessageEx",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSClassFromString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSSearchPathForDirectoriesInDomains",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSBundle",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSCharacterSet",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSData",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSDictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSObject",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSProcessInfo",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSUserDefaults",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_NSObject",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__Unwind_Resume",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___CFConstantStringClassReference",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___NSArray0__",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___NSDictionary0__",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___objc_personality_v0",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_fail",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_guard",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__objc_empty_cache",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_free",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_malloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_alloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_alloc_init",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_getClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_msgSend",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_sync_enter",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_sync_exit",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_object_getClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "dyld_stub_binder",
+    "address": "0x0",
+    "type": 1
+  }
+]

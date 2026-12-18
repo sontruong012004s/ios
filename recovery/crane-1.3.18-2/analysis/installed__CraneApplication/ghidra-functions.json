@@ -1,0 +1,471 @@
+[
+  {
+    "address": "100004000", 
+    "signature": "void __cdecl viewDidLoad(ID param_1, SEL param_2)", 
+    "external": false, 
+    "name": "viewDidLoad", 
+    "namespace": "ViewController"
+  }, 
+  {
+    "address": "100004034", 
+    "signature": "bool __cdecl application:didFinishLaunchingWithOptions:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+    "external": false, 
+    "name": "application:didFinishLaunchingWithOptions:", 
+    "namespace": "AppDelegate"
+  }, 
+  {
+    "address": "10000405c", 
+    "signature": "ID __cdecl application:configurationForConnectingSceneSession:options:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5)", 
+    "external": false, 
+    "name": "application:configurationForConnectingSceneSession:options:", 
+    "namespace": "AppDelegate"
+  }, 
+  {
+    "address": "1000040dc", 
+    "signature": "void __cdecl application:didDiscardSceneSessions:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+    "external": false, 
+    "name": "application:didDiscardSceneSessions:", 
+    "namespace": "AppDelegate"
+  }, 
+  {
+    "address": "1000040e0", 
+    "signature": "undefined entry(void)", 
+    "external": false, 
+    "name": "entry", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004158", 
+    "signature": "void __cdecl scene:willConnectToSession:options:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5)", 
+    "external": false, 
+    "name": "scene:willConnectToSession:options:", 
+    "namespace": "SceneDelegate"
+  }, 
+  {
+    "address": "10000415c", 
+    "signature": "void __cdecl sceneDidDisconnect:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "sceneDidDisconnect:", 
+    "namespace": "SceneDelegate"
+  }, 
+  {
+    "address": "100004160", 
+    "signature": "void __cdecl sceneDidBecomeActive:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "sceneDidBecomeActive:", 
+    "namespace": "SceneDelegate"
+  }, 
+  {
+    "address": "100004164", 
+    "signature": "void __cdecl sceneWillResignActive:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "sceneWillResignActive:", 
+    "namespace": "SceneDelegate"
+  }, 
+  {
+    "address": "100004168", 
+    "signature": "void __cdecl sceneWillEnterForeground:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "sceneWillEnterForeground:", 
+    "namespace": "SceneDelegate"
+  }, 
+  {
+    "address": "10000416c", 
+    "signature": "void __cdecl sceneDidEnterBackground:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "sceneDidEnterBackground:", 
+    "namespace": "SceneDelegate"
+  }, 
+  {
+    "address": "100004170", 
+    "signature": "ID __cdecl window(ID param_1, SEL param_2)", 
+    "external": false, 
+    "name": "window", 
+    "namespace": "SceneDelegate"
+  }, 
+  {
+    "address": "100004180", 
+    "signature": "void __cdecl setWindow:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "setWindow:", 
+    "namespace": "SceneDelegate"
+  }, 
+  {
+    "address": "100004194", 
+    "signature": "void __cdecl .cxx_destruct(ID param_1, SEL param_2)", 
+    "external": false, 
+    "name": ".cxx_destruct", 
+    "namespace": "SceneDelegate"
+  }, 
+  {
+    "address": "1000041a8", 
+    "signature": "ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)", 
+    "external": false, 
+    "name": "initWithCode:userActivity:", 
+    "namespace": "SetActiveCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "10000422c", 
+    "signature": "long long __cdecl code(ID param_1, SEL param_2)", 
+    "external": false, 
+    "name": "code", 
+    "namespace": "SetActiveCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "10000423c", 
+    "signature": "void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)", 
+    "external": false, 
+    "name": "setCode:", 
+    "namespace": "SetActiveCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "10000424c", 
+    "signature": "ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)", 
+    "external": false, 
+    "name": "initWithCode:userActivity:", 
+    "namespace": "NextCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "1000042d0", 
+    "signature": "long long __cdecl code(ID param_1, SEL param_2)", 
+    "external": false, 
+    "name": "code", 
+    "namespace": "NextCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "1000042e0", 
+    "signature": "void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)", 
+    "external": false, 
+    "name": "setCode:", 
+    "namespace": "NextCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "1000042f0", 
+    "signature": "ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)", 
+    "external": false, 
+    "name": "initWithCode:userActivity:", 
+    "namespace": "WipeCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "100004374", 
+    "signature": "long long __cdecl code(ID param_1, SEL param_2)", 
+    "external": false, 
+    "name": "code", 
+    "namespace": "WipeCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "100004384", 
+    "signature": "void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)", 
+    "external": false, 
+    "name": "setCode:", 
+    "namespace": "WipeCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "100004394", 
+    "signature": "ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)", 
+    "external": false, 
+    "name": "initWithCode:userActivity:", 
+    "namespace": "CreateCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "100004418", 
+    "signature": "long long __cdecl code(ID param_1, SEL param_2)", 
+    "external": false, 
+    "name": "code", 
+    "namespace": "CreateCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "100004428", 
+    "signature": "void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)", 
+    "external": false, 
+    "name": "setCode:", 
+    "namespace": "CreateCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "100004438", 
+    "signature": "ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)", 
+    "external": false, 
+    "name": "initWithCode:userActivity:", 
+    "namespace": "SetDefaultCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "1000044bc", 
+    "signature": "long long __cdecl code(ID param_1, SEL param_2)", 
+    "external": false, 
+    "name": "code", 
+    "namespace": "SetDefaultCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "1000044cc", 
+    "signature": "void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)", 
+    "external": false, 
+    "name": "setCode:", 
+    "namespace": "SetDefaultCraneContainerIntentResponse"
+  }, 
+  {
+    "address": "1000044dc", 
+    "signature": "ID __cdecl successWithResolvedApplication:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "successWithResolvedApplication:", 
+    "namespace": "ApplicationResolutionResult"
+  }, 
+  {
+    "address": "100004518", 
+    "signature": "ID __cdecl disambiguationWithApplicationsToDisambiguate:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "disambiguationWithApplicationsToDisambiguate:", 
+    "namespace": "ApplicationResolutionResult"
+  }, 
+  {
+    "address": "100004554", 
+    "signature": "ID __cdecl confirmationRequiredWithApplicationToConfirm:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "confirmationRequiredWithApplicationToConfirm:", 
+    "namespace": "ApplicationResolutionResult"
+  }, 
+  {
+    "address": "100004590", 
+    "signature": "bool __cdecl supportsSecureCoding(ID param_1, SEL param_2)", 
+    "external": false, 
+    "name": "supportsSecureCoding", 
+    "namespace": "ApplicationResolutionResult"
+  }, 
+  {
+    "address": "100004598", 
+    "signature": "ID __cdecl successWithResolvedContainer:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "successWithResolvedContainer:", 
+    "namespace": "ContainerResolutionResult"
+  }, 
+  {
+    "address": "1000045d4", 
+    "signature": "ID __cdecl disambiguationWithContainersToDisambiguate:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "disambiguationWithContainersToDisambiguate:", 
+    "namespace": "ContainerResolutionResult"
+  }, 
+  {
+    "address": "100004610", 
+    "signature": "ID __cdecl confirmationRequiredWithContainerToConfirm:(ID param_1, SEL param_2, ID param_3)", 
+    "external": false, 
+    "name": "confirmationRequiredWithContainerToConfirm:", 
+    "namespace": "ContainerResolutionResult"
+  }, 
+  {
+    "address": "10000464c", 
+    "signature": "bool __cdecl supportsSecureCoding(ID param_1, SEL param_2)", 
+    "external": false, 
+    "name": "supportsSecureCoding", 
+    "namespace": "ContainerResolutionResult"
+  }, 
+  {
+    "address": "100004654", 
+    "signature": "undefined _NSStringFromClass(void)", 
+    "external": false, 
+    "name": "_NSStringFromClass", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004660", 
+    "signature": "undefined _UIApplicationMain(void)", 
+    "external": false, 
+    "name": "_UIApplicationMain", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "10000466c", 
+    "signature": "noreturn void _exit(int param_1)", 
+    "external": false, 
+    "name": "_exit", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004678", 
+    "signature": "undefined _objc_alloc(void)", 
+    "external": false, 
+    "name": "_objc_alloc", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004684", 
+    "signature": "undefined _objc_autoreleasePoolPop(void)", 
+    "external": false, 
+    "name": "_objc_autoreleasePoolPop", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004690", 
+    "signature": "undefined _objc_autoreleasePoolPush(void)", 
+    "external": false, 
+    "name": "_objc_autoreleasePoolPush", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "10000469c", 
+    "signature": "undefined _objc_autoreleaseReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_autoreleaseReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000046a8", 
+    "signature": "undefined _objc_msgSendSuper2(void)", 
+    "external": false, 
+    "name": "_objc_msgSendSuper2", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000046b4", 
+    "signature": "undefined _objc_opt_class(void)", 
+    "external": false, 
+    "name": "_objc_opt_class", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000046c0", 
+    "signature": "undefined _objc_release(void)", 
+    "external": false, 
+    "name": "_objc_release", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000046cc", 
+    "signature": "undefined _objc_retain(void)", 
+    "external": false, 
+    "name": "_objc_retain", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000046d8", 
+    "signature": "undefined _objc_retainAutoreleasedReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_retainAutoreleasedReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000046e4", 
+    "signature": "undefined _objc_storeStrong(void)", 
+    "external": false, 
+    "name": "_objc_storeStrong", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100004700", 
+    "signature": "undefined FUN_100004700(void)", 
+    "external": false, 
+    "name": "FUN_100004700", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004720", 
+    "signature": "undefined FUN_100004720(void)", 
+    "external": false, 
+    "name": "FUN_100004720", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100004740", 
+    "signature": "undefined FUN_100004740(void)", 
+    "external": false, 
+    "name": "FUN_100004740", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "100014000", 
+    "signature": "undefined _NSStringFromClass(void)", 
+    "external": false, 
+    "name": "_NSStringFromClass", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014078", 
+    "signature": "undefined _UIApplicationMain(void)", 
+    "external": false, 
+    "name": "_UIApplicationMain", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014090", 
+    "signature": "noreturn void _exit(int param_1)", 
+    "external": false, 
+    "name": "_exit", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "100014098", 
+    "signature": "undefined _objc_alloc(void)", 
+    "external": false, 
+    "name": "_objc_alloc", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000140a0", 
+    "signature": "undefined _objc_autoreleasePoolPop(void)", 
+    "external": false, 
+    "name": "_objc_autoreleasePoolPop", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000140a8", 
+    "signature": "undefined _objc_autoreleasePoolPush(void)", 
+    "external": false, 
+    "name": "_objc_autoreleasePoolPush", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000140b0", 
+    "signature": "undefined _objc_autoreleaseReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_autoreleaseReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000140b8", 
+    "signature": "undefined _objc_msgSend(void)", 
+    "external": false, 
+    "name": "_objc_msgSend", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000140c0", 
+    "signature": "undefined _objc_msgSendSuper2(void)", 
+    "external": false, 
+    "name": "_objc_msgSendSuper2", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000140c8", 
+    "signature": "undefined _objc_opt_class(void)", 
+    "external": false, 
+    "name": "_objc_opt_class", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000140d0", 
+    "signature": "undefined _objc_release(void)", 
+    "external": false, 
+    "name": "_objc_release", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000140d8", 
+    "signature": "undefined _objc_retain(void)", 
+    "external": false, 
+    "name": "_objc_retain", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000140e0", 
+    "signature": "undefined _objc_retainAutoreleasedReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_retainAutoreleasedReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "1000140e8", 
+    "signature": "undefined _objc_storeStrong(void)", 
+    "external": false, 
+    "name": "_objc_storeStrong", 
+    "namespace": "<EXTERNAL>"
+  }
+]

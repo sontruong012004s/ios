@@ -1,0 +1,12 @@
+Package: com.foxfort.vizage
+Name: Vizage
+Description: Unlock your device with your face
+Maintainer: FoxfortMobile
+Author: FoxfortMobile
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.1), preferenceloader, com.foxfort.foxforttools (>= 1.4.8)
+Conflicts: me.krit.lockdown, org.mr.lockdown, com.hackyouriphone.lockdown, com.wxhbts.lockdown, com.trappledestek.lockdown, net.cadoth.fakepass, com.foxfort.checkl0ck
+Icon: file:///Library/PreferenceBundles/vizagesettings.bundle/icon@3x.png
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Installed-Size: 36568

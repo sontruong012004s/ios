@@ -1,0 +1,7 @@
+{
+  "application_floor": "0x0", 
+  "scope": "all known Objective-C methods plus functions in the late application address region", 
+  "known_method_addresses": [], 
+  "text_ceiling": "0x7df0", 
+  "limitations": "Region selection is a heuristic; unnamed code elsewhere may be omitted. Earlier third-party library functions are intentionally excluded."
+}

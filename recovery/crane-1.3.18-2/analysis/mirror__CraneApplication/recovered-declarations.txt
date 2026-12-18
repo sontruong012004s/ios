@@ -1,0 +1,86 @@
+// Ghidra inferred signatures, not verified compilable headers.
+
+// Namespace: <EXTERNAL>
+// 100004654 | undefined _NSStringFromClass(void)
+// 100004660 | undefined _UIApplicationMain(void)
+// 10000466c | noreturn void _exit(int param_1)
+// 100004678 | undefined _objc_alloc(void)
+// 100004684 | undefined _objc_autoreleasePoolPop(void)
+// 100004690 | undefined _objc_autoreleasePoolPush(void)
+// 10000469c | undefined _objc_autoreleaseReturnValue(void)
+// 1000046a8 | undefined _objc_msgSendSuper2(void)
+// 1000046b4 | undefined _objc_opt_class(void)
+// 1000046c0 | undefined _objc_release(void)
+// 1000046cc | undefined _objc_retain(void)
+// 1000046d8 | undefined _objc_retainAutoreleasedReturnValue(void)
+// 1000046e4 | undefined _objc_storeStrong(void)
+// 100014000 | undefined _NSStringFromClass(void)
+// 100014078 | undefined _UIApplicationMain(void)
+// 100014090 | noreturn void _exit(int param_1)
+// 100014098 | undefined _objc_alloc(void)
+// 1000140a0 | undefined _objc_autoreleasePoolPop(void)
+// 1000140a8 | undefined _objc_autoreleasePoolPush(void)
+// 1000140b0 | undefined _objc_autoreleaseReturnValue(void)
+// 1000140b8 | undefined _objc_msgSend(void)
+// 1000140c0 | undefined _objc_msgSendSuper2(void)
+// 1000140c8 | undefined _objc_opt_class(void)
+// 1000140d0 | undefined _objc_release(void)
+// 1000140d8 | undefined _objc_retain(void)
+// 1000140e0 | undefined _objc_retainAutoreleasedReturnValue(void)
+// 1000140e8 | undefined _objc_storeStrong(void)
+
+// Namespace: AppDelegate
+// 100004034 | bool __cdecl application:didFinishLaunchingWithOptions:(ID param_1, SEL param_2, ID param_3, ID param_4)
+// 10000405c | ID __cdecl application:configurationForConnectingSceneSession:options:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5)
+// 1000040dc | void __cdecl application:didDiscardSceneSessions:(ID param_1, SEL param_2, ID param_3, ID param_4)
+
+// Namespace: ApplicationResolutionResult
+// 1000044dc | ID __cdecl successWithResolvedApplication:(ID param_1, SEL param_2, ID param_3)
+// 100004518 | ID __cdecl disambiguationWithApplicationsToDisambiguate:(ID param_1, SEL param_2, ID param_3)
+// 100004554 | ID __cdecl confirmationRequiredWithApplicationToConfirm:(ID param_1, SEL param_2, ID param_3)
+// 100004590 | bool __cdecl supportsSecureCoding(ID param_1, SEL param_2)
+
+// Namespace: ContainerResolutionResult
+// 100004598 | ID __cdecl successWithResolvedContainer:(ID param_1, SEL param_2, ID param_3)
+// 1000045d4 | ID __cdecl disambiguationWithContainersToDisambiguate:(ID param_1, SEL param_2, ID param_3)
+// 100004610 | ID __cdecl confirmationRequiredWithContainerToConfirm:(ID param_1, SEL param_2, ID param_3)
+// 10000464c | bool __cdecl supportsSecureCoding(ID param_1, SEL param_2)
+
+// Namespace: CreateCraneContainerIntentResponse
+// 100004394 | ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)
+// 100004418 | long long __cdecl code(ID param_1, SEL param_2)
+// 100004428 | void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)
+
+// Namespace: NextCraneContainerIntentResponse
+// 10000424c | ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)
+// 1000042d0 | long long __cdecl code(ID param_1, SEL param_2)
+// 1000042e0 | void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)
+
+// Namespace: SceneDelegate
+// 100004158 | void __cdecl scene:willConnectToSession:options:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5)
+// 10000415c | void __cdecl sceneDidDisconnect:(ID param_1, SEL param_2, ID param_3)
+// 100004160 | void __cdecl sceneDidBecomeActive:(ID param_1, SEL param_2, ID param_3)
+// 100004164 | void __cdecl sceneWillResignActive:(ID param_1, SEL param_2, ID param_3)
+// 100004168 | void __cdecl sceneWillEnterForeground:(ID param_1, SEL param_2, ID param_3)
+// 10000416c | void __cdecl sceneDidEnterBackground:(ID param_1, SEL param_2, ID param_3)
+// 100004170 | ID __cdecl window(ID param_1, SEL param_2)
+// 100004180 | void __cdecl setWindow:(ID param_1, SEL param_2, ID param_3)
+// 100004194 | void __cdecl .cxx_destruct(ID param_1, SEL param_2)
+
+// Namespace: SetActiveCraneContainerIntentResponse
+// 1000041a8 | ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)
+// 10000422c | long long __cdecl code(ID param_1, SEL param_2)
+// 10000423c | void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)
+
+// Namespace: SetDefaultCraneContainerIntentResponse
+// 100004438 | ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)
+// 1000044bc | long long __cdecl code(ID param_1, SEL param_2)
+// 1000044cc | void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)
+
+// Namespace: ViewController
+// 100004000 | void __cdecl viewDidLoad(ID param_1, SEL param_2)
+
+// Namespace: WipeCraneContainerIntentResponse
+// 1000042f0 | ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)
+// 100004374 | long long __cdecl code(ID param_1, SEL param_2)
+// 100004384 | void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)

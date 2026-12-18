@@ -1,0 +1,1504 @@
+{
+  "CraneManager": [
+    {
+      "address": "00004c1c", 
+      "signature": "void __cdecl load(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "load", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00004d18", 
+      "signature": "ID __cdecl sharedManager(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "sharedManager", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00004d74", 
+      "signature": "void __cdecl loadCoreServices(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "loadCoreServices", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00004d78", 
+      "signature": "void __cdecl loadAltList(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "loadAltList", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00004d7c", 
+      "signature": "ID __cdecl getLastError(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "getLastError", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00004d8c", 
+      "signature": "void __cdecl resetLastError(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "resetLastError", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00004da0", 
+      "signature": "void __cdecl _setXPCUnsandboxHandler:(ID param_1, SEL param_2, ID param_3, undefined4 param_4)", 
+      "external": false, 
+      "name": "_setXPCUnsandboxHandler:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00004dd0", 
+      "signature": "bool __cdecl _isReadable:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "_isReadable:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00004e50", 
+      "signature": "bool __cdecl _isWritable:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "_isWritable:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00004ed0", 
+      "signature": "ID __cdecl init(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "init", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00005144", 
+      "signature": "void __cdecl _startObservingPreferenceChanges(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "_startObservingPreferenceChanges", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000051d0", 
+      "signature": "void __cdecl _stopObservingPreferenceChanges(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "_stopObservingPreferenceChanges", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000542c", 
+      "signature": "void __cdecl _reloadPreferences(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "_reloadPreferences", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00005644", 
+      "signature": "void __cdecl _handlePreferenceChangeWithOldPreferences:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "_handlePreferenceChangeWithOldPreferences:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00005c58", 
+      "signature": "void __cdecl _syncOtherManagers(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "_syncOtherManagers", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00005cc8", 
+      "signature": "ID __cdecl preferencesCopy(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "preferencesCopy", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00005ce0", 
+      "signature": "void __cdecl _savePreferences(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "_savePreferences", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00006078", 
+      "signature": "void __cdecl setPreferenceValue:forKey:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "setPreferenceValue:forKey:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00006150", 
+      "signature": "void __cdecl removePreferenceValueForKey:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "removePreferenceValueForKey:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000061c4", 
+      "signature": "ID __cdecl preferenceValueForKey:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "preferenceValueForKey:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00006224", 
+      "signature": "void __cdecl _observers_didChangeRootSettings(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "_observers_didChangeRootSettings", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00006334", 
+      "signature": "void __cdecl _observers_didChangeSettingsForApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "_observers_didChangeSettingsForApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00006468", 
+      "signature": "void __cdecl _observers_didChangeContainersOfApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "_observers_didChangeContainersOfApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000659c", 
+      "signature": "void __cdecl _observers_didChangeContainerSettingsForContainerWithIdentifier:onApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "_observers_didChangeContainerSettingsForContainerWithIdentifier:onApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000066ec", 
+      "signature": "void __cdecl addObserver:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "addObserver:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000066f4", 
+      "signature": "void __cdecl removeObserver:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "removeObserver:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000066fc", 
+      "signature": "void __cdecl activator_initIfNeeded(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "activator_initIfNeeded", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000067c8", 
+      "signature": "void __cdecl activator_activeContainerOfApplicationWithIdentifier:changedToContainerWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "activator_activeContainerOfApplicationWithIdentifier:changedToContainerWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000068f4", 
+      "signature": "void __cdecl _registerForLaterCranehelperdStart(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "_registerForLaterCranehelperdStart", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000694c", 
+      "signature": "void __cdecl _initCranehelperdGlobalConnection(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "_initCranehelperdGlobalConnection", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000069c8", 
+      "signature": "void __cdecl initCranehelperdGlobalConnection(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "initCranehelperdGlobalConnection", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00006b44", 
+      "signature": "ID __cdecl cranehelperdGlobalAsyncRemoteObjectProxy(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "cranehelperdGlobalAsyncRemoteObjectProxy", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00006b7c", 
+      "signature": "ID __cdecl cranehelperdGlobalSyncRemoteObjectProxy(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "cranehelperdGlobalSyncRemoteObjectProxy", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00006bb4", 
+      "signature": "void __cdecl runSafeXPCBlock:(ID param_1, SEL param_2, ID param_3, undefined4 param_4)", 
+      "external": false, 
+      "name": "runSafeXPCBlock:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00006c04", 
+      "signature": "bool __cdecl cranehelperdConnectionWorks(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "cranehelperdConnectionWorks", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00006d7c", 
+      "signature": "bool __cdecl isApplicationSupportedByCrane:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "isApplicationSupportedByCrane:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00006f44", 
+      "signature": "ID __cdecl displayNameForApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "displayNameForApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00007114", 
+      "signature": "ID __cdecl identifiersOfAllSupportedApplications(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "identifiersOfAllSupportedApplications", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000072a4", 
+      "signature": "ID __cdecl identfiersOfApplicationsThatHaveNonDefaultContainers(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "identfiersOfApplicationsThatHaveNonDefaultContainers", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000741c", 
+      "signature": "ID __cdecl applicationSettingsForApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "applicationSettingsForApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000074cc", 
+      "signature": "void __cdecl setApplicationSettings:forApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "setApplicationSettings:forApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00007568", 
+      "signature": "ID __cdecl gameCenter_availableAccounts(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "gameCenter_availableAccounts", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00007574", 
+      "signature": "void __cdecl gameCenter_setAvailableAccounts:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "gameCenter_setAvailableAccounts:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000075bc", 
+      "signature": "bool __cdecl gameCenter_isAccountAvailable:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "gameCenter_isAccountAvailable:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00007720", 
+      "signature": "ID __cdecl gameCenter_enabledApplicationIdentifiers(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "gameCenter_enabledApplicationIdentifiers", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000788c", 
+      "signature": "void __cdecl gameCenter_reloadExceptApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "gameCenter_reloadExceptApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000798c", 
+      "signature": "ID __cdecl gameCenter_activeAccount(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "gameCenter_activeAccount", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00007a40", 
+      "signature": "void __cdecl gameCenter_setActiveAccount:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "gameCenter_setActiveAccount:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00007a48", 
+      "signature": "void __cdecl gameCenter_setActiveAccount:andDontKillApplication:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "gameCenter_setActiveAccount:andDontKillApplication:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00007b14", 
+      "signature": "ID __cdecl activeContainerIdentifierForApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "activeContainerIdentifierForApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00007bf8", 
+      "signature": "void __cdecl setActiveContainerIdentifier:forApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "setActiveContainerIdentifier:forApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00007c00", 
+      "signature": "void __cdecl setActiveContainerIdentifier:forApplicationWithIdentifier:reloadApplication:(ID param_1, SEL param_2, ID param_3, ID param_4, bool param_5)", 
+      "external": false, 
+      "name": "setActiveContainerIdentifier:forApplicationWithIdentifier:reloadApplication:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00007e20", 
+      "signature": "void __cdecl setActiveContainerIdentifier:forApplicationWithIdentifier:usingBiometricsIfNeededWithSuccessHandler:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5, undefined4 param_6)", 
+      "external": false, 
+      "name": "setActiveContainerIdentifier:forApplicationWithIdentifier:usingBiometricsIfNeededWithSuccessHandler:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00007e2c", 
+      "signature": "void __cdecl setActiveContainerIdentifier:forApplicationWithIdentifier:reloadApplication:usingBiometricsIfNeededWithSuccessHandler:(ID param_1, SEL param_2, ID param_3, ID param_4, bool param_5, ID param_6, undefined4 param_7)", 
+      "external": false, 
+      "name": "setActiveContainerIdentifier:forApplicationWithIdentifier:reloadApplication:usingBiometricsIfNeededWithSuccessHandler:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00008104", 
+      "signature": "ID __cdecl containerIdentifiersOfApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "containerIdentifiersOfApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00008248", 
+      "signature": "ID __cdecl containerSettingsForContainerWithIdentifier:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "containerSettingsForContainerWithIdentifier:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000083b4", 
+      "signature": "void __cdecl _populateContainerDirectory:ofType:(ID param_1, SEL param_2, ID param_3, long long param_4)", 
+      "external": false, 
+      "name": "_populateContainerDirectory:ofType:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00008520", 
+      "signature": "void __cdecl _populateContainerWithIdentifier:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "_populateContainerWithIdentifier:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000085ec", 
+      "signature": "void __cdecl _handleDaemonReloadingForContainerIdentifier:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "_handleDaemonReloadingForContainerIdentifier:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "000086f4", 
+      "signature": "void __cdecl _removeAccountsDatabaseIfExistsForIdentifier:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "_removeAccountsDatabaseIfExistsForIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00008890", 
+      "signature": "void __cdecl moveOrCopyContainerFromPath:toPath:move:(ID param_1, SEL param_2, ID param_3, ID param_4, bool param_5)", 
+      "external": false, 
+      "name": "moveOrCopyContainerFromPath:toPath:move:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00008e78", 
+      "signature": "bool __cdecl _replaceAllOccurencesOfString:withString:inDictionary:onlyIfStringDoesntAlreadyContainReplacement:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5, bool param_6)", 
+      "external": false, 
+      "name": "_replaceAllOccurencesOfString:withString:inDictionary:onlyIfStringDoesntAlreadyContainReplacement:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00009080", 
+      "signature": "bool __cdecl _replaceAllOccurencesOfString:withString:inArray:onlyIfStringDoesntAlreadyContainReplacement:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5, bool param_6)", 
+      "external": false, 
+      "name": "_replaceAllOccurencesOfString:withString:inArray:onlyIfStringDoesntAlreadyContainReplacement:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00009278", 
+      "signature": "ID __cdecl _replaceAllOccurencesOfString:withString:inObject:onlyIfStringDoesntAlreadyContainReplacement:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5, bool param_6)", 
+      "external": false, 
+      "name": "_replaceAllOccurencesOfString:withString:inObject:onlyIfStringDoesntAlreadyContainReplacement:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00009430", 
+      "signature": "void __cdecl _applyReplacementStrings:forPlistsAtPath:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "_applyReplacementStrings:forPlistsAtPath:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00009818", 
+      "signature": "void __cdecl _deleteUserLibraryPreferencesForContainerWithIdentifier:applicationIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "_deleteUserLibraryPreferencesForContainerWithIdentifier:applicationIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00009954", 
+      "signature": "void __cdecl _switchUserLibraryPreferencesToDefault:newContainer:applicationIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5)", 
+      "external": false, 
+      "name": "_switchUserLibraryPreferencesToDefault:newContainer:applicationIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00009b84", 
+      "signature": "ID __cdecl _replacementPartForPath:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "_replacementPartForPath:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00009c78", 
+      "signature": "void __cdecl createNewContainerWithName:andIdentifier:forApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5)", 
+      "external": false, 
+      "name": "createNewContainerWithName:andIdentifier:forApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00009df0", 
+      "signature": "ID __cdecl createNewContainerWithName:forApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "createNewContainerWithName:forApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "00009eb8", 
+      "signature": "void __cdecl deleteContentOfContainerWithIdentifier:forApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "deleteContentOfContainerWithIdentifier:forApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000a08c", 
+      "signature": "void __cdecl deleteContainerWithIdentifier:forApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "deleteContainerWithIdentifier:forApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000a264", 
+      "signature": "void __cdecl wipeContainerWithIdentifier:forApplicationWithIdentifier:shouldRepopulate:(ID param_1, SEL param_2, ID param_3, ID param_4, bool param_5)", 
+      "external": false, 
+      "name": "wipeContainerWithIdentifier:forApplicationWithIdentifier:shouldRepopulate:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000a40c", 
+      "signature": "ID __cdecl makeDefaultForContainerWithIdentifier:forApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "makeDefaultForContainerWithIdentifier:forApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000aec8", 
+      "signature": "bool __cdecl applicationHasDeviceIdentifier:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "applicationHasDeviceIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000afdc", 
+      "signature": "ID __cdecl deviceIdentifierToUseForContainerWithIdentifier:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "deviceIdentifierToUseForContainerWithIdentifier:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000b1c0", 
+      "signature": "bool __cdecl setDeviceIdentifier:ofContainerWithIdentifier:andApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5)", 
+      "external": false, 
+      "name": "setDeviceIdentifier:ofContainerWithIdentifier:andApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000b368", 
+      "signature": "void __cdecl setContainerSettings:forContainerWithIdentifier:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5)", 
+      "external": false, 
+      "name": "setContainerSettings:forContainerWithIdentifier:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000b548", 
+      "signature": "void __cdecl enumerate:pathsAssociatedToContainerWithIdentifier:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, undefined4 param_4, ID param_5, ID param_6)", 
+      "external": false, 
+      "name": "enumerate:pathsAssociatedToContainerWithIdentifier:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000b9bc", 
+      "signature": "ID __cdecl pathsAssociatedToContainerWithIdentifier:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "pathsAssociatedToContainerWithIdentifier:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000bb20", 
+      "signature": "void __cdecl _enumerate:filesOfContainerPath:cachedProperties:(ID param_1, SEL param_2, ID param_3, undefined4 param_4, ID param_5, ID param_6)", 
+      "external": false, 
+      "name": "_enumerate:filesOfContainerPath:cachedProperties:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000bd84", 
+      "signature": "unsigned long long __cdecl _sizeOfContainerDirectoryAtPath:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "_sizeOfContainerDirectoryAtPath:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000c014", 
+      "signature": "void __cdecl sizeOccupiedByContainerWithIdentifier:ofApplicationWithIdentifier:completionHandler:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5, undefined4 param_6)", 
+      "external": false, 
+      "name": "sizeOccupiedByContainerWithIdentifier:ofApplicationWithIdentifier:completionHandler:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000c258", 
+      "signature": "ID __cdecl displayNameForContainerWithName:isDefaultContainer:shouldUseShortVersion:(ID param_1, SEL param_2, ID param_3, bool param_4, bool param_5)", 
+      "external": false, 
+      "name": "displayNameForContainerWithName:isDefaultContainer:shouldUseShortVersion:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000c374", 
+      "signature": "ID __cdecl displayNameForContainerWithIdentifier:ofApplicationWithIdentifier:shouldUseShortVersion:(ID param_1, SEL param_2, ID param_3, ID param_4, bool param_5)", 
+      "external": false, 
+      "name": "displayNameForContainerWithIdentifier:ofApplicationWithIdentifier:shouldUseShortVersion:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000c474", 
+      "signature": "ID __cdecl displayNameForContainerInNotificationWithIdentifier:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "displayNameForContainerInNotificationWithIdentifier:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000c634", 
+      "signature": "ID __cdecl containerNameToDisplayInNotificationWithUserInfoOrContext:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "containerNameToDisplayInNotificationWithUserInfoOrContext:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000c714", 
+      "signature": "bool __cdecl isKeychainVersionUpToDate(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "isKeychainVersionUpToDate", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000c76c", 
+      "signature": "void __cdecl updateKeychainVersion(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "updateKeychainVersion", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000c780", 
+      "signature": "void __cdecl flushCFPrefsdCacheForApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "flushCFPrefsdCacheForApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000ca84", 
+      "signature": "void __cdecl _initUserNotificationsServerConnection(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "_initUserNotificationsServerConnection", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000cbf8", 
+      "signature": "ID __cdecl _userNotificationsSyncRemoteProxy(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "_userNotificationsSyncRemoteProxy", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000cc80", 
+      "signature": "void __cdecl unregisterFromNotificationsIfNeededForContainerIdentifier:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "unregisterFromNotificationsIfNeededForContainerIdentifier:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000cd14", 
+      "signature": "void __cdecl switchBadgesOfContainerWithIdentifier:andContainerWithIdentifier:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4, ID param_5)", 
+      "external": false, 
+      "name": "switchBadgesOfContainerWithIdentifier:andContainerWithIdentifier:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000cdd4", 
+      "signature": "void __cdecl resetBadgeOfContainerWithIdentifier:ofApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "resetBadgeOfContainerWithIdentifier:ofApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000ce68", 
+      "signature": "void __cdecl reloadAccountsdDaemon(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "reloadAccountsdDaemon", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000cef4", 
+      "signature": "void __cdecl reloadAppstoreDaemons(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "reloadAppstoreDaemons", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000cf80", 
+      "signature": "void __cdecl reloadMusicDaemons(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "reloadMusicDaemons", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000d00c", 
+      "signature": "void __cdecl reloadGameDaemons(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": "reloadGameDaemons", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000d098", 
+      "signature": "void __cdecl reloadApplicationWithIdentifier:(ID param_1, SEL param_2, ID param_3)", 
+      "external": false, 
+      "name": "reloadApplicationWithIdentifier:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000d168", 
+      "signature": "void __cdecl reloadApplicationWithIdentifier:ifContainerIsActive:(ID param_1, SEL param_2, ID param_3, ID param_4)", 
+      "external": false, 
+      "name": "reloadApplicationWithIdentifier:ifContainerIsActive:", 
+      "namespace": "CraneManager"
+    }, 
+    {
+      "address": "0000d21c", 
+      "signature": "void __cdecl .cxx_destruct(ID param_1, SEL param_2)", 
+      "external": false, 
+      "name": ".cxx_destruct", 
+      "namespace": "CraneManager"
+    }
+  ], 
+  "<EXTERNAL>": [
+    {
+      "address": "0000dedc", 
+      "signature": "undefined _CFBundleGetIdentifier(void)", 
+      "external": false, 
+      "name": "_CFBundleGetIdentifier", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000dee8", 
+      "signature": "undefined _CFBundleGetMainBundle(void)", 
+      "external": false, 
+      "name": "_CFBundleGetMainBundle", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000def4", 
+      "signature": "undefined _CFNotificationCenterAddObserver(void)", 
+      "external": false, 
+      "name": "_CFNotificationCenterAddObserver", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df00", 
+      "signature": "undefined _CFNotificationCenterGetDarwinNotifyCenter(void)", 
+      "external": false, 
+      "name": "_CFNotificationCenterGetDarwinNotifyCenter", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df0c", 
+      "signature": "undefined _CFNotificationCenterPostNotification(void)", 
+      "external": false, 
+      "name": "_CFNotificationCenterPostNotification", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df18", 
+      "signature": "undefined _CFNotificationCenterRemoveObserver(void)", 
+      "external": false, 
+      "name": "_CFNotificationCenterRemoveObserver", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df24", 
+      "signature": "undefined _MSFindSymbol(void)", 
+      "external": false, 
+      "name": "_MSFindSymbol", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df30", 
+      "signature": "undefined _MSGetImageByName(void)", 
+      "external": false, 
+      "name": "_MSGetImageByName", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df3c", 
+      "signature": "undefined _NSClassFromString(void)", 
+      "external": false, 
+      "name": "_NSClassFromString", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df48", 
+      "signature": "undefined _NSLog(void)", 
+      "external": false, 
+      "name": "_NSLog", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df54", 
+      "signature": "void __Block_object_assign(void * param_1, void * param_2, int param_3)", 
+      "external": false, 
+      "name": "__Block_object_assign", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df60", 
+      "signature": "void __Block_object_dispose(void * param_1, int param_2)", 
+      "external": false, 
+      "name": "__Block_object_dispose", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df6c", 
+      "signature": "undefined __CFGetTSD(void)", 
+      "external": false, 
+      "name": "__CFGetTSD", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df78", 
+      "signature": "undefined __CFSetTSD(void)", 
+      "external": false, 
+      "name": "__CFSetTSD", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df84", 
+      "signature": "undefined __NSGetArgv(void)", 
+      "external": false, 
+      "name": "__NSGetArgv", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000df9c", 
+      "signature": "noreturn undefined ___stack_chk_fail(void)", 
+      "external": false, 
+      "name": "___stack_chk_fail", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000dfa8", 
+      "signature": "int _access(char * param_1, int param_2)", 
+      "external": false, 
+      "name": "_access", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000dfb4", 
+      "signature": "undefined _dispatch_async(void)", 
+      "external": false, 
+      "name": "_dispatch_async", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000dfc0", 
+      "signature": "dispatch_queue_t _dispatch_get_global_queue(dispatch_queue_priority_t priority, ulong flags)", 
+      "external": false, 
+      "name": "_dispatch_get_global_queue", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000dfcc", 
+      "signature": "undefined _dispatch_once(void)", 
+      "external": false, 
+      "name": "_dispatch_once", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000dfd8", 
+      "signature": "undefined _dlopen(void)", 
+      "external": false, 
+      "name": "_dlopen", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000dfe4", 
+      "signature": "undefined _dlsym(void)", 
+      "external": false, 
+      "name": "_dlsym", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000dff0", 
+      "signature": "pid_t _getpid(void)", 
+      "external": false, 
+      "name": "_getpid", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000dffc", 
+      "signature": "undefined _libSandy_applyProfile(void)", 
+      "external": false, 
+      "name": "_libSandy_applyProfile", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e008", 
+      "signature": "void * _malloc(size_t param_1)", 
+      "external": false, 
+      "name": "_malloc", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e014", 
+      "signature": "undefined _objc_alloc(void)", 
+      "external": false, 
+      "name": "_objc_alloc", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e020", 
+      "signature": "undefined _objc_alloc_init(void)", 
+      "external": false, 
+      "name": "_objc_alloc_init", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e02c", 
+      "signature": "undefined _objc_allocateProtocol(void)", 
+      "external": false, 
+      "name": "_objc_allocateProtocol", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e038", 
+      "signature": "undefined _objc_autorelease(void)", 
+      "external": false, 
+      "name": "_objc_autorelease", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e044", 
+      "signature": "undefined _objc_autoreleaseReturnValue(void)", 
+      "external": false, 
+      "name": "_objc_autoreleaseReturnValue", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e050", 
+      "signature": "undefined _objc_enumerationMutation(void)", 
+      "external": false, 
+      "name": "_objc_enumerationMutation", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e05c", 
+      "signature": "noreturn undefined _objc_exception_throw(void)", 
+      "external": false, 
+      "name": "_objc_exception_throw", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e068", 
+      "signature": "undefined _objc_getClass(void)", 
+      "external": false, 
+      "name": "_objc_getClass", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e074", 
+      "signature": "undefined _objc_getProtocol(void)", 
+      "external": false, 
+      "name": "_objc_getProtocol", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e080", 
+      "signature": "undefined _objc_msgSendSuper2(void)", 
+      "external": false, 
+      "name": "_objc_msgSendSuper2", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e08c", 
+      "signature": "undefined _objc_opt_class(void)", 
+      "external": false, 
+      "name": "_objc_opt_class", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e098", 
+      "signature": "undefined _objc_opt_isKindOfClass(void)", 
+      "external": false, 
+      "name": "_objc_opt_isKindOfClass", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e0a4", 
+      "signature": "undefined _objc_opt_new(void)", 
+      "external": false, 
+      "name": "_objc_opt_new", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e0b0", 
+      "signature": "undefined _objc_opt_respondsToSelector(void)", 
+      "external": false, 
+      "name": "_objc_opt_respondsToSelector", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e0bc", 
+      "signature": "undefined _objc_registerProtocol(void)", 
+      "external": false, 
+      "name": "_objc_registerProtocol", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e0c8", 
+      "signature": "undefined _objc_release(void)", 
+      "external": false, 
+      "name": "_objc_release", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e0d4", 
+      "signature": "undefined _objc_retain(void)", 
+      "external": false, 
+      "name": "_objc_retain", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e0e0", 
+      "signature": "undefined _objc_retainAutorelease(void)", 
+      "external": false, 
+      "name": "_objc_retainAutorelease", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e0ec", 
+      "signature": "undefined _objc_retainAutoreleaseReturnValue(void)", 
+      "external": false, 
+      "name": "_objc_retainAutoreleaseReturnValue", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e0f8", 
+      "signature": "undefined _objc_retainAutoreleasedReturnValue(void)", 
+      "external": false, 
+      "name": "_objc_retainAutoreleasedReturnValue", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e104", 
+      "signature": "undefined _objc_retainBlock(void)", 
+      "external": false, 
+      "name": "_objc_retainBlock", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e110", 
+      "signature": "undefined _objc_storeStrong(void)", 
+      "external": false, 
+      "name": "_objc_storeStrong", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e11c", 
+      "signature": "undefined _protocol_addProtocol(void)", 
+      "external": false, 
+      "name": "_protocol_addProtocol", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e128", 
+      "signature": "int _rename(char * param_1, char * param_2)", 
+      "external": false, 
+      "name": "_rename", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e134", 
+      "signature": "undefined _sandbox_check(void)", 
+      "external": false, 
+      "name": "_sandbox_check", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e140", 
+      "signature": "size_t _strlcat(char * param_1, char * param_2, size_t param_3)", 
+      "external": false, 
+      "name": "_strlcat", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e14c", 
+      "signature": "size_t _strlcpy(char * param_1, char * param_2, size_t param_3)", 
+      "external": false, 
+      "name": "_strlcpy", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e158", 
+      "signature": "size_t _strlen(char * param_1)", 
+      "external": false, 
+      "name": "_strlen", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e164", 
+      "signature": "int _strncmp(char * param_1, char * param_2, size_t param_3)", 
+      "external": false, 
+      "name": "_strncmp", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "0000e170", 
+      "signature": "int _usleep(useconds_t param_1)", 
+      "external": false, 
+      "name": "_usleep", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020000", 
+      "signature": "undefined _CFBundleGetIdentifier(void)", 
+      "external": false, 
+      "name": "_CFBundleGetIdentifier", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020008", 
+      "signature": "undefined _CFBundleGetMainBundle(void)", 
+      "external": false, 
+      "name": "_CFBundleGetMainBundle", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020010", 
+      "signature": "undefined _CFNotificationCenterAddObserver(void)", 
+      "external": false, 
+      "name": "_CFNotificationCenterAddObserver", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020018", 
+      "signature": "undefined _CFNotificationCenterGetDarwinNotifyCenter(void)", 
+      "external": false, 
+      "name": "_CFNotificationCenterGetDarwinNotifyCenter", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020020", 
+      "signature": "undefined _CFNotificationCenterPostNotification(void)", 
+      "external": false, 
+      "name": "_CFNotificationCenterPostNotification", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020028", 
+      "signature": "undefined _CFNotificationCenterRemoveObserver(void)", 
+      "external": false, 
+      "name": "_CFNotificationCenterRemoveObserver", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020030", 
+      "signature": "undefined _MSFindSymbol(void)", 
+      "external": false, 
+      "name": "_MSFindSymbol", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020038", 
+      "signature": "undefined _MSGetImageByName(void)", 
+      "external": false, 
+      "name": "_MSGetImageByName", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020040", 
+      "signature": "undefined _NSClassFromString(void)", 
+      "external": false, 
+      "name": "_NSClassFromString", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020068", 
+      "signature": "undefined _NSLog(void)", 
+      "external": false, 
+      "name": "_NSLog", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020150", 
+      "signature": "void __Block_object_assign(void * param_1, void * param_2, int param_3)", 
+      "external": false, 
+      "name": "__Block_object_assign", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020158", 
+      "signature": "void __Block_object_dispose(void * param_1, int param_2)", 
+      "external": false, 
+      "name": "__Block_object_dispose", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020160", 
+      "signature": "undefined __CFGetTSD(void)", 
+      "external": false, 
+      "name": "__CFGetTSD", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020168", 
+      "signature": "undefined __CFSetTSD(void)", 
+      "external": false, 
+      "name": "__CFSetTSD", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020180", 
+      "signature": "undefined __NSGetArgv(void)", 
+      "external": false, 
+      "name": "__NSGetArgv", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020188", 
+      "signature": "void __Unwind_Resume(_Unwind_Exception * exception_object)", 
+      "external": false, 
+      "name": "__Unwind_Resume", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000201a8", 
+      "signature": "noreturn undefined ___stack_chk_fail(void)", 
+      "external": false, 
+      "name": "___stack_chk_fail", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000201c8", 
+      "signature": "int _access(char * param_1, int param_2)", 
+      "external": false, 
+      "name": "_access", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000201d0", 
+      "signature": "undefined _dispatch_async(void)", 
+      "external": false, 
+      "name": "_dispatch_async", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000201d8", 
+      "signature": "dispatch_queue_t _dispatch_get_global_queue(dispatch_queue_priority_t priority, ulong flags)", 
+      "external": false, 
+      "name": "_dispatch_get_global_queue", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000201e0", 
+      "signature": "undefined _dispatch_once(void)", 
+      "external": false, 
+      "name": "_dispatch_once", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000201e8", 
+      "signature": "undefined _dlopen(void)", 
+      "external": false, 
+      "name": "_dlopen", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000201f0", 
+      "signature": "undefined _dlsym(void)", 
+      "external": false, 
+      "name": "_dlsym", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000201f8", 
+      "signature": "pid_t _getpid(void)", 
+      "external": false, 
+      "name": "_getpid", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020210", 
+      "signature": "undefined _libSandy_applyProfile(void)", 
+      "external": false, 
+      "name": "_libSandy_applyProfile", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020218", 
+      "signature": "void * _malloc(size_t param_1)", 
+      "external": false, 
+      "name": "_malloc", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020220", 
+      "signature": "undefined _objc_alloc(void)", 
+      "external": false, 
+      "name": "_objc_alloc", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020228", 
+      "signature": "undefined _objc_alloc_init(void)", 
+      "external": false, 
+      "name": "_objc_alloc_init", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020230", 
+      "signature": "undefined _objc_allocateProtocol(void)", 
+      "external": false, 
+      "name": "_objc_allocateProtocol", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020238", 
+      "signature": "undefined _objc_autorelease(void)", 
+      "external": false, 
+      "name": "_objc_autorelease", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020240", 
+      "signature": "undefined _objc_autoreleaseReturnValue(void)", 
+      "external": false, 
+      "name": "_objc_autoreleaseReturnValue", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020248", 
+      "signature": "undefined _objc_enumerationMutation(void)", 
+      "external": false, 
+      "name": "_objc_enumerationMutation", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020250", 
+      "signature": "noreturn undefined _objc_exception_throw(void)", 
+      "external": false, 
+      "name": "_objc_exception_throw", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020258", 
+      "signature": "undefined _objc_getClass(void)", 
+      "external": false, 
+      "name": "_objc_getClass", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020260", 
+      "signature": "undefined _objc_getProtocol(void)", 
+      "external": false, 
+      "name": "_objc_getProtocol", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020268", 
+      "signature": "undefined _objc_msgSend(void)", 
+      "external": false, 
+      "name": "_objc_msgSend", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020270", 
+      "signature": "undefined _objc_msgSendSuper2(void)", 
+      "external": false, 
+      "name": "_objc_msgSendSuper2", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020278", 
+      "signature": "undefined _objc_opt_class(void)", 
+      "external": false, 
+      "name": "_objc_opt_class", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020280", 
+      "signature": "undefined _objc_opt_isKindOfClass(void)", 
+      "external": false, 
+      "name": "_objc_opt_isKindOfClass", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020288", 
+      "signature": "undefined _objc_opt_new(void)", 
+      "external": false, 
+      "name": "_objc_opt_new", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020290", 
+      "signature": "undefined _objc_opt_respondsToSelector(void)", 
+      "external": false, 
+      "name": "_objc_opt_respondsToSelector", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020298", 
+      "signature": "undefined _objc_registerProtocol(void)", 
+      "external": false, 
+      "name": "_objc_registerProtocol", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202a0", 
+      "signature": "undefined _objc_release(void)", 
+      "external": false, 
+      "name": "_objc_release", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202a8", 
+      "signature": "undefined _objc_retain(void)", 
+      "external": false, 
+      "name": "_objc_retain", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202b0", 
+      "signature": "undefined _objc_retainAutorelease(void)", 
+      "external": false, 
+      "name": "_objc_retainAutorelease", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202b8", 
+      "signature": "undefined _objc_retainAutoreleaseReturnValue(void)", 
+      "external": false, 
+      "name": "_objc_retainAutoreleaseReturnValue", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202c0", 
+      "signature": "undefined _objc_retainAutoreleasedReturnValue(void)", 
+      "external": false, 
+      "name": "_objc_retainAutoreleasedReturnValue", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202c8", 
+      "signature": "undefined _objc_retainBlock(void)", 
+      "external": false, 
+      "name": "_objc_retainBlock", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202d0", 
+      "signature": "undefined _objc_storeStrong(void)", 
+      "external": false, 
+      "name": "_objc_storeStrong", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202d8", 
+      "signature": "undefined _protocol_addProtocol(void)", 
+      "external": false, 
+      "name": "_protocol_addProtocol", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202e0", 
+      "signature": "int _rename(char * param_1, char * param_2)", 
+      "external": false, 
+      "name": "_rename", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202e8", 
+      "signature": "undefined _sandbox_check(void)", 
+      "external": false, 
+      "name": "_sandbox_check", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202f0", 
+      "signature": "size_t _strlcat(char * param_1, char * param_2, size_t param_3)", 
+      "external": false, 
+      "name": "_strlcat", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "000202f8", 
+      "signature": "size_t _strlcpy(char * param_1, char * param_2, size_t param_3)", 
+      "external": false, 
+      "name": "_strlcpy", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020300", 
+      "signature": "size_t _strlen(char * param_1)", 
+      "external": false, 
+      "name": "_strlen", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020308", 
+      "signature": "int _strncmp(char * param_1, char * param_2, size_t param_3)", 
+      "external": false, 
+      "name": "_strncmp", 
+      "namespace": "<EXTERNAL>"
+    }, 
+    {
+      "address": "00020310", 
+      "signature": "int _usleep(useconds_t param_1)", 
+      "external": false, 
+      "name": "_usleep", 
+      "namespace": "<EXTERNAL>"
+    }
+  ]
+}

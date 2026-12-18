@@ -1,0 +1,132 @@
+{
+  "classes": [
+    {
+      "name": "VZPasscodeManager",
+      "methods": [
+        {
+          "selector": "isNativePasscodeSet",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x69bc",
+          "kind": "-"
+        },
+        {
+          "selector": "isPasscodeSet",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x69dc",
+          "kind": "-"
+        },
+        {
+          "selector": "getPasscode",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6a18",
+          "kind": "-"
+        },
+        {
+          "selector": "isPasscodeNumeric:",
+          "type_encoding": "B24@0:8@16",
+          "implementation": "0x6a90",
+          "kind": "-"
+        },
+        {
+          "selector": "setPasscode:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x6ae0",
+          "kind": "-"
+        },
+        {
+          "selector": "changePasscodeFrom:to:outError:",
+          "type_encoding": "B40@0:8@16@24^@32",
+          "implementation": "0x6b74",
+          "kind": "-"
+        },
+        {
+          "selector": "doesPasscodeMatch:",
+          "type_encoding": "B24@0:8@16",
+          "implementation": "0x6b90",
+          "kind": "-"
+        },
+        {
+          "selector": "encryptData:key:iv:",
+          "type_encoding": "@40@0:8@16@24@32",
+          "implementation": "0x6bb8",
+          "kind": "-"
+        },
+        {
+          "selector": "decryptData:key:iv:",
+          "type_encoding": "@40@0:8@16@24@32",
+          "implementation": "0x6cec",
+          "kind": "-"
+        },
+        {
+          "selector": "sharedInstance",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6964",
+          "kind": "+"
+        }
+      ],
+      "superclass": "NSObject",
+      "properties": [],
+      "ivars": [],
+      "protocols": []
+    },
+    {
+      "name": "VZPrefsManager",
+      "methods": [
+        {
+          "selector": "isTweak",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x6e78",
+          "kind": "-"
+        },
+        {
+          "selector": "prefsPath",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6ea8",
+          "kind": "-"
+        },
+        {
+          "selector": "getPrefs",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6eec",
+          "kind": "-"
+        },
+        {
+          "selector": "setPrefsObject:forKey:",
+          "type_encoding": "v32@0:8@16@24",
+          "implementation": "0x6f30",
+          "kind": "-"
+        },
+        {
+          "selector": "removePrefsObjectForKey:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x6f9c",
+          "kind": "-"
+        },
+        {
+          "selector": "prefsObjectForKey:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x6ff0",
+          "kind": "-"
+        },
+        {
+          "selector": "savePrefs:",
+          "type_encoding": "B24@0:8@16",
+          "implementation": "0x7020",
+          "kind": "-"
+        },
+        {
+          "selector": "sharedInstance",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6e20",
+          "kind": "+"
+        }
+      ],
+      "superclass": "NSObject",
+      "properties": [],
+      "ivars": [],
+      "protocols": []
+    }
+  ],
+  "categories": [],
+  "errors": []
+}

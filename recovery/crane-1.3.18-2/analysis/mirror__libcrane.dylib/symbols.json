@@ -1,0 +1,722 @@
+[
+  {
+    "name": "radr://5614542",
+    "address": "0x5614542",
+    "type": 60
+  },
+  {
+    "name": "_CFXPreferences_flushCachesForAppIdentifier_user",
+    "address": "0x4ba4",
+    "type": 15
+  },
+  {
+    "name": "_CFXPreferences_flushCachesForAppIdentifier_user_sym",
+    "address": "0x190c0",
+    "type": 15
+  },
+  {
+    "name": "_LSApplicationProxy_class",
+    "address": "0x190d0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CraneManager",
+    "address": "0x18b08",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._CRBundle",
+    "address": "0x18b00",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._cranehelperdGlobalXpcConnection",
+    "address": "0x18ae8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._isObservingPreferenceChanges",
+    "address": "0x18ad8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._isRunningInRunningBoardd",
+    "address": "0x18ae4",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._isRunningInSettings",
+    "address": "0x18ae0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._isRunningInSpringBoard",
+    "address": "0x18adc",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._observers",
+    "address": "0x18afc",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._preferences",
+    "address": "0x18af4",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._preferencesLock",
+    "address": "0x18af8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._unsandboxHandler",
+    "address": "0x18b04",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._userNotificationsServerClass",
+    "address": "0x18af0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CraneManager._userNotificationsServerXpcConnection",
+    "address": "0x18aec",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CraneManager",
+    "address": "0x18b30",
+    "type": 15
+  },
+  {
+    "name": "__sanityCheckString",
+    "address": "0x49cc",
+    "type": 15
+  },
+  {
+    "name": "_applicationKeyForApplicationWithIdentifier",
+    "address": "0x7294",
+    "type": 15
+  },
+  {
+    "name": "_containerPathForContainer",
+    "address": "0xd4b8",
+    "type": 15
+  },
+  {
+    "name": "_containerWithIdentifierInArray",
+    "address": "0x5218",
+    "type": 15
+  },
+  {
+    "name": "_cranehelperd_started",
+    "address": "0x68bc",
+    "type": 15
+  },
+  {
+    "name": "_createDirectoryIfNotExists",
+    "address": "0xd55c",
+    "type": 15
+  },
+  {
+    "name": "_g_errorStore",
+    "address": "0x190c8",
+    "type": 15
+  },
+  {
+    "name": "_initUNProtocol",
+    "address": "0xd884",
+    "type": 15
+  },
+  {
+    "name": "_lc_safe_getBundleIdentifier",
+    "address": "0x44a8",
+    "type": 15
+  },
+  {
+    "name": "_localize",
+    "address": "0xd2e0",
+    "type": 15
+  },
+  {
+    "name": "_moveOrCopyItemAtPath",
+    "address": "0x44cc",
+    "type": 15
+  },
+  {
+    "name": "_normalizedContainerID",
+    "address": "0xd694",
+    "type": 15
+  },
+  {
+    "name": "_preferenceDirectoryForContainerPath",
+    "address": "0x45c8",
+    "type": 15
+  },
+  {
+    "name": "_preferencesObserver",
+    "address": "0x18b58",
+    "type": 15
+  },
+  {
+    "name": "_requestAuthentication",
+    "address": "0xd6dc",
+    "type": 15
+  },
+  {
+    "name": "_sanityCheckArray",
+    "address": "0x4a44",
+    "type": 15
+  },
+  {
+    "name": "_sanityCheckDictionary",
+    "address": "0x4af4",
+    "type": 15
+  },
+  {
+    "name": "_sanityCheckMutableArray",
+    "address": "0x4a9c",
+    "type": 15
+  },
+  {
+    "name": "_sanityCheckMutableDictionary",
+    "address": "0x4b4c",
+    "type": 15
+  },
+  {
+    "name": "_sanityCheckString",
+    "address": "0x4a3c",
+    "type": 15
+  },
+  {
+    "name": "_sanityCheckStringAllowEmpty",
+    "address": "0x4a34",
+    "type": 15
+  },
+  {
+    "name": "_shared_displayNameForApplicationWithIdentifier",
+    "address": "0xdc38",
+    "type": 15
+  },
+  {
+    "name": "_shared_identifiersOfAllSupportedApplications",
+    "address": "0xdcc8",
+    "type": 15
+  },
+  {
+    "name": "_shared_isApplicationProxySupportedByCrane",
+    "address": "0xdb3c",
+    "type": 15
+  },
+  {
+    "name": "_shared_loadAltList",
+    "address": "0xd9cc",
+    "type": 15
+  },
+  {
+    "name": "_shared_loadCoreServices",
+    "address": "0xd94c",
+    "type": 15
+  },
+  {
+    "name": "_wipeContainerDirectoryAtPath",
+    "address": "0x45d4",
+    "type": 15
+  },
+  {
+    "name": "_CFBundleGetIdentifier",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFBundleGetMainBundle",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFNotificationCenterAddObserver",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFNotificationCenterGetDarwinNotifyCenter",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFNotificationCenterPostNotification",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFNotificationCenterRemoveObserver",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_MSFindSymbol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_MSGetImageByName",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSClassFromString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileGroupOwnerAccountID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileOwnerAccountID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFilePosixPermissions",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSLocalizedDescriptionKey",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSLog",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSURLFileAllocatedSizeKey",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSURLIsRegularFileKey",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSURLTotalFileAllocatedSizeKey",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_LAContext",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSArray",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSBundle",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSConstantArray",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSConstantDictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSConstantIntegerNumber",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSDictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSError",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSException",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSFileManager",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSHashTable",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSLock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableArray",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableDictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableSet",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSObject",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSPropertyListSerialization",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSThread",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSURL",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSUUID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSXPCConnection",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSXPCInterface",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_NSObject",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_SANDBOX_CHECK_NO_REPORT",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__Block_object_assign",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__Block_object_dispose",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__CFGetTSD",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__CFSetTSD",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__NSConcreteGlobalBlock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__NSConcreteStackBlock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__NSGetArgv",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__Unwind_Resume",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___CFConstantStringClassReference",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___kCFBooleanFalse",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___objc_personality_v0",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_fail",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_guard",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__dispatch_main_q",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__objc_empty_cache",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_access",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_async",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_get_global_queue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_once",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dlopen",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dlsym",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_getpid",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kCFCoreFoundationVersionNumber",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kCFPreferencesCurrentUser",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_libSandy_applyProfile",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_malloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_alloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_alloc_init",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_allocateProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autorelease",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autoreleaseReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_enumerationMutation",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_exception_throw",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_getClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_getProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_msgSend",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_msgSendSuper2",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_class",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_isKindOfClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_new",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_respondsToSelector",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_registerProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_release",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retain",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutorelease",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutoreleaseReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutoreleasedReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainBlock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_storeStrong",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_protocol_addProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_rename",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_sandbox_check",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlcat",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlcpy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlen",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strncmp",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_usleep",
+    "address": "0x0",
+    "type": 1
+  }
+]

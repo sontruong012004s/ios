@@ -1,0 +1,118 @@
+#com.apple.usernotifications.aps.dev
+%com.apple.private.security.no-sandbox
+%s (%s)
+%s - %s (%s)
+--create
+--create <app-id> <container-name>
+--delete
+--delete <app-id> (name:<container-name> / <container-id>)
+--list
+--list <optional:app-id>
+--switch
+--switch <app-id> (name:<container-name> / <container-id>)
+--wipe
+--wipe <app-id> (name:<container-name> / <container-id>)
+-com.apple.private.security.container-required
+-com.apple.private.security.storage.AppBundles
+/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+/System/Library/Frameworks/Foundation.framework/Foundation
+/usr/lib/dyld
+/usr/lib/libSystem.B.dylib
+/usr/lib/libobjc.A.dylib
+3com.apple.usernotifications.usernotificationservice
+4com.apple.private.security.storage.AppDataContainers
+4com.apple.security.exception.mach-lookup.global-name0
+5com.apple.usernotifications.remotenotificationservice
+;com.apple.usernotifications.delegate.com.apple.donotdisturb
+;com.apple.usernotifications.usernotificationsettingsservice
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+</array>
+</dict>
+</plist>
+<array>
+<dict>
+<false/>
+<key>com.apple.private.security.container-required</key>
+<key>com.apple.private.security.no-sandbox</key>
+<key>com.apple.private.security.storage.AppBundles</key>
+<key>com.apple.private.security.storage.AppDataContainers</key>
+<key>com.apple.security.exception.mach-lookup.global-name</key>
+<key>platform-application</key>
+<plist version="1.0">
+<string>com.apple.SBUserNotification</string>
+<string>com.apple.usernotifications.aps.dev</string>
+<string>com.apple.usernotifications.aps</string>
+<string>com.apple.usernotifications.delegate.com.apple.donotdisturb</string>
+<string>com.apple.usernotifications.remotenotificationservice</string>
+<string>com.apple.usernotifications.usernotificationservice</string>
+<string>com.apple.usernotifications.usernotificationsettingsservice</string>
+<string>com.opa334.cranehelperd.xpc</string>
+<true/>
+@loader_path/.jbroot/Library/Frameworks
+@loader_path/.jbroot/usr/lib
+@rpath/libcrane.dylib
+E<?xml version="1.0" encoding="UTF-8"?>
+UTF8String
+Usage: cranectl
+_OBJC_CLASS_$_CraneManager
+_OBJC_CLASS_$_NSString
+__DATA
+__DATA_CONST
+__LINKEDIT
+__PAGEZERO
+__TEXT
+___CFConstantStringClassReference
+___stack_chk_fail
+___stack_chk_guard
+__cfstring
+__cstring
+__got
+__mh_execute_header
+__objc_classrefs__DATA
+__objc_imageinfo__DATA_CONST
+__objc_methname
+__objc_selrefs
+__objc_stubs
+__stubs
+__text
+__unwind_info
+_exit
+_main
+_mh_execute_header
+_objc_autoreleasePoolPop
+_objc_autoreleasePoolPush
+_objc_autoreleaseReturnValue
+_objc_enumerationMutation
+_objc_msgSend
+_objc_release
+_objc_retain
+_objc_retainAutorelease
+_objc_retainAutoreleasedReturnValue
+_printUsage
+_printf
+_puts
+_resolveContainer
+_strcmp
+com.apple.SBUserNotification
+com.apple.usernotifications.aps
+com.opa334.cranehelperd.xpc
+containerIdentifiersOfApplicationWithIdentifier:
+countByEnumeratingWithState:objects:count:
+cranectl
+createNewContainerWithName:forApplicationWithIdentifier:
+deleteContainerWithIdentifier:forApplicationWithIdentifier:
+displayNameForContainerWithIdentifier:ofApplicationWithIdentifier:shouldUseShortVersion:
+hasPrefix:
+identfiersOfApplicationsThatHaveNonDefaultContainers
+isEqualToString:
+name:
+platform-application
+printUsage
+radr://5614542
+resolveContainer
+setActiveContainerIdentifier:forApplicationWithIdentifier:
+sharedManager
+stringWithUTF8String:
+subject.CN
+substringFromIndex:
+wipeContainerWithIdentifier:forApplicationWithIdentifier:shouldRepopulate:

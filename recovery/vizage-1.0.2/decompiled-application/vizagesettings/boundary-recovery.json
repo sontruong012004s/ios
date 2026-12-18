@@ -1,0 +1,13 @@
+{
+  "additional_function_boundaries": 295, 
+  "errors": [
+    {
+      "reason": "inside existing function 006166d8", 
+      "address": "0x61671c"
+    }, 
+    {
+      "reason": "inside existing function 0061a3b0", 
+      "address": "0x61a430"
+    }
+  ]
+}

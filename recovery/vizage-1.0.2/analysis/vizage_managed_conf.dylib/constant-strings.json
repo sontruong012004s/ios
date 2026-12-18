@@ -1,0 +1,22 @@
+{
+  "0x8038": "appstored",
+  "0x8058": "/System/Library/PrivateFrameworks/AppleMediaServices.framework",
+  "0x8078": "itunesstored",
+  "0x8098": "/System/Library/PrivateFrameworks/iTunesStore.framework",
+  "0x80b8": "webkit",
+  "0x80d8": "appssodaemon",
+  "0x80f8": "driverkitd",
+  "0x8118": "coreauthd",
+  "0x8138": "/System/Library/Frameworks/LocalAuthentication.framework/Support/ModulePlugins/ModuleACM.bundle",
+  "0x8158": "com.apple.appstored",
+  "0x8178": "com.apple.Passbook",
+  "0x8198": "Result",
+  "0x81b8": "MCPasscodeManager",
+  "0x81d8": "pcodeData",
+  "0x81f8": "qrEjJtr83fZsxBDV",
+  "0x8218": "YNC4XW8TZqhqvttW",
+  "0x8238": "com.foxfort.vizage-app",
+  "0x8258": "/var/jb/var/mobile/Library/Preferences/com.foxfort.vizagesettings.plist",
+  "0x8278": "com.foxfort.vizagesettings.plist",
+  "0x8298": "com.foxfort.vizagesettings"
+}

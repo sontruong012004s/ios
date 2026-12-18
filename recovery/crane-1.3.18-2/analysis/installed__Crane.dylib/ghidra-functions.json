@@ -1,0 +1,835 @@
+[
+  {
+    "address": "00004000", 
+    "signature": "undefined FUN_00004000(void)", 
+    "external": false, 
+    "name": "FUN_00004000", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004040", 
+    "signature": "undefined FUN_00004040(void)", 
+    "external": false, 
+    "name": "FUN_00004040", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004080", 
+    "signature": "undefined FUN_00004080(void)", 
+    "external": false, 
+    "name": "FUN_00004080", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000040c0", 
+    "signature": "undefined FUN_000040c0(void)", 
+    "external": false, 
+    "name": "FUN_000040c0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004118", 
+    "signature": "undefined FUN_00004118(void)", 
+    "external": false, 
+    "name": "FUN_00004118", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004170", 
+    "signature": "undefined FUN_00004170(void)", 
+    "external": false, 
+    "name": "FUN_00004170", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000042ac", 
+    "signature": "undefined FUN_000042ac(void)", 
+    "external": false, 
+    "name": "FUN_000042ac", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000042b8", 
+    "signature": "undefined FUN_000042b8(void)", 
+    "external": false, 
+    "name": "FUN_000042b8", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000042c4", 
+    "signature": "undefined FUN_000042c4(void)", 
+    "external": false, 
+    "name": "FUN_000042c4", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000042d0", 
+    "signature": "undefined FUN_000042d0(void)", 
+    "external": false, 
+    "name": "FUN_000042d0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004384", 
+    "signature": "undefined FUN_00004384(void)", 
+    "external": false, 
+    "name": "FUN_00004384", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000044a8", 
+    "signature": "undefined _safe_getBundleIdentifier(void)", 
+    "external": false, 
+    "name": "_safe_getBundleIdentifier", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000044cc", 
+    "signature": "undefined _sandbox_container_path_for_pid_hook(void)", 
+    "external": false, 
+    "name": "_sandbox_container_path_for_pid_hook", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004538", 
+    "signature": "undefined FUN_00004538(void)", 
+    "external": false, 
+    "name": "FUN_00004538", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "0000484c", 
+    "signature": "undefined _localize(void)", 
+    "external": false, 
+    "name": "_localize", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004a24", 
+    "signature": "undefined _containerPathForContainer(void)", 
+    "external": false, 
+    "name": "_containerPathForContainer", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004ac8", 
+    "signature": "undefined _createDirectoryIfNotExists(void)", 
+    "external": false, 
+    "name": "_createDirectoryIfNotExists", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004c00", 
+    "signature": "undefined _normalizedContainerID(void)", 
+    "external": false, 
+    "name": "_normalizedContainerID", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004c48", 
+    "signature": "undefined _requestAuthentication(void)", 
+    "external": false, 
+    "name": "_requestAuthentication", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004d5c", 
+    "signature": "undefined FUN_00004d5c(void)", 
+    "external": false, 
+    "name": "FUN_00004d5c", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004de0", 
+    "signature": "undefined FUN_00004de0(void)", 
+    "external": false, 
+    "name": "FUN_00004de0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004df0", 
+    "signature": "undefined FUN_00004df0(void)", 
+    "external": false, 
+    "name": "FUN_00004df0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004df8", 
+    "signature": "undefined _initUNProtocol(void)", 
+    "external": false, 
+    "name": "_initUNProtocol", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004e20", 
+    "signature": "undefined FUN_00004e20(void)", 
+    "external": false, 
+    "name": "FUN_00004e20", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004ec0", 
+    "signature": "undefined _new_URLEnumeratorGetNextURL(void)", 
+    "external": false, 
+    "name": "_new_URLEnumeratorGetNextURL", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004f4c", 
+    "signature": "undefined _new_readdir_r(void)", 
+    "external": false, 
+    "name": "_new_readdir_r", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00004fcc", 
+    "signature": "undefined _new_readdir(void)", 
+    "external": false, 
+    "name": "_new_readdir", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005028", 
+    "signature": "undefined _new_unlink(void)", 
+    "external": false, 
+    "name": "_new_unlink", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005074", 
+    "signature": "undefined _initProtection(void)", 
+    "external": false, 
+    "name": "_initProtection", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005148", 
+    "signature": "undefined _HCHookFunctions(void)", 
+    "external": false, 
+    "name": "_HCHookFunctions", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005198", 
+    "signature": "undefined FUN_00005198(void)", 
+    "external": false, 
+    "name": "FUN_00005198", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000051ac", 
+    "signature": "undefined _CFBundleGetIdentifier(void)", 
+    "external": false, 
+    "name": "_CFBundleGetIdentifier", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000051b8", 
+    "signature": "undefined _CFBundleGetMainBundle(void)", 
+    "external": false, 
+    "name": "_CFBundleGetMainBundle", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000051c4", 
+    "signature": "undefined _CFStringFind(void)", 
+    "external": false, 
+    "name": "_CFStringFind", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000051d0", 
+    "signature": "undefined _CFURLGetString(void)", 
+    "external": false, 
+    "name": "_CFURLGetString", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000051dc", 
+    "signature": "undefined _MSHookFunction(void)", 
+    "external": false, 
+    "name": "_MSHookFunction", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000051e8", 
+    "signature": "undefined _NSHomeDirectory(void)", 
+    "external": false, 
+    "name": "_NSHomeDirectory", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000051f4", 
+    "signature": "void __Block_object_assign(void * param_1, void * param_2, int param_3)", 
+    "external": false, 
+    "name": "__Block_object_assign", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005200", 
+    "signature": "noreturn undefined ___stack_chk_fail(void)", 
+    "external": false, 
+    "name": "___stack_chk_fail", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "0000520c", 
+    "signature": "undefined _dispatch_async(void)", 
+    "external": false, 
+    "name": "_dispatch_async", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005218", 
+    "signature": "dispatch_queue_t _dispatch_get_global_queue(dispatch_queue_priority_t priority, ulong flags)", 
+    "external": false, 
+    "name": "_dispatch_get_global_queue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005224", 
+    "signature": "undefined _dispatch_once(void)", 
+    "external": false, 
+    "name": "_dispatch_once", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005230", 
+    "signature": "undefined _dlopen(void)", 
+    "external": false, 
+    "name": "_dlopen", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "0000523c", 
+    "signature": "undefined _dlsym(void)", 
+    "external": false, 
+    "name": "_dlsym", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005248", 
+    "signature": "char * _getenv(char * param_1)", 
+    "external": false, 
+    "name": "_getenv", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005254", 
+    "signature": "pid_t _getpid(void)", 
+    "external": false, 
+    "name": "_getpid", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005260", 
+    "signature": "void * _malloc(size_t param_1)", 
+    "external": false, 
+    "name": "_malloc", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "0000526c", 
+    "signature": "undefined _objc_alloc_init(void)", 
+    "external": false, 
+    "name": "_objc_alloc_init", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005278", 
+    "signature": "undefined _objc_allocateProtocol(void)", 
+    "external": false, 
+    "name": "_objc_allocateProtocol", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005284", 
+    "signature": "undefined _objc_autoreleaseReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_autoreleaseReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005290", 
+    "signature": "undefined _objc_getProtocol(void)", 
+    "external": false, 
+    "name": "_objc_getProtocol", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "0000529c", 
+    "signature": "undefined _objc_registerProtocol(void)", 
+    "external": false, 
+    "name": "_objc_registerProtocol", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000052a8", 
+    "signature": "undefined _objc_release(void)", 
+    "external": false, 
+    "name": "_objc_release", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000052b4", 
+    "signature": "undefined _objc_retain(void)", 
+    "external": false, 
+    "name": "_objc_retain", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000052c0", 
+    "signature": "undefined _objc_retainAutorelease(void)", 
+    "external": false, 
+    "name": "_objc_retainAutorelease", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000052cc", 
+    "signature": "undefined _objc_retainAutoreleasedReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_retainAutoreleasedReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000052d8", 
+    "signature": "undefined _protocol_addProtocol(void)", 
+    "external": false, 
+    "name": "_protocol_addProtocol", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000052e4", 
+    "signature": "int _setenv(char * param_1, char * param_2, int param_3)", 
+    "external": false, 
+    "name": "_setenv", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000052f0", 
+    "signature": "size_t _strlcat(char * param_1, char * param_2, size_t param_3)", 
+    "external": false, 
+    "name": "_strlcat", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000052fc", 
+    "signature": "size_t _strlcpy(char * param_1, char * param_2, size_t param_3)", 
+    "external": false, 
+    "name": "_strlcpy", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005308", 
+    "signature": "size_t _strlen(char * param_1)", 
+    "external": false, 
+    "name": "_strlen", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005314", 
+    "signature": "int _strncmp(char * param_1, char * param_2, size_t param_3)", 
+    "external": false, 
+    "name": "_strncmp", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005320", 
+    "signature": "char * _strncpy(char * param_1, char * param_2, size_t param_3)", 
+    "external": false, 
+    "name": "_strncpy", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "0000532c", 
+    "signature": "char * _strstr(char * param_1, char * param_2)", 
+    "external": false, 
+    "name": "_strstr", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005338", 
+    "signature": "int _unsetenv(char * param_1)", 
+    "external": false, 
+    "name": "_unsetenv", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00005360", 
+    "signature": "undefined FUN_00005360(void)", 
+    "external": false, 
+    "name": "FUN_00005360", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005380", 
+    "signature": "undefined FUN_00005380(void)", 
+    "external": false, 
+    "name": "FUN_00005380", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000053a0", 
+    "signature": "undefined FUN_000053a0(void)", 
+    "external": false, 
+    "name": "FUN_000053a0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000053c0", 
+    "signature": "undefined FUN_000053c0(void)", 
+    "external": false, 
+    "name": "FUN_000053c0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000053e0", 
+    "signature": "undefined FUN_000053e0(void)", 
+    "external": false, 
+    "name": "FUN_000053e0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005400", 
+    "signature": "undefined FUN_00005400(void)", 
+    "external": false, 
+    "name": "FUN_00005400", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005420", 
+    "signature": "undefined FUN_00005420(void)", 
+    "external": false, 
+    "name": "FUN_00005420", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005440", 
+    "signature": "undefined FUN_00005440(void)", 
+    "external": false, 
+    "name": "FUN_00005440", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005460", 
+    "signature": "undefined FUN_00005460(void)", 
+    "external": false, 
+    "name": "FUN_00005460", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005480", 
+    "signature": "undefined FUN_00005480(void)", 
+    "external": false, 
+    "name": "FUN_00005480", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000054a0", 
+    "signature": "undefined FUN_000054a0(void)", 
+    "external": false, 
+    "name": "FUN_000054a0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000054c0", 
+    "signature": "undefined FUN_000054c0(void)", 
+    "external": false, 
+    "name": "FUN_000054c0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000054e0", 
+    "signature": "undefined FUN_000054e0(void)", 
+    "external": false, 
+    "name": "FUN_000054e0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005500", 
+    "signature": "undefined FUN_00005500(void)", 
+    "external": false, 
+    "name": "FUN_00005500", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005520", 
+    "signature": "undefined FUN_00005520(void)", 
+    "external": false, 
+    "name": "FUN_00005520", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005540", 
+    "signature": "undefined FUN_00005540(void)", 
+    "external": false, 
+    "name": "FUN_00005540", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005560", 
+    "signature": "undefined FUN_00005560(void)", 
+    "external": false, 
+    "name": "FUN_00005560", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00005580", 
+    "signature": "undefined FUN_00005580(void)", 
+    "external": false, 
+    "name": "FUN_00005580", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "000055a0", 
+    "signature": "undefined FUN_000055a0(void)", 
+    "external": false, 
+    "name": "FUN_000055a0", 
+    "namespace": "Global"
+  }, 
+  {
+    "address": "00014000", 
+    "signature": "undefined _CFBundleGetIdentifier(void)", 
+    "external": false, 
+    "name": "_CFBundleGetIdentifier", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014008", 
+    "signature": "undefined _CFBundleGetMainBundle(void)", 
+    "external": false, 
+    "name": "_CFBundleGetMainBundle", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014010", 
+    "signature": "undefined _CFStringFind(void)", 
+    "external": false, 
+    "name": "_CFStringFind", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014018", 
+    "signature": "undefined _CFURLGetString(void)", 
+    "external": false, 
+    "name": "_CFURLGetString", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014020", 
+    "signature": "undefined _MSHookFunction(void)", 
+    "external": false, 
+    "name": "_MSHookFunction", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014040", 
+    "signature": "undefined _NSHomeDirectory(void)", 
+    "external": false, 
+    "name": "_NSHomeDirectory", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014080", 
+    "signature": "void __Block_object_assign(void * param_1, void * param_2, int param_3)", 
+    "external": false, 
+    "name": "__Block_object_assign", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000140a0", 
+    "signature": "noreturn undefined ___stack_chk_fail(void)", 
+    "external": false, 
+    "name": "___stack_chk_fail", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000140b8", 
+    "signature": "undefined _dispatch_async(void)", 
+    "external": false, 
+    "name": "_dispatch_async", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000140c0", 
+    "signature": "dispatch_queue_t _dispatch_get_global_queue(dispatch_queue_priority_t priority, ulong flags)", 
+    "external": false, 
+    "name": "_dispatch_get_global_queue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000140c8", 
+    "signature": "undefined _dispatch_once(void)", 
+    "external": false, 
+    "name": "_dispatch_once", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000140d0", 
+    "signature": "undefined _dlopen(void)", 
+    "external": false, 
+    "name": "_dlopen", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000140d8", 
+    "signature": "undefined _dlsym(void)", 
+    "external": false, 
+    "name": "_dlsym", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000140e0", 
+    "signature": "char * _getenv(char * param_1)", 
+    "external": false, 
+    "name": "_getenv", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000140e8", 
+    "signature": "pid_t _getpid(void)", 
+    "external": false, 
+    "name": "_getpid", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000140f0", 
+    "signature": "void * _malloc(size_t param_1)", 
+    "external": false, 
+    "name": "_malloc", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000140f8", 
+    "signature": "undefined _objc_alloc_init(void)", 
+    "external": false, 
+    "name": "_objc_alloc_init", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014100", 
+    "signature": "undefined _objc_allocateProtocol(void)", 
+    "external": false, 
+    "name": "_objc_allocateProtocol", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014108", 
+    "signature": "undefined _objc_autoreleaseReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_autoreleaseReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014110", 
+    "signature": "undefined _objc_getProtocol(void)", 
+    "external": false, 
+    "name": "_objc_getProtocol", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014118", 
+    "signature": "undefined _objc_msgSend(void)", 
+    "external": false, 
+    "name": "_objc_msgSend", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014120", 
+    "signature": "undefined _objc_registerProtocol(void)", 
+    "external": false, 
+    "name": "_objc_registerProtocol", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014128", 
+    "signature": "undefined _objc_release(void)", 
+    "external": false, 
+    "name": "_objc_release", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014130", 
+    "signature": "undefined _objc_retain(void)", 
+    "external": false, 
+    "name": "_objc_retain", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014138", 
+    "signature": "undefined _objc_retainAutorelease(void)", 
+    "external": false, 
+    "name": "_objc_retainAutorelease", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014140", 
+    "signature": "undefined _objc_retainAutoreleasedReturnValue(void)", 
+    "external": false, 
+    "name": "_objc_retainAutoreleasedReturnValue", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014148", 
+    "signature": "undefined _protocol_addProtocol(void)", 
+    "external": false, 
+    "name": "_protocol_addProtocol", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014168", 
+    "signature": "int _setenv(char * param_1, char * param_2, int param_3)", 
+    "external": false, 
+    "name": "_setenv", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014170", 
+    "signature": "size_t _strlcat(char * param_1, char * param_2, size_t param_3)", 
+    "external": false, 
+    "name": "_strlcat", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014178", 
+    "signature": "size_t _strlcpy(char * param_1, char * param_2, size_t param_3)", 
+    "external": false, 
+    "name": "_strlcpy", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014180", 
+    "signature": "size_t _strlen(char * param_1)", 
+    "external": false, 
+    "name": "_strlen", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014188", 
+    "signature": "int _strncmp(char * param_1, char * param_2, size_t param_3)", 
+    "external": false, 
+    "name": "_strncmp", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014190", 
+    "signature": "char * _strncpy(char * param_1, char * param_2, size_t param_3)", 
+    "external": false, 
+    "name": "_strncpy", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "00014198", 
+    "signature": "char * _strstr(char * param_1, char * param_2)", 
+    "external": false, 
+    "name": "_strstr", 
+    "namespace": "<EXTERNAL>"
+  }, 
+  {
+    "address": "000141a8", 
+    "signature": "int _unsetenv(char * param_1)", 
+    "external": false, 
+    "name": "_unsetenv", 
+    "namespace": "<EXTERNAL>"
+  }
+]

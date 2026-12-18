@@ -1,0 +1,288 @@
+[
+  {
+    "binary": "CraneApplication",
+    "installed_path": "payload/Applications/CraneApplication.app/CraneApplication",
+    "mirror_path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/CraneApplication",
+    "identical": false,
+    "installed_size": 70592,
+    "mirror_size": 70160,
+    "installed_dependencies": [
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/usr/lib/libobjc.A.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/System/Library/Frameworks/Intents.framework/Intents",
+      "/System/Library/Frameworks/UIKit.framework/UIKit"
+    ],
+    "mirror_dependencies": [
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/usr/lib/libobjc.A.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/System/Library/Frameworks/Intents.framework/Intents",
+      "/System/Library/Frameworks/UIKit.framework/UIKit"
+    ]
+  },
+  {
+    "binary": "CraneShortcuts",
+    "installed_path": "payload/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/CraneShortcuts",
+    "mirror_path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/CraneShortcuts",
+    "identical": false,
+    "installed_size": 91664,
+    "mirror_size": 91536,
+    "installed_dependencies": [
+      "/System/Library/Frameworks/Intents.framework/Intents",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/usr/lib/libobjc.A.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    ],
+    "mirror_dependencies": [
+      "/System/Library/Frameworks/Intents.framework/Intents",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/usr/lib/libobjc.A.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    ]
+  },
+  {
+    "binary": "Crane.dylib",
+    "installed_path": "payload/Library/MobileSubstrate/DynamicLibraries/ Crane.dylib",
+    "mirror_path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/ Crane.dylib",
+    "identical": false,
+    "installed_size": 169680,
+    "mirror_size": 169712,
+    "installed_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+    ],
+    "mirror_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+    ]
+  },
+  {
+    "binary": "CraneSB.dylib",
+    "installed_path": "payload/Library/MobileSubstrate/DynamicLibraries/CraneSB.dylib",
+    "mirror_path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/CraneSB.dylib",
+    "identical": false,
+    "installed_size": 447456,
+    "mirror_size": 447488,
+    "installed_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "@rpath/libsandy.dylib",
+      "@rpath/libcrane.dylib",
+      "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+      "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+      "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+      "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication",
+      "/System/Library/Frameworks/UIKit.framework/UIKit",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate"
+    ],
+    "mirror_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "@rpath/libsandy.dylib",
+      "@rpath/libcrane.dylib",
+      "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+      "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+      "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+      "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication",
+      "/System/Library/Frameworks/UIKit.framework/UIKit",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate"
+    ]
+  },
+  {
+    "binary": "CraneSupport.dylib",
+    "installed_path": "payload/Library/MobileSubstrate/DynamicLibraries/CraneSupport.dylib",
+    "mirror_path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/CraneSupport.dylib",
+    "identical": false,
+    "installed_size": 446096,
+    "mirror_size": 446144,
+    "installed_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/System/Library/Frameworks/Security.framework/Security",
+      "@rpath/libsandy.dylib",
+      "/usr/lib/libbsm.0.dylib",
+      "@rpath/libcrane.dylib",
+      "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreData.framework/CoreData",
+      "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate"
+    ],
+    "mirror_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/System/Library/Frameworks/Security.framework/Security",
+      "@rpath/libsandy.dylib",
+      "/usr/lib/libbsm.0.dylib",
+      "@rpath/libcrane.dylib",
+      "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreData.framework/CoreData",
+      "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate"
+    ]
+  },
+  {
+    "binary": "CranePrefs",
+    "installed_path": "payload/Library/PreferenceBundles/CranePrefs.bundle/CranePrefs",
+    "mirror_path": "payload/var/mobile/Library/pkgmirror/Library/PreferenceBundles/CranePrefs.bundle/CranePrefs",
+    "identical": false,
+    "installed_size": 897568,
+    "mirror_size": 897616,
+    "installed_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/System/Library/Frameworks/UIKit.framework/UIKit",
+      "/System/Library/Frameworks/Security.framework/Security",
+      "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+      "/usr/lib/libz.1.dylib",
+      "/usr/lib/libiconv.2.dylib",
+      "@rpath/libcrane.dylib",
+      "/System/Library/PrivateFrameworks/Preferences.framework/Preferences",
+      "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+      "@rpath/AltList.framework/AltList",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+      "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+      "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+    ],
+    "mirror_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/System/Library/Frameworks/UIKit.framework/UIKit",
+      "/System/Library/Frameworks/Security.framework/Security",
+      "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+      "/usr/lib/libz.1.dylib",
+      "/usr/lib/libiconv.2.dylib",
+      "@rpath/libcrane.dylib",
+      "/System/Library/PrivateFrameworks/Preferences.framework/Preferences",
+      "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+      "@rpath/AltList.framework/AltList",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+      "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+      "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+    ]
+  },
+  {
+    "binary": "libcrane.dylib",
+    "installed_path": "payload/usr/lib/libcrane.dylib",
+    "mirror_path": "payload/var/mobile/Library/pkgmirror/usr/lib/libcrane.dylib",
+    "identical": false,
+    "installed_size": 290848,
+    "mirror_size": 290880,
+    "installed_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "@rpath/libsandy.dylib",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+    ],
+    "mirror_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "@rpath/libsandy.dylib",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+    ]
+  },
+  {
+    "binary": "cranectl",
+    "installed_path": "payload/usr/local/bin/cranectl",
+    "mirror_path": "payload/var/mobile/Library/pkgmirror/usr/local/bin/cranectl",
+    "identical": false,
+    "installed_size": 69888,
+    "mirror_size": 69712,
+    "installed_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "@rpath/libcrane.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "mirror_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "@rpath/libcrane.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ]
+  },
+  {
+    "binary": "cranehelperd_start",
+    "installed_path": "payload/usr/local/bin/cranehelperd_start",
+    "mirror_path": "payload/var/mobile/Library/pkgmirror/usr/local/bin/cranehelperd_start",
+    "identical": false,
+    "installed_size": 69216,
+    "mirror_size": 68896,
+    "installed_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "mirror_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/usr/lib/libSystem.B.dylib"
+    ]
+  },
+  {
+    "binary": "cranehelperd",
+    "installed_path": "payload/usr/local/libexec/cranehelperd",
+    "mirror_path": "payload/var/mobile/Library/pkgmirror/usr/local/libexec/cranehelperd",
+    "identical": false,
+    "installed_size": 116992,
+    "mirror_size": 116672,
+    "installed_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+      "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+      "/System/Library/Frameworks/Security.framework/Security"
+    ],
+    "mirror_dependencies": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+      "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+      "/System/Library/Frameworks/Security.framework/Security"
+    ]
+  }
+]

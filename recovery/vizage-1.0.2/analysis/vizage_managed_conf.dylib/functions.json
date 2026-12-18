@@ -1,0 +1,210 @@
+[
+  {
+    "address": "0x64ec",
+    "end": "0x6758",
+    "size": 620,
+    "labels": [
+      "sub_64ec"
+    ]
+  },
+  {
+    "address": "0x6758",
+    "end": "0x6768",
+    "size": 16,
+    "labels": [
+      "sub_6758"
+    ]
+  },
+  {
+    "address": "0x6768",
+    "end": "0x6770",
+    "size": 8,
+    "labels": [
+      "sub_6768"
+    ]
+  },
+  {
+    "address": "0x6770",
+    "end": "0x6778",
+    "size": 8,
+    "labels": [
+      "sub_6770"
+    ]
+  },
+  {
+    "address": "0x6778",
+    "end": "0x6804",
+    "size": 140,
+    "labels": [
+      "sub_6778"
+    ]
+  },
+  {
+    "address": "0x6804",
+    "end": "0x6848",
+    "size": 68,
+    "labels": [
+      "sub_6804"
+    ]
+  },
+  {
+    "address": "0x6848",
+    "end": "0x6874",
+    "size": 44,
+    "labels": [
+      "sub_6848"
+    ]
+  },
+  {
+    "address": "0x6874",
+    "end": "0x6964",
+    "size": 240,
+    "labels": [
+      "sub_6874"
+    ]
+  },
+  {
+    "address": "0x6964",
+    "end": "0x69bc",
+    "size": 88,
+    "labels": [
+      "+[VZPasscodeManager sharedInstance]"
+    ]
+  },
+  {
+    "address": "0x69bc",
+    "end": "0x69dc",
+    "size": 32,
+    "labels": [
+      "-[VZPasscodeManager isNativePasscodeSet]"
+    ]
+  },
+  {
+    "address": "0x69dc",
+    "end": "0x6a18",
+    "size": 60,
+    "labels": [
+      "-[VZPasscodeManager isPasscodeSet]"
+    ]
+  },
+  {
+    "address": "0x6a18",
+    "end": "0x6a90",
+    "size": 120,
+    "labels": [
+      "-[VZPasscodeManager getPasscode]"
+    ]
+  },
+  {
+    "address": "0x6a90",
+    "end": "0x6ae0",
+    "size": 80,
+    "labels": [
+      "-[VZPasscodeManager isPasscodeNumeric:]"
+    ]
+  },
+  {
+    "address": "0x6ae0",
+    "end": "0x6b74",
+    "size": 148,
+    "labels": [
+      "-[VZPasscodeManager setPasscode:]"
+    ]
+  },
+  {
+    "address": "0x6b74",
+    "end": "0x6b90",
+    "size": 28,
+    "labels": [
+      "-[VZPasscodeManager changePasscodeFrom:to:outError:]"
+    ]
+  },
+  {
+    "address": "0x6b90",
+    "end": "0x6bb8",
+    "size": 40,
+    "labels": [
+      "-[VZPasscodeManager doesPasscodeMatch:]"
+    ]
+  },
+  {
+    "address": "0x6bb8",
+    "end": "0x6cec",
+    "size": 308,
+    "labels": [
+      "-[VZPasscodeManager encryptData:key:iv:]"
+    ]
+  },
+  {
+    "address": "0x6cec",
+    "end": "0x6e20",
+    "size": 308,
+    "labels": [
+      "-[VZPasscodeManager decryptData:key:iv:]"
+    ]
+  },
+  {
+    "address": "0x6e20",
+    "end": "0x6e78",
+    "size": 88,
+    "labels": [
+      "+[VZPrefsManager sharedInstance]"
+    ]
+  },
+  {
+    "address": "0x6e78",
+    "end": "0x6ea8",
+    "size": 48,
+    "labels": [
+      "-[VZPrefsManager isTweak]"
+    ]
+  },
+  {
+    "address": "0x6ea8",
+    "end": "0x6eec",
+    "size": 68,
+    "labels": [
+      "-[VZPrefsManager prefsPath]"
+    ]
+  },
+  {
+    "address": "0x6eec",
+    "end": "0x6f30",
+    "size": 68,
+    "labels": [
+      "-[VZPrefsManager getPrefs]"
+    ]
+  },
+  {
+    "address": "0x6f30",
+    "end": "0x6f9c",
+    "size": 108,
+    "labels": [
+      "-[VZPrefsManager setPrefsObject:forKey:]"
+    ]
+  },
+  {
+    "address": "0x6f9c",
+    "end": "0x6ff0",
+    "size": 84,
+    "labels": [
+      "-[VZPrefsManager removePrefsObjectForKey:]"
+    ]
+  },
+  {
+    "address": "0x6ff0",
+    "end": "0x7020",
+    "size": 48,
+    "labels": [
+      "-[VZPrefsManager prefsObjectForKey:]"
+    ]
+  },
+  {
+    "address": "0x7020",
+    "end": "0x7078",
+    "size": 88,
+    "labels": [
+      "-[VZPrefsManager savePrefs:]"
+    ]
+  }
+]

@@ -1,0 +1,4811 @@
+{
+  "source": "ios-repo\\crane.deb",
+  "sha256": "25f41facd23843a252b603823f80c7c0e6097581f7a4701174e487316aa47295",
+  "files": [
+    {
+      "path": ".",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "control/control",
+      "size": 567,
+      "sha256": "285e6b53336949a9e6aad6131194198b3b966976f2c4e4d2ec22281214fc5b2c",
+      "mode": "0o644"
+    },
+    {
+      "path": "control/postinst",
+      "size": 1476,
+      "sha256": "8cc9ddbd5c9f5a0d05fdec8d68be64088ad15f577258d29cde220865f572687c",
+      "mode": "0o755"
+    },
+    {
+      "path": "control/postrm",
+      "size": 419,
+      "sha256": "8f05488c666bbf6b144755121155094a4dbabc14052c56253258c8e4b229d079",
+      "mode": "0o755"
+    },
+    {
+      "path": "control/prerm",
+      "size": 478,
+      "sha256": "59ecec5cbfdf2a6cf32a34c006578c32b4b9c25dd01265c4dde35fa6e35e1f09",
+      "mode": "0o755"
+    },
+    {
+      "path": ".",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "Applications",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "Applications/CraneApplication.app",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/AppIcon60x60@2x.png",
+      "size": 6400,
+      "sha256": "fbf7c35ec22f9356170728ef6ef1e65af57a438f2c64092ebdd51e2823d01e0b",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/AppIcon76x76@2x~ipad.png",
+      "size": 7963,
+      "sha256": "b30d2f6a15f81f2a72c6cc9b9bd7b4dcbb336c096b013bc61625f4e16c6941bd",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/Assets.car",
+      "size": 169768,
+      "sha256": "a596fb644dbe46fcbc87cab5497ff1bd6544d6a92fecfa4886c11da744743343",
+      "mode": "0o644"
+    },
+    {
+      "path": "Applications/CraneApplication.app/Base.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/Base.lproj/Intents.intentdefinition",
+      "size": 39381,
+      "sha256": "40c2813e852eb740fc89fcee785f8363882c2e01b23c621ad473ebb825aff252",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/CraneApplication",
+      "size": 70592,
+      "sha256": "d7384a1e070df58b4b7dbc68b2c0fb0ce9ff1c9c0e3f6523a7d330c307cccf22",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/Info.plist",
+      "size": 3641,
+      "sha256": "0d132ab482c216337a649bca245714d32988d20d38f3346b757e730ea18dd779",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/PkgInfo",
+      "size": 8,
+      "sha256": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+      "mode": "0o644"
+    },
+    {
+      "path": "Applications/CraneApplication.app/PlugIns",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/Base.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/Base.lproj/Intents.intentdefinition",
+      "size": 39381,
+      "sha256": "40c2813e852eb740fc89fcee785f8363882c2e01b23c621ad473ebb825aff252",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/CraneShortcuts",
+      "size": 91664,
+      "sha256": "54a62735ad0ae4dde7e666fed8e6d5bb2e45b0fdabebb1a922f0846cbacef66f",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/Info.plist",
+      "size": 2231,
+      "sha256": "9cd75ed8a54c009282b83a8f3335ddedac054b0f13501fccd3c529dc3cd48d93",
+      "mode": "0o644"
+    },
+    {
+      "path": "Applications/CraneApplication.app/en.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "Applications/CraneApplication.app/en.lproj/LaunchScreen.storyboardc",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/en.lproj/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib",
+      "size": 1225,
+      "sha256": "107980c54274d72fb604e1e82ef4f0820de45b9dd36cd5899c20f972f8ceb582",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/en.lproj/LaunchScreen.storyboardc/Info.plist",
+      "size": 258,
+      "sha256": "1f255d5cc53b531e3f29a9406a8df49a958e2bf9443d3e20bd8374f707f7d5c8",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/en.lproj/LaunchScreen.storyboardc/UIViewController-01J-lp-oVM.nib",
+      "size": 924,
+      "sha256": "54f3637f671feba5f19e82ec4f4a7fb448bb3cfc0fb180f089aa571fc8f053e2",
+      "mode": "0o644"
+    },
+    {
+      "path": "Applications/CraneApplication.app/en.lproj/Main.storyboardc",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/en.lproj/Main.storyboardc/BYZ-38-t0r-view-8bC-Xf-vdC.nib",
+      "size": 1225,
+      "sha256": "107980c54274d72fb604e1e82ef4f0820de45b9dd36cd5899c20f972f8ceb582",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/en.lproj/Main.storyboardc/Info.plist",
+      "size": 258,
+      "sha256": "3e9bdaa408d1eb6ae5e989b813a8644e0a4a981202c536905de52a7291e69aa4",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/en.lproj/Main.storyboardc/UIViewController-BYZ-38-t0r.nib",
+      "size": 944,
+      "sha256": "97cf075eeacce839f6baa5c6745d24257ba923f55ca5df429cba4476d5da94ad",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "Library/Application Support",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/Icons",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/Icons/AddIcon@2x.png",
+      "size": 300,
+      "sha256": "01774d0b27d993ade8590818ce4220b932d514f23ffdd584d2fc9cf9589b89e2",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/Icons/AddIcon@3x.png",
+      "size": 432,
+      "sha256": "59273b8a8e9cb064c3c8451d500c265b36d46dd7405e338ab2110190316cf3be",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/Icons/ContainersIcon@2x.png",
+      "size": 438,
+      "sha256": "6df84c35630c8f736fbb7001f5f9410a15f4da124cbbbadf05c9e5f4f54ed014",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/Icons/ContainersIcon@3x.png",
+      "size": 672,
+      "sha256": "95be6cb68adaae193fd0c85f05e290df5c41a0187a61980237979e62c30d29bf",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/Icons/SelectedContainerCheckmark@2x.png",
+      "size": 793,
+      "sha256": "e3fc4cdb67e4c6bbbb233d8227bee523f2d5752e6de43a2d093d7b7a50abd9ad",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/Icons/SelectedContainerCheckmark@3x.png",
+      "size": 1056,
+      "sha256": "8592f6ea57c0493c66c7f2dec014065e93c6d6f852d3e82fcc774ced435b1c22",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/Icons/SettingsIcon@2x.png",
+      "size": 1238,
+      "sha256": "7122ce300499f7edf0bfed1a93458ff597639772bfe9da7447ae185d213c63fc",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/Icons/SettingsIcon@3x.png",
+      "size": 1832,
+      "sha256": "1c2da095cf22727caa193fffee6ddc0d1811dd58d12b621927e67a3a0f955ddf",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/ar.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/ar.lproj/Localizable.strings",
+      "size": 29542,
+      "sha256": "383187221fc350f3d7586b402248243debce9f14f4e8569a12b0f1f2fddac09b",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/de.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/de.lproj/Localizable.strings",
+      "size": 33531,
+      "sha256": "7f9bf76c81ac9a32f261e5913817dc18c328b65194c0f7f3e5bbb9bde40b866c",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/en.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/en.lproj/Localizable.strings",
+      "size": 20045,
+      "sha256": "96960c8f39d4a4820047e5da7909e238f4c23c05e56180a84c086872060e264b",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/fr.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/fr.lproj/Localizable.strings",
+      "size": 24935,
+      "sha256": "dd5f25c33798493de17d93e2f872272aa3d3a837364acc9597777ccbb8f4c413",
+      "mode": "0o755"
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/he.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/he.lproj/Localizable.strings",
+      "size": 22787,
+      "sha256": "fa2867ac378ad1c950fb6a5a8c0b49a6607a9eefa240cfff2a73b52f2ff52192",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/pt_BR.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/pt_BR.lproj/Localizable.strings",
+      "size": 22517,
+      "sha256": "58bd285ce7ee70023a59439409909c1a6a58a60a422c168736bbc63df426a8db",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/ru.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/ru.lproj/Localizable.strings",
+      "size": 13918,
+      "sha256": "bd0a1697a9e822d4b85ddfc37b8912afe25f156aeab5012277e2d3ef39e40660",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/tr.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/tr.lproj/Localizable.strings",
+      "size": 30344,
+      "sha256": "5060cad45fd05097a4b204ac242155cdfb0481ccfddc90530f8ce7f09ced73ac",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/vi.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/vi.lproj/Localizable.strings",
+      "size": 30430,
+      "sha256": "eae5732e95330f9480c8db73fe4fbf1d2460937774d94b4a429707ba00c72269",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/zh_CN.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/zh_CN.lproj/Localizable.strings",
+      "size": 17469,
+      "sha256": "3194a68ddec1fb5a8fe58df47abdb6cdc6911dfc281efd5e56ae494326d938dc",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/Application Support/Crane.bundle/zh_TW.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/Application Support/Crane.bundle/zh_TW.lproj/Localizable.strings",
+      "size": 17465,
+      "sha256": "4049dd11b850c54b4953ed27a0450de3287d6af1d1ed6efd61d09d449e6536dc",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/LaunchDaemons",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/LaunchDaemons/com.opa334.cranehelperd.plist",
+      "size": 774,
+      "sha256": "3bd72a6cc0941d6183d13438c033e07a2e5ec35f9300ba4f72772f26ee0baf8d",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/MobileSubstrate",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "Library/MobileSubstrate/DynamicLibraries",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/MobileSubstrate/DynamicLibraries/ Crane.dylib",
+      "size": 169680,
+      "sha256": "04986192b92b3d190fd072aa63421a46b151185a2db9ba4d3f3f9111b427fb4f",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/Library/MobileSubstrate/DynamicLibraries/ Crane.plist",
+      "size": 349,
+      "sha256": "87e706adbc6437d9912a80a5fa8a297fa64d2b72d83cab2bdb3ad9cc70a74f61",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/MobileSubstrate/DynamicLibraries/CraneSB.dylib",
+      "size": 447456,
+      "sha256": "e672032d7d517106f1e6e7d296f706a7fd2756473cb442abdd28e937cbf4772d",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/Library/MobileSubstrate/DynamicLibraries/CraneSB.plist",
+      "size": 388,
+      "sha256": "3a1a6d1d242d1df9770a88d190566a8b2dfc727dc32d15a43f7117dca4ba5972",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/MobileSubstrate/DynamicLibraries/CraneSupport.dylib",
+      "size": 446096,
+      "sha256": "10bc0a5d175cb0747ea81fbce6e433fb1ae90b2334fa9e7f1fcde9e99c38ff09",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/Library/MobileSubstrate/DynamicLibraries/CraneSupport.plist",
+      "size": 512,
+      "sha256": "d09a7982b861772789688409578e59b17cc63157d747dbc83982c538237f9bda",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/PreferenceBundles",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "Library/PreferenceBundles/CranePrefs.bundle",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/PreferenceBundles/CranePrefs.bundle/CranePrefs",
+      "size": 897568,
+      "sha256": "02c9ce216d4f816b7d29d86c0c7a985b4185841ab4454762773380ab32880a7d",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/Library/PreferenceBundles/CranePrefs.bundle/Credits.plist",
+      "size": 4765,
+      "sha256": "b4b97d0a0e039cab7fcd7185ac55b85d7e056e8f8cd7a0411b3b6da00a4213ae",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/PreferenceBundles/CranePrefs.bundle/Icon@2x.png",
+      "size": 1635,
+      "sha256": "e92a5a7be79e21d92d773c1f5e821249b8df9816139fbecd163820d67c218e9b",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/PreferenceBundles/CranePrefs.bundle/Icon@3x.png",
+      "size": 2255,
+      "sha256": "012ad9bcc91d689df8ef8a27ab8c59d44765e620c19a12b9483706f9ee649197",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/PreferenceBundles/CranePrefs.bundle/Info.plist",
+      "size": 737,
+      "sha256": "ba13d217325575e8f79f76d9163198470ef3e8da49e98f435eb7ae42bf7d6217",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/PreferenceBundles/CranePrefs.bundle/MiniZipLicense.plist",
+      "size": 1268,
+      "sha256": "4b7cc4637dc7cfae62e3f3eba89daf91c1ed04737c0eef722f44caf00c1e8bcd",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/PreferenceBundles/CranePrefs.bundle/Root.plist",
+      "size": 5927,
+      "sha256": "579603134e01a1efef49a9fdd012e61f12fefc763283f31c27d9dbd2ea70db28",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/PreferenceBundles/CranePrefs.bundle/ZipArchiveLicense.plist",
+      "size": 1468,
+      "sha256": "c0d381a187fd9c6ad2d1e3f447b87fc27677262d8187683c7157bdc9bffdd026",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/PreferenceLoader",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "Library/PreferenceLoader/Preferences",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/PreferenceLoader/Preferences/CranePrefs.plist",
+      "size": 508,
+      "sha256": "57e0238368edb56cb44574a527fec09fd28ba20e4e84f603f3b67bcf651eb8eb",
+      "mode": "0o644"
+    },
+    {
+      "path": "Library/libSandy",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/Library/libSandy/CraneRB.plist",
+      "size": 1269,
+      "sha256": "c640ace6fdb12325284058f3621e171216da9546416b628c0531463c87e59214",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/libSandy/CraneShortcuts.plist",
+      "size": 762,
+      "sha256": "efa09c0e47f2202f852bac6a50da3414ae628afbae50d4065c2a468a09002b3a",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/libSandy/CraneSupport.plist",
+      "size": 1042,
+      "sha256": "eeaaf0d83e21d9127fc01be6cc9aad7895991db79c45d5ba1e34eddc22c4cd97",
+      "mode": "0o644"
+    },
+    {
+      "path": "payload/Library/libSandy/libCrane.plist",
+      "size": 796,
+      "sha256": "2a96cd0eb6e0ec1dbc27e8d6f604942c0fd636eda6918c32da2109031ef7763d",
+      "mode": "0o644"
+    },
+    {
+      "path": "usr",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "usr/lib",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/usr/lib/libcrane.dylib",
+      "size": 290848,
+      "sha256": "970d2ae0a2fe9b32759e1f7eeed2bcd10cefd616a693f41a574dd34ac7da70da",
+      "mode": "0o755"
+    },
+    {
+      "path": "usr/local",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "usr/local/bin",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/usr/local/bin/cranectl",
+      "size": 69888,
+      "sha256": "92187400c74f7a292510ade572d15341309ea3bf42d108c0048c1d36395fd7e9",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/usr/local/bin/cranehelperd_start",
+      "size": 69216,
+      "sha256": "dee8472d7dd3ffbcbce6101941d73248ce207ef925aaa84b3f7d19cf96cf10ba",
+      "mode": "0o755"
+    },
+    {
+      "path": "usr/local/libexec",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/usr/local/libexec/cranehelperd",
+      "size": 116992,
+      "sha256": "24f77e25c991b1c4f0951f4baa18fc4ba1c8b5ea307a9381d9e8579ca24b20a2",
+      "mode": "0o755"
+    },
+    {
+      "path": "var",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Applications",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Applications/CraneApplication.app",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/AppIcon60x60@2x.png",
+      "size": 6400,
+      "sha256": "fbf7c35ec22f9356170728ef6ef1e65af57a438f2c64092ebdd51e2823d01e0b",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/AppIcon76x76@2x~ipad.png",
+      "size": 7963,
+      "sha256": "b30d2f6a15f81f2a72c6cc9b9bd7b4dcbb336c096b013bc61625f4e16c6941bd",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/Assets.car",
+      "size": 169768,
+      "sha256": "a596fb644dbe46fcbc87cab5497ff1bd6544d6a92fecfa4886c11da744743343",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Applications/CraneApplication.app/Base.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/Base.lproj/Intents.intentdefinition",
+      "size": 39381,
+      "sha256": "40c2813e852eb740fc89fcee785f8363882c2e01b23c621ad473ebb825aff252",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/CraneApplication",
+      "size": 70160,
+      "sha256": "e20dc417532bc793244cb23321c89b7bd943bf3cc4a7edaf4be917191f9cd012",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/Info.plist",
+      "size": 1909,
+      "sha256": "fa4461923dc1b4b7e71bb3936293a525b956ed4be79c8b24e9664adea6a6d0ae",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/PkgInfo",
+      "size": 8,
+      "sha256": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Applications/CraneApplication.app/PlugIns",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/Base.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/Base.lproj/Intents.intentdefinition",
+      "size": 39381,
+      "sha256": "40c2813e852eb740fc89fcee785f8363882c2e01b23c621ad473ebb825aff252",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/CraneShortcuts",
+      "size": 91536,
+      "sha256": "a4d2457a153832fa898b455b245915c299b837cf434995120e35003417f63202",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/Info.plist",
+      "size": 1268,
+      "sha256": "d148ad34343ed6069226c66667acf5899f2b87ef13c3959cd18fe372f4f87379",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Applications/CraneApplication.app/en.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Applications/CraneApplication.app/en.lproj/LaunchScreen.storyboardc",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/en.lproj/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib",
+      "size": 1225,
+      "sha256": "107980c54274d72fb604e1e82ef4f0820de45b9dd36cd5899c20f972f8ceb582",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/en.lproj/LaunchScreen.storyboardc/Info.plist",
+      "size": 258,
+      "sha256": "1f255d5cc53b531e3f29a9406a8df49a958e2bf9443d3e20bd8374f707f7d5c8",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/en.lproj/LaunchScreen.storyboardc/UIViewController-01J-lp-oVM.nib",
+      "size": 924,
+      "sha256": "54f3637f671feba5f19e82ec4f4a7fb448bb3cfc0fb180f089aa571fc8f053e2",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Applications/CraneApplication.app/en.lproj/Main.storyboardc",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/en.lproj/Main.storyboardc/BYZ-38-t0r-view-8bC-Xf-vdC.nib",
+      "size": 1225,
+      "sha256": "107980c54274d72fb604e1e82ef4f0820de45b9dd36cd5899c20f972f8ceb582",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/en.lproj/Main.storyboardc/Info.plist",
+      "size": 258,
+      "sha256": "3e9bdaa408d1eb6ae5e989b813a8644e0a4a981202c536905de52a7291e69aa4",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/en.lproj/Main.storyboardc/UIViewController-BYZ-38-t0r.nib",
+      "size": 944,
+      "sha256": "97cf075eeacce839f6baa5c6745d24257ba923f55ca5df429cba4476d5da94ad",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/DEBIAN.com.opa334.crane",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/DEBIAN.com.opa334.crane/control",
+      "size": 529,
+      "sha256": "830e26cc4e5812718aee156c2a3e1cd28ca87a0ee4fee03a49c711d4a434327f",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/DEBIAN.com.opa334.crane/postinst",
+      "size": 1476,
+      "sha256": "8cc9ddbd5c9f5a0d05fdec8d68be64088ad15f577258d29cde220865f572687c",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/DEBIAN.com.opa334.crane/postrm",
+      "size": 419,
+      "sha256": "8f05488c666bbf6b144755121155094a4dbabc14052c56253258c8e4b229d079",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/DEBIAN.com.opa334.crane/prerm",
+      "size": 478,
+      "sha256": "59ecec5cbfdf2a6cf32a34c006578c32b4b9c25dd01265c4dde35fa6e35e1f09",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/Icons",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/Icons/AddIcon@2x.png",
+      "size": 300,
+      "sha256": "01774d0b27d993ade8590818ce4220b932d514f23ffdd584d2fc9cf9589b89e2",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/Icons/AddIcon@3x.png",
+      "size": 432,
+      "sha256": "59273b8a8e9cb064c3c8451d500c265b36d46dd7405e338ab2110190316cf3be",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/Icons/ContainersIcon@2x.png",
+      "size": 438,
+      "sha256": "6df84c35630c8f736fbb7001f5f9410a15f4da124cbbbadf05c9e5f4f54ed014",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/Icons/ContainersIcon@3x.png",
+      "size": 672,
+      "sha256": "95be6cb68adaae193fd0c85f05e290df5c41a0187a61980237979e62c30d29bf",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/Icons/SelectedContainerCheckmark@2x.png",
+      "size": 793,
+      "sha256": "e3fc4cdb67e4c6bbbb233d8227bee523f2d5752e6de43a2d093d7b7a50abd9ad",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/Icons/SelectedContainerCheckmark@3x.png",
+      "size": 1056,
+      "sha256": "8592f6ea57c0493c66c7f2dec014065e93c6d6f852d3e82fcc774ced435b1c22",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/Icons/SettingsIcon@2x.png",
+      "size": 1238,
+      "sha256": "7122ce300499f7edf0bfed1a93458ff597639772bfe9da7447ae185d213c63fc",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/Icons/SettingsIcon@3x.png",
+      "size": 1832,
+      "sha256": "1c2da095cf22727caa193fffee6ddc0d1811dd58d12b621927e67a3a0f955ddf",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/ar.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/ar.lproj/Localizable.strings",
+      "size": 29542,
+      "sha256": "383187221fc350f3d7586b402248243debce9f14f4e8569a12b0f1f2fddac09b",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/de.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/de.lproj/Localizable.strings",
+      "size": 33531,
+      "sha256": "7f9bf76c81ac9a32f261e5913817dc18c328b65194c0f7f3e5bbb9bde40b866c",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/en.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/en.lproj/Localizable.strings",
+      "size": 20045,
+      "sha256": "96960c8f39d4a4820047e5da7909e238f4c23c05e56180a84c086872060e264b",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/fr.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/fr.lproj/Localizable.strings",
+      "size": 24935,
+      "sha256": "dd5f25c33798493de17d93e2f872272aa3d3a837364acc9597777ccbb8f4c413",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/he.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/he.lproj/Localizable.strings",
+      "size": 22787,
+      "sha256": "fa2867ac378ad1c950fb6a5a8c0b49a6607a9eefa240cfff2a73b52f2ff52192",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/pt_BR.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/pt_BR.lproj/Localizable.strings",
+      "size": 22517,
+      "sha256": "58bd285ce7ee70023a59439409909c1a6a58a60a422c168736bbc63df426a8db",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/ru.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/ru.lproj/Localizable.strings",
+      "size": 13918,
+      "sha256": "bd0a1697a9e822d4b85ddfc37b8912afe25f156aeab5012277e2d3ef39e40660",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/tr.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/tr.lproj/Localizable.strings",
+      "size": 30344,
+      "sha256": "5060cad45fd05097a4b204ac242155cdfb0481ccfddc90530f8ce7f09ced73ac",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/vi.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/vi.lproj/Localizable.strings",
+      "size": 30430,
+      "sha256": "eae5732e95330f9480c8db73fe4fbf1d2460937774d94b4a429707ba00c72269",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/zh_CN.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/zh_CN.lproj/Localizable.strings",
+      "size": 17469,
+      "sha256": "3194a68ddec1fb5a8fe58df47abdb6cdc6911dfc281efd5e56ae494326d938dc",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/zh_TW.lproj",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/Application Support/Crane.bundle/zh_TW.lproj/Localizable.strings",
+      "size": 17465,
+      "sha256": "4049dd11b850c54b4953ed27a0450de3287d6af1d1ed6efd61d09d449e6536dc",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/LaunchDaemons",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/LaunchDaemons/com.opa334.cranehelperd.plist",
+      "size": 390,
+      "sha256": "0d50e4131a32b3a27f0bfe2eb03f69755a5020ed5e6063c4929026227fa71210",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/MobileSubstrate",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/ Crane.dylib",
+      "size": 169712,
+      "sha256": "16a949a0c31454a7796a061f328e082377ce905cf23358123abe282a67947890",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/ Crane.plist",
+      "size": 104,
+      "sha256": "5f29e814f7ddf8e6b6e10ddc08809c8b59a8ddb98f121a2b7bcb44155e262093",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/CraneSB.dylib",
+      "size": 447488,
+      "sha256": "915378686eec137972ba5680f85eb812037fcb13e0455f3be993174f670a1d4b",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/CraneSB.plist",
+      "size": 126,
+      "sha256": "08ec9b7f9611758284cf719366ff0dca8af96552d7c1a5dc597f6ae8c4784966",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/CraneSupport.dylib",
+      "size": 446144,
+      "sha256": "809c49884793a461e510e977d673991ced7a3040c46a4242ae84ac58bc06e655",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/CraneSupport.plist",
+      "size": 159,
+      "sha256": "e7f8f40ac0b1038b10c36235f23b2a2df9121dd2f9d0cba4ae1307877aab7abd",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/PreferenceBundles",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/PreferenceBundles/CranePrefs.bundle",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/PreferenceBundles/CranePrefs.bundle/CranePrefs",
+      "size": 897616,
+      "sha256": "e457247f892d9b7eb30b5931fdf2a64f8aeff9873313bca082cdef3c7c44b4f8",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/PreferenceBundles/CranePrefs.bundle/Credits.plist",
+      "size": 1188,
+      "sha256": "6d8fca513b71a028e792a41b561833ef498e18f8bd06430f24b1d9bffe3f0f1d",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/PreferenceBundles/CranePrefs.bundle/Icon@2x.png",
+      "size": 1635,
+      "sha256": "e92a5a7be79e21d92d773c1f5e821249b8df9816139fbecd163820d67c218e9b",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/PreferenceBundles/CranePrefs.bundle/Icon@3x.png",
+      "size": 2255,
+      "sha256": "012ad9bcc91d689df8ef8a27ab8c59d44765e620c19a12b9483706f9ee649197",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/PreferenceBundles/CranePrefs.bundle/Info.plist",
+      "size": 398,
+      "sha256": "a0c1457bcb5df32f49baa81932a02281df752cb8e476fe04181fe00d15f999c8",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/PreferenceBundles/CranePrefs.bundle/MiniZipLicense.plist",
+      "size": 1007,
+      "sha256": "876ae96d3d08267425117c36eac5a2733215fc8a4b8536335f4e81cb3c91a3e2",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/PreferenceBundles/CranePrefs.bundle/Root.plist",
+      "size": 1933,
+      "sha256": "44d747d79cd6f4e6fb0aee67fd798189771205e8da9b48d523a895b405ff1dd3",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/PreferenceBundles/CranePrefs.bundle/ZipArchiveLicense.plist",
+      "size": 1207,
+      "sha256": "c8cccfbccf9072231ce6e0cbacf352c3f232c44ed075391d7a33c77b3c4afe48",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/PreferenceLoader",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/PreferenceLoader/Preferences",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/PreferenceLoader/Preferences/CranePrefs.plist",
+      "size": 182,
+      "sha256": "2a1b4d9c11a19b616a1f1f332fbc54597e91362de8d3c3249fdf44d7ec628a71",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/Library/libSandy",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/libSandy/CraneRB.plist",
+      "size": 378,
+      "sha256": "06a5969806b719ecc202361efd9d3f91d208b0eb05fcb137c1586cc8cc454bda",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/libSandy/CraneShortcuts.plist",
+      "size": 276,
+      "sha256": "0db1dbd30338f53a8b8fc3d97d2e7e922054a2b7f5c30685dc39f8246a713db7",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/libSandy/CraneSupport.plist",
+      "size": 471,
+      "sha256": "ee2d31faf3b51554d0ce084804fcbaf38bd3f3d2b4577ebd6f137f2e7d013e10",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/libSandy/libCrane.plist",
+      "size": 325,
+      "sha256": "4ea08ba6ff28454b6f3e48e13715cdbe39f4504b3208e5441afdc21a3951fb2c",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/usr",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/usr/lib",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/usr/lib/libcrane.dylib",
+      "size": 290880,
+      "sha256": "2bb49c2ed0a1094efc39d97fd6792d2e70552d9b4110f3c002ca440004fe0535",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/usr/local",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/usr/local/bin",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/usr/local/bin/cranectl",
+      "size": 69712,
+      "sha256": "41f670e97e295b21f19bcccf23e80b8bed6cc4ffa945897797c9b167f8bc7bc7",
+      "mode": "0o755"
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/usr/local/bin/cranehelperd_start",
+      "size": 68896,
+      "sha256": "367bd2a34ed61a90c2f3679531cf72eb8807474bf23e3fc6abbfba9cf528c6dd",
+      "mode": "0o755"
+    },
+    {
+      "path": "var/mobile/Library/pkgmirror/usr/local/libexec",
+      "type": "5",
+      "link": ""
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/usr/local/libexec/cranehelperd",
+      "size": 116672,
+      "sha256": "eec48314165eb336c6bdd9174947121ca4c09d526ba28b0f825cf742841bd151",
+      "mode": "0o755"
+    },
+    {
+      "path": "Applications/CraneApplication.app/CraneApplication.roothidepatch",
+      "type": "2",
+      "link": "/usr/lib/DynamicPatches/AutoPatches.dylib"
+    },
+    {
+      "path": "Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/CraneShortcuts.roothidepatch",
+      "type": "2",
+      "link": "/usr/lib/DynamicPatches/AutoPatches.dylib"
+    },
+    {
+      "path": "Library/MobileSubstrate/DynamicLibraries/ Crane.dylib.roothidepatch",
+      "type": "2",
+      "link": "/usr/lib/DynamicPatches/AutoPatches.dylib"
+    },
+    {
+      "path": "Library/MobileSubstrate/DynamicLibraries/CraneSB.dylib.roothidepatch",
+      "type": "2",
+      "link": "/usr/lib/DynamicPatches/AutoPatches.dylib"
+    },
+    {
+      "path": "Library/MobileSubstrate/DynamicLibraries/CraneSupport.dylib.roothidepatch",
+      "type": "2",
+      "link": "/usr/lib/DynamicPatches/AutoPatches.dylib"
+    },
+    {
+      "path": "Library/PreferenceBundles/CranePrefs.bundle/CranePrefs.roothidepatch",
+      "type": "2",
+      "link": "/usr/lib/DynamicPatches/AutoPatches.dylib"
+    },
+    {
+      "path": "usr/lib/libcrane.dylib.roothidepatch",
+      "type": "2",
+      "link": "/usr/lib/DynamicPatches/AutoPatches.dylib"
+    },
+    {
+      "path": "usr/local/bin/cranectl.roothidepatch",
+      "type": "2",
+      "link": "/usr/lib/DynamicPatches/AutoPatches.dylib"
+    },
+    {
+      "path": "usr/local/bin/cranehelperd_start.roothidepatch",
+      "type": "2",
+      "link": "/usr/lib/DynamicPatches/AutoPatches.dylib"
+    },
+    {
+      "path": "usr/local/libexec/cranehelperd.roothidepatch",
+      "type": "2",
+      "link": "/usr/lib/DynamicPatches/AutoPatches.dylib"
+    }
+  ],
+  "binaries": [
+    {
+      "path": "payload/Applications/CraneApplication.app/CraneApplication",
+      "size": 70592,
+      "sha256": "d7384a1e070df58b4b7dbc68b2c0fb0ce9ff1c9c0e3f6523a7d330c307cccf22",
+      "mode": "0o755",
+      "identifier": "installed__CraneApplication",
+      "architectures": [],
+      "linked_libraries": [
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/usr/lib/libobjc.A.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/System/Library/Frameworks/Intents.framework/Intents",
+        "/System/Library/Frameworks/UIKit.framework/UIKit"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x100004000",
+          "size": 1620,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x100004654",
+          "size": 156,
+          "offset": 18004
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x100004700",
+          "size": 96,
+          "offset": 18176
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x100004760",
+          "size": 1740,
+          "offset": 18272
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x100004e2c",
+          "size": 4220,
+          "offset": 20012
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x100005ea8",
+          "size": 504,
+          "offset": 24232
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x1000060a0",
+          "size": 3000,
+          "offset": 24736
+        },
+        {
+          "name": "__cstring",
+          "address": "0x100006c58",
+          "size": 22,
+          "offset": 27736
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x100006c70",
+          "size": 176,
+          "offset": 27760
+        },
+        {
+          "name": "__got",
+          "address": "0x100008000",
+          "size": 112,
+          "offset": 32768
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x100008070",
+          "size": 32,
+          "offset": 32880
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x100008090",
+          "size": 136,
+          "offset": 32912
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x100008118",
+          "size": 32,
+          "offset": 33048
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x100008138",
+          "size": 8,
+          "offset": 33080
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x10000c000",
+          "size": 4184,
+          "offset": 49152
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x10000d058",
+          "size": 896,
+          "offset": 53336
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x10000d3d8",
+          "size": 16,
+          "offset": 54232
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x10000d3e8",
+          "size": 64,
+          "offset": 54248
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x10000d428",
+          "size": 24,
+          "offset": 54312
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x10000d440",
+          "size": 1360,
+          "offset": 54336
+        },
+        {
+          "name": "__data",
+          "address": "0x10000d990",
+          "size": 384,
+          "offset": 55696
+        }
+      ],
+      "symbols": 32
+    },
+    {
+      "path": "payload/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/CraneShortcuts",
+      "size": 91664,
+      "sha256": "54a62735ad0ae4dde7e666fed8e6d5bb2e45b0fdabebb1a922f0846cbacef66f",
+      "mode": "0o755",
+      "identifier": "installed__CraneShortcuts",
+      "architectures": [],
+      "linked_libraries": [
+        "/System/Library/Frameworks/Intents.framework/Intents",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/usr/lib/libobjc.A.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x100004000",
+          "size": 9272,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x100006438",
+          "size": 276,
+          "offset": 25656
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x100006560",
+          "size": 1376,
+          "offset": 25952
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x100006ac0",
+          "size": 1668,
+          "offset": 27328
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x100007144",
+          "size": 791,
+          "offset": 28996
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x10000745b",
+          "size": 4315,
+          "offset": 29787
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x100008536",
+          "size": 2525,
+          "offset": 34102
+        },
+        {
+          "name": "__const",
+          "address": "0x100008f18",
+          "size": 8,
+          "offset": 36632
+        },
+        {
+          "name": "__cstring",
+          "address": "0x100008f20",
+          "size": 462,
+          "offset": 36640
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x1000090f0",
+          "size": 264,
+          "offset": 37104
+        },
+        {
+          "name": "__got",
+          "address": "0x10000c000",
+          "size": 208,
+          "offset": 49152
+        },
+        {
+          "name": "__const",
+          "address": "0x10000c0d0",
+          "size": 224,
+          "offset": 49360
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x10000c1b0",
+          "size": 192,
+          "offset": 49584
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x10000c270",
+          "size": 168,
+          "offset": 49776
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x10000c318",
+          "size": 48,
+          "offset": 49944
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x10000c348",
+          "size": 8,
+          "offset": 49992
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x100010000",
+          "size": 4720,
+          "offset": 65536
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x100011270",
+          "size": 944,
+          "offset": 70256
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x100011620",
+          "size": 192,
+          "offset": 71200
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x1000116e0",
+          "size": 56,
+          "offset": 71392
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x100011718",
+          "size": 20,
+          "offset": 71448
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x100011730",
+          "size": 1680,
+          "offset": 71472
+        },
+        {
+          "name": "__data",
+          "address": "0x100011dc0",
+          "size": 576,
+          "offset": 73152
+        },
+        {
+          "name": "__common",
+          "address": "0x100012000",
+          "size": 8,
+          "offset": 0
+        },
+        {
+          "name": "__bss",
+          "address": "0x100012008",
+          "size": 2096,
+          "offset": 0
+        }
+      ],
+      "symbols": 91
+    },
+    {
+      "path": "payload/Library/MobileSubstrate/DynamicLibraries/ Crane.dylib",
+      "size": 169680,
+      "sha256": "04986192b92b3d190fd072aa63421a46b151185a2db9ba4d3f3f9111b427fb4f",
+      "mode": "0o755",
+      "identifier": "installed__Crane.dylib",
+      "architectures": [
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x0",
+          "offset": 16384,
+          "size": 71376
+        },
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x80000002",
+          "offset": 98304,
+          "size": 71376
+        }
+      ],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x4000",
+          "size": 4524,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x51ac",
+          "size": 408,
+          "offset": 20908
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x5360",
+          "size": 608,
+          "offset": 21344
+        },
+        {
+          "name": "__init_offsets",
+          "address": "0x55c0",
+          "size": 4,
+          "offset": 21952
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x55c8",
+          "size": 104,
+          "offset": 21960
+        },
+        {
+          "name": "__cstring",
+          "address": "0x5630",
+          "size": 732,
+          "offset": 22064
+        },
+        {
+          "name": "__const",
+          "address": "0x5910",
+          "size": 8,
+          "offset": 22800
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x5918",
+          "size": 41,
+          "offset": 22808
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x5941",
+          "size": 999,
+          "offset": 22849
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x5d28",
+          "size": 204,
+          "offset": 23848
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x5df4",
+          "size": 176,
+          "offset": 24052
+        },
+        {
+          "name": "__got",
+          "address": "0x8000",
+          "size": 360,
+          "offset": 32768
+        },
+        {
+          "name": "__const",
+          "address": "0x8168",
+          "size": 176,
+          "offset": 33128
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x8218",
+          "size": 448,
+          "offset": 33304
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x83d8",
+          "size": 8,
+          "offset": 33752
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x83e0",
+          "size": 8,
+          "offset": 33760
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x83e8",
+          "size": 48,
+          "offset": 33768
+        },
+        {
+          "name": "__objc_const",
+          "address": "0xc000",
+          "size": 64,
+          "offset": 49152
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0xc040",
+          "size": 216,
+          "offset": 49216
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0xc118",
+          "size": 8,
+          "offset": 49432
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0xc120",
+          "size": 48,
+          "offset": 49440
+        },
+        {
+          "name": "__data",
+          "address": "0xc150",
+          "size": 96,
+          "offset": 49488
+        },
+        {
+          "name": "__bss",
+          "address": "0xc1b0",
+          "size": 232,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0xc298",
+          "size": 56,
+          "offset": 0
+        }
+      ],
+      "symbols": 76
+    },
+    {
+      "path": "payload/Library/MobileSubstrate/DynamicLibraries/CraneSB.dylib",
+      "size": 447456,
+      "sha256": "e672032d7d517106f1e6e7d296f706a7fd2756473cb442abdd28e937cbf4772d",
+      "mode": "0o755",
+      "identifier": "installed__CraneSB.dylib",
+      "architectures": [
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x0",
+          "offset": 16384,
+          "size": 201552
+        },
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x80000002",
+          "offset": 229376,
+          "size": 218080
+        }
+      ],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "@rpath/libsandy.dylib",
+        "@rpath/libcrane.dylib",
+        "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+        "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+        "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+        "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication",
+        "/System/Library/Frameworks/UIKit.framework/UIKit",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x4000",
+          "size": 90464,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x1a160",
+          "size": 1236,
+          "offset": 106848
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x1a640",
+          "size": 10272,
+          "offset": 108096
+        },
+        {
+          "name": "__init_offsets",
+          "address": "0x1ce60",
+          "size": 12,
+          "offset": 118368
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x1ce70",
+          "size": 2040,
+          "offset": 118384
+        },
+        {
+          "name": "__cstring",
+          "address": "0x1d668",
+          "size": 6514,
+          "offset": 120424
+        },
+        {
+          "name": "__const",
+          "address": "0x1efe0",
+          "size": 96,
+          "offset": 126944
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x1f040",
+          "size": 15168,
+          "offset": 127040
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x22b80",
+          "size": 325,
+          "offset": 142208
+        },
+        {
+          "name": "__gcc_except_tab",
+          "address": "0x22cc8",
+          "size": 536,
+          "offset": 142536
+        },
+        {
+          "name": "__ustring",
+          "address": "0x22ee0",
+          "size": 20,
+          "offset": 143072
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x22ef4",
+          "size": 1839,
+          "offset": 143092
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x23624",
+          "size": 1352,
+          "offset": 144932
+        },
+        {
+          "name": "__eh_frame",
+          "address": "0x23b70",
+          "size": 160,
+          "offset": 146288
+        },
+        {
+          "name": "__got",
+          "address": "0x24000",
+          "size": 928,
+          "offset": 147456
+        },
+        {
+          "name": "__const",
+          "address": "0x243a0",
+          "size": 3392,
+          "offset": 148384
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x250e0",
+          "size": 6016,
+          "offset": 151776
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x26860",
+          "size": 40,
+          "offset": 157792
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x26888",
+          "size": 64,
+          "offset": 157832
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x268c8",
+          "size": 8,
+          "offset": 157896
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x268d0",
+          "size": 72,
+          "offset": 157904
+        },
+        {
+          "name": "__objc_arraydata",
+          "address": "0x26918",
+          "size": 16,
+          "offset": 157976
+        },
+        {
+          "name": "__objc_arrayobj",
+          "address": "0x26928",
+          "size": 48,
+          "offset": 157992
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x28000",
+          "size": 1920,
+          "offset": 163840
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x28780",
+          "size": 3832,
+          "offset": 165760
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0x29678",
+          "size": 16,
+          "offset": 169592
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x29688",
+          "size": 264,
+          "offset": 169608
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x29790",
+          "size": 24,
+          "offset": 169872
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x297a8",
+          "size": 20,
+          "offset": 169896
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x297c0",
+          "size": 400,
+          "offset": 169920
+        },
+        {
+          "name": "__data",
+          "address": "0x29950",
+          "size": 784,
+          "offset": 170320
+        },
+        {
+          "name": "__bss",
+          "address": "0x29c60",
+          "size": 3168,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0x2a8c0",
+          "size": 80,
+          "offset": 0
+        }
+      ],
+      "symbols": 256
+    },
+    {
+      "path": "payload/Library/MobileSubstrate/DynamicLibraries/CraneSupport.dylib",
+      "size": 446096,
+      "sha256": "10bc0a5d175cb0747ea81fbce6e433fb1ae90b2334fa9e7f1fcde9e99c38ff09",
+      "mode": "0o755",
+      "identifier": "installed__CraneSupport.dylib",
+      "architectures": [
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x0",
+          "offset": 16384,
+          "size": 200192
+        },
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x80000002",
+          "offset": 229376,
+          "size": 216720
+        }
+      ],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/System/Library/Frameworks/Security.framework/Security",
+        "@rpath/libsandy.dylib",
+        "/usr/lib/libbsm.0.dylib",
+        "@rpath/libcrane.dylib",
+        "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreData.framework/CoreData",
+        "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x4000",
+          "size": 81564,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x17e9c",
+          "size": 1944,
+          "offset": 97948
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x18640",
+          "size": 6112,
+          "offset": 99904
+        },
+        {
+          "name": "__init_offsets",
+          "address": "0x19e20",
+          "size": 4,
+          "offset": 106016
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x19e28",
+          "size": 256,
+          "offset": 106024
+        },
+        {
+          "name": "__cstring",
+          "address": "0x19f28",
+          "size": 9398,
+          "offset": 106280
+        },
+        {
+          "name": "__const",
+          "address": "0x1c3e0",
+          "size": 418,
+          "offset": 115680
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x1c582",
+          "size": 131,
+          "offset": 116098
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x1c605",
+          "size": 6965,
+          "offset": 116229
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x1e13a",
+          "size": 470,
+          "offset": 123194
+        },
+        {
+          "name": "__gcc_except_tab",
+          "address": "0x1e310",
+          "size": 368,
+          "offset": 123664
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x1e480",
+          "size": 1496,
+          "offset": 124032
+        },
+        {
+          "name": "__eh_frame",
+          "address": "0x1ea58",
+          "size": 160,
+          "offset": 125528
+        },
+        {
+          "name": "__got",
+          "address": "0x20000",
+          "size": 1520,
+          "offset": 131072
+        },
+        {
+          "name": "__const",
+          "address": "0x205f0",
+          "size": 2936,
+          "offset": 132592
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x21168",
+          "size": 3968,
+          "offset": 135528
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x220e8",
+          "size": 8,
+          "offset": 139496
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x220f0",
+          "size": 16,
+          "offset": 139504
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x22100",
+          "size": 8,
+          "offset": 139520
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x22108",
+          "size": 48,
+          "offset": 139528
+        },
+        {
+          "name": "__objc_arraydata",
+          "address": "0x22138",
+          "size": 64,
+          "offset": 139576
+        },
+        {
+          "name": "__objc_arrayobj",
+          "address": "0x22178",
+          "size": 48,
+          "offset": 139640
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x24000",
+          "size": 328,
+          "offset": 147456
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x24148",
+          "size": 1928,
+          "offset": 147784
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0x248d0",
+          "size": 16,
+          "offset": 149712
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x248e0",
+          "size": 160,
+          "offset": 149728
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x24980",
+          "size": 8,
+          "offset": 149888
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x24988",
+          "size": 12,
+          "offset": 149896
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x24998",
+          "size": 80,
+          "offset": 149912
+        },
+        {
+          "name": "__data",
+          "address": "0x249e8",
+          "size": 224,
+          "offset": 149992
+        },
+        {
+          "name": "__bss",
+          "address": "0x24ac8",
+          "size": 816,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0x24df8",
+          "size": 216,
+          "offset": 0
+        }
+      ],
+      "symbols": 512
+    },
+    {
+      "path": "payload/Library/PreferenceBundles/CranePrefs.bundle/CranePrefs",
+      "size": 897568,
+      "sha256": "02c9ce216d4f816b7d29d86c0c7a985b4185841ab4454762773380ab32880a7d",
+      "mode": "0o755",
+      "identifier": "installed__CranePrefs",
+      "architectures": [
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x0",
+          "offset": 32768,
+          "size": 422272
+        },
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x80000002",
+          "offset": 458752,
+          "size": 438816
+        }
+      ],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/System/Library/Frameworks/UIKit.framework/UIKit",
+        "/System/Library/Frameworks/Security.framework/Security",
+        "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+        "/usr/lib/libz.1.dylib",
+        "/usr/lib/libiconv.2.dylib",
+        "@rpath/libcrane.dylib",
+        "/System/Library/PrivateFrameworks/Preferences.framework/Preferences",
+        "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+        "@rpath/AltList.framework/AltList",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+        "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+        "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x4000",
+          "size": 198412,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x3470c",
+          "size": 1788,
+          "offset": 214796
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x34e20",
+          "size": 19776,
+          "offset": 216608
+        },
+        {
+          "name": "__init_offsets",
+          "address": "0x39b60",
+          "size": 4,
+          "offset": 236384
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x39b68",
+          "size": 7608,
+          "offset": 236392
+        },
+        {
+          "name": "__cstring",
+          "address": "0x3b920",
+          "size": 9364,
+          "offset": 244000
+        },
+        {
+          "name": "__const",
+          "address": "0x3ddc0",
+          "size": 128,
+          "offset": 253376
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x3de40",
+          "size": 26209,
+          "offset": 253504
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x444a1",
+          "size": 1354,
+          "offset": 279713
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x449eb",
+          "size": 3080,
+          "offset": 281067
+        },
+        {
+          "name": "__gcc_except_tab",
+          "address": "0x455f4",
+          "size": 1084,
+          "offset": 284148
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x45a30",
+          "size": 3264,
+          "offset": 285232
+        },
+        {
+          "name": "__eh_frame",
+          "address": "0x466f0",
+          "size": 64,
+          "offset": 288496
+        },
+        {
+          "name": "__got",
+          "address": "0x48000",
+          "size": 1488,
+          "offset": 294912
+        },
+        {
+          "name": "__const",
+          "address": "0x485d0",
+          "size": 4296,
+          "offset": 296400
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x49698",
+          "size": 12288,
+          "offset": 300696
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x4c698",
+          "size": 272,
+          "offset": 312984
+        },
+        {
+          "name": "__objc_catlist",
+          "address": "0x4c7a8",
+          "size": 24,
+          "offset": 313256
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x4c7c0",
+          "size": 88,
+          "offset": 313280
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x4c818",
+          "size": 8,
+          "offset": 313368
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x4c820",
+          "size": 168,
+          "offset": 313376
+        },
+        {
+          "name": "__objc_arraydata",
+          "address": "0x4c8c8",
+          "size": 32,
+          "offset": 313544
+        },
+        {
+          "name": "__objc_arrayobj",
+          "address": "0x4c8e8",
+          "size": 96,
+          "offset": 313576
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x50000",
+          "size": 14704,
+          "offset": 327680
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x53970",
+          "size": 6456,
+          "offset": 342384
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0x552a8",
+          "size": 24,
+          "offset": 348840
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x552c0",
+          "size": 584,
+          "offset": 348864
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x55508",
+          "size": 192,
+          "offset": 349448
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x555c8",
+          "size": 460,
+          "offset": 349640
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x55798",
+          "size": 2720,
+          "offset": 350104
+        },
+        {
+          "name": "__data",
+          "address": "0x56238",
+          "size": 1824,
+          "offset": 352824
+        },
+        {
+          "name": "__bss",
+          "address": "0x56958",
+          "size": 1256,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0x56e40",
+          "size": 8,
+          "offset": 0
+        }
+      ],
+      "symbols": 818
+    },
+    {
+      "path": "payload/usr/lib/libcrane.dylib",
+      "size": 290848,
+      "sha256": "970d2ae0a2fe9b32759e1f7eeed2bcd10cefd616a693f41a574dd34ac7da70da",
+      "mode": "0o755",
+      "identifier": "installed__libcrane.dylib",
+      "architectures": [
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x0",
+          "offset": 16384,
+          "size": 126864
+        },
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x80000002",
+          "offset": 147456,
+          "size": 143392
+        }
+      ],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "@rpath/libsandy.dylib",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x4000",
+          "size": 40668,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0xdedc",
+          "size": 672,
+          "offset": 57052
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0xe180",
+          "size": 6240,
+          "offset": 57728
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0xf9e0",
+          "size": 1536,
+          "offset": 63968
+        },
+        {
+          "name": "__cstring",
+          "address": "0xffe0",
+          "size": 3167,
+          "offset": 65504
+        },
+        {
+          "name": "__const",
+          "address": "0x10c40",
+          "size": 40,
+          "offset": 68672
+        },
+        {
+          "name": "__gcc_except_tab",
+          "address": "0x10c68",
+          "size": 564,
+          "offset": 68712
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x10e9c",
+          "size": 8904,
+          "offset": 69276
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x13164",
+          "size": 82,
+          "offset": 78180
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x131b6",
+          "size": 911,
+          "offset": 78262
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x13548",
+          "size": 912,
+          "offset": 79176
+        },
+        {
+          "name": "__got",
+          "address": "0x14000",
+          "size": 576,
+          "offset": 81920
+        },
+        {
+          "name": "__const",
+          "address": "0x14240",
+          "size": 1984,
+          "offset": 82496
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x14a00",
+          "size": 3104,
+          "offset": 84480
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x15620",
+          "size": 8,
+          "offset": 87584
+        },
+        {
+          "name": "__objc_nlclslist",
+          "address": "0x15628",
+          "size": 8,
+          "offset": 87592
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x15630",
+          "size": 16,
+          "offset": 87600
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x15640",
+          "size": 8,
+          "offset": 87616
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x15648",
+          "size": 144,
+          "offset": 87624
+        },
+        {
+          "name": "__objc_arraydata",
+          "address": "0x156d8",
+          "size": 248,
+          "offset": 87768
+        },
+        {
+          "name": "__objc_dictobj",
+          "address": "0x157d0",
+          "size": 80,
+          "offset": 88016
+        },
+        {
+          "name": "__objc_arrayobj",
+          "address": "0x15820",
+          "size": 192,
+          "offset": 88096
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x18000",
+          "size": 720,
+          "offset": 98304
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x182d0",
+          "size": 1872,
+          "offset": 99024
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0x18a20",
+          "size": 16,
+          "offset": 100896
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x18a30",
+          "size": 160,
+          "offset": 100912
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x18ad0",
+          "size": 8,
+          "offset": 101072
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x18ad8",
+          "size": 48,
+          "offset": 101080
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x18b08",
+          "size": 80,
+          "offset": 101128
+        },
+        {
+          "name": "__data",
+          "address": "0x18b58",
+          "size": 200,
+          "offset": 101208
+        },
+        {
+          "name": "__bss",
+          "address": "0x18c20",
+          "size": 1184,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0x190c0",
+          "size": 24,
+          "offset": 0
+        }
+      ],
+      "symbols": 144
+    },
+    {
+      "path": "payload/usr/local/bin/cranectl",
+      "size": 69888,
+      "sha256": "92187400c74f7a292510ade572d15341309ea3bf42d108c0048c1d36395fd7e9",
+      "mode": "0o755",
+      "identifier": "installed__cranectl",
+      "architectures": [],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "@rpath/libcrane.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x100004000",
+          "size": 2056,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x100004808",
+          "size": 156,
+          "offset": 18440
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x1000048c0",
+          "size": 448,
+          "offset": 18624
+        },
+        {
+          "name": "__cstring",
+          "address": "0x100004a80",
+          "size": 326,
+          "offset": 19072
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x100004bc6",
+          "size": 580,
+          "offset": 19398
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x100004e0c",
+          "size": 96,
+          "offset": 19980
+        },
+        {
+          "name": "__got",
+          "address": "0x100008000",
+          "size": 120,
+          "offset": 32768
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x100008078",
+          "size": 32,
+          "offset": 32888
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x100008098",
+          "size": 8,
+          "offset": 32920
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x10000c000",
+          "size": 112,
+          "offset": 49152
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x10000c070",
+          "size": 16,
+          "offset": 49264
+        }
+      ],
+      "symbols": 23
+    },
+    {
+      "path": "payload/usr/local/bin/cranehelperd_start",
+      "size": 69216,
+      "sha256": "dee8472d7dd3ffbcbce6101941d73248ce207ef925aaa84b3f7d19cf96cf10ba",
+      "mode": "0o755",
+      "identifier": "installed__cranehelperd_start",
+      "architectures": [],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x100004000",
+          "size": 2028,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x1000047ec",
+          "size": 228,
+          "offset": 18412
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x1000048e0",
+          "size": 128,
+          "offset": 18656
+        },
+        {
+          "name": "__cstring",
+          "address": "0x100004960",
+          "size": 376,
+          "offset": 18784
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x100004ad8",
+          "size": 80,
+          "offset": 19160
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x100004b28",
+          "size": 136,
+          "offset": 19240
+        },
+        {
+          "name": "__got",
+          "address": "0x100008000",
+          "size": 168,
+          "offset": 32768
+        },
+        {
+          "name": "__const",
+          "address": "0x1000080a8",
+          "size": 64,
+          "offset": 32936
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x1000080e8",
+          "size": 64,
+          "offset": 33000
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x100008128",
+          "size": 8,
+          "offset": 33064
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x10000c000",
+          "size": 32,
+          "offset": 49152
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x10000c020",
+          "size": 16,
+          "offset": 49184
+        },
+        {
+          "name": "__bss",
+          "address": "0x10000c030",
+          "size": 3120,
+          "offset": 0
+        }
+      ],
+      "symbols": 31
+    },
+    {
+      "path": "payload/usr/local/libexec/cranehelperd",
+      "size": 116992,
+      "sha256": "24f77e25c991b1c4f0951f4baa18fc4ba1c8b5ea307a9381d9e8579ca24b20a2",
+      "mode": "0o755",
+      "identifier": "installed__cranehelperd",
+      "architectures": [],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+        "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+        "/System/Library/Frameworks/Security.framework/Security"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x100004000",
+          "size": 29496,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x10000b338",
+          "size": 1236,
+          "offset": 45880
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x10000b820",
+          "size": 3552,
+          "offset": 47136
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x10000c600",
+          "size": 1216,
+          "offset": 50688
+        },
+        {
+          "name": "__cstring",
+          "address": "0x10000cac0",
+          "size": 2924,
+          "offset": 51904
+        },
+        {
+          "name": "__const",
+          "address": "0x10000d630",
+          "size": 76,
+          "offset": 54832
+        },
+        {
+          "name": "__gcc_except_tab",
+          "address": "0x10000d67c",
+          "size": 448,
+          "offset": 54908
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x10000d83c",
+          "size": 3976,
+          "offset": 55356
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x10000e7c4",
+          "size": 252,
+          "offset": 59332
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x10000e8c0",
+          "size": 1224,
+          "offset": 59584
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x10000ed88",
+          "size": 640,
+          "offset": 60808
+        },
+        {
+          "name": "__got",
+          "address": "0x100010000",
+          "size": 1136,
+          "offset": 65536
+        },
+        {
+          "name": "__const",
+          "address": "0x100010470",
+          "size": 864,
+          "offset": 66672
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x1000107d0",
+          "size": 3232,
+          "offset": 67536
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x100011470",
+          "size": 48,
+          "offset": 70768
+        },
+        {
+          "name": "__objc_nlclslist",
+          "address": "0x1000114a0",
+          "size": 8,
+          "offset": 70816
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x1000114a8",
+          "size": 40,
+          "offset": 70824
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x1000114d0",
+          "size": 8,
+          "offset": 70864
+        },
+        {
+          "name": "__objc_arraydata",
+          "address": "0x1000114d8",
+          "size": 168,
+          "offset": 70872
+        },
+        {
+          "name": "__objc_arrayobj",
+          "address": "0x100011580",
+          "size": 96,
+          "offset": 71040
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x1000115e0",
+          "size": 48,
+          "offset": 71136
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x100014000",
+          "size": 2912,
+          "offset": 81920
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x100014b60",
+          "size": 1192,
+          "offset": 84832
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0x100015008",
+          "size": 24,
+          "offset": 86024
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x100015020",
+          "size": 176,
+          "offset": 86048
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x1000150d0",
+          "size": 480,
+          "offset": 86224
+        },
+        {
+          "name": "__data",
+          "address": "0x1000152b0",
+          "size": 480,
+          "offset": 86704
+        },
+        {
+          "name": "__bss",
+          "address": "0x100015490",
+          "size": 144,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0x100015520",
+          "size": 24,
+          "offset": 0
+        }
+      ],
+      "symbols": 219
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/CraneApplication",
+      "size": 70160,
+      "sha256": "e20dc417532bc793244cb23321c89b7bd943bf3cc4a7edaf4be917191f9cd012",
+      "mode": "0o755",
+      "identifier": "mirror__CraneApplication",
+      "architectures": [],
+      "linked_libraries": [
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/usr/lib/libobjc.A.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/System/Library/Frameworks/Intents.framework/Intents",
+        "/System/Library/Frameworks/UIKit.framework/UIKit"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x100004000",
+          "size": 1620,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x100004654",
+          "size": 156,
+          "offset": 18004
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x100004700",
+          "size": 96,
+          "offset": 18176
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x100004760",
+          "size": 1740,
+          "offset": 18272
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x100004e2c",
+          "size": 4220,
+          "offset": 20012
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x100005ea8",
+          "size": 504,
+          "offset": 24232
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x1000060a0",
+          "size": 3000,
+          "offset": 24736
+        },
+        {
+          "name": "__cstring",
+          "address": "0x100006c58",
+          "size": 22,
+          "offset": 27736
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x100006c70",
+          "size": 176,
+          "offset": 27760
+        },
+        {
+          "name": "__got",
+          "address": "0x100008000",
+          "size": 112,
+          "offset": 32768
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x100008070",
+          "size": 32,
+          "offset": 32880
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x100008090",
+          "size": 136,
+          "offset": 32912
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x100008118",
+          "size": 32,
+          "offset": 33048
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x100008138",
+          "size": 8,
+          "offset": 33080
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x10000c000",
+          "size": 4184,
+          "offset": 49152
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x10000d058",
+          "size": 896,
+          "offset": 53336
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x10000d3d8",
+          "size": 16,
+          "offset": 54232
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x10000d3e8",
+          "size": 64,
+          "offset": 54248
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x10000d428",
+          "size": 24,
+          "offset": 54312
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x10000d440",
+          "size": 1360,
+          "offset": 54336
+        },
+        {
+          "name": "__data",
+          "address": "0x10000d990",
+          "size": 384,
+          "offset": 55696
+        }
+      ],
+      "symbols": 32
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Applications/CraneApplication.app/PlugIns/CraneShortcuts.appex/CraneShortcuts",
+      "size": 91536,
+      "sha256": "a4d2457a153832fa898b455b245915c299b837cf434995120e35003417f63202",
+      "mode": "0o755",
+      "identifier": "mirror__CraneShortcuts",
+      "architectures": [],
+      "linked_libraries": [
+        "/System/Library/Frameworks/Intents.framework/Intents",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/usr/lib/libobjc.A.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x100004000",
+          "size": 9272,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x100006438",
+          "size": 276,
+          "offset": 25656
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x100006560",
+          "size": 1376,
+          "offset": 25952
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x100006ac0",
+          "size": 1668,
+          "offset": 27328
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x100007144",
+          "size": 791,
+          "offset": 28996
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x10000745b",
+          "size": 4315,
+          "offset": 29787
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x100008536",
+          "size": 2525,
+          "offset": 34102
+        },
+        {
+          "name": "__const",
+          "address": "0x100008f18",
+          "size": 8,
+          "offset": 36632
+        },
+        {
+          "name": "__cstring",
+          "address": "0x100008f20",
+          "size": 462,
+          "offset": 36640
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x1000090f0",
+          "size": 264,
+          "offset": 37104
+        },
+        {
+          "name": "__got",
+          "address": "0x10000c000",
+          "size": 208,
+          "offset": 49152
+        },
+        {
+          "name": "__const",
+          "address": "0x10000c0d0",
+          "size": 224,
+          "offset": 49360
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x10000c1b0",
+          "size": 192,
+          "offset": 49584
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x10000c270",
+          "size": 168,
+          "offset": 49776
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x10000c318",
+          "size": 48,
+          "offset": 49944
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x10000c348",
+          "size": 8,
+          "offset": 49992
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x100010000",
+          "size": 4720,
+          "offset": 65536
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x100011270",
+          "size": 944,
+          "offset": 70256
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x100011620",
+          "size": 192,
+          "offset": 71200
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x1000116e0",
+          "size": 56,
+          "offset": 71392
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x100011718",
+          "size": 20,
+          "offset": 71448
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x100011730",
+          "size": 1680,
+          "offset": 71472
+        },
+        {
+          "name": "__data",
+          "address": "0x100011dc0",
+          "size": 576,
+          "offset": 73152
+        },
+        {
+          "name": "__common",
+          "address": "0x100012000",
+          "size": 8,
+          "offset": 0
+        },
+        {
+          "name": "__bss",
+          "address": "0x100012008",
+          "size": 2096,
+          "offset": 0
+        }
+      ],
+      "symbols": 91
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/ Crane.dylib",
+      "size": 169712,
+      "sha256": "16a949a0c31454a7796a061f328e082377ce905cf23358123abe282a67947890",
+      "mode": "0o755",
+      "identifier": "mirror__Crane.dylib",
+      "architectures": [
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x0",
+          "offset": 16384,
+          "size": 71408
+        },
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x80000002",
+          "offset": 98304,
+          "size": 71408
+        }
+      ],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x4000",
+          "size": 4524,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x51ac",
+          "size": 408,
+          "offset": 20908
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x5360",
+          "size": 608,
+          "offset": 21344
+        },
+        {
+          "name": "__init_offsets",
+          "address": "0x55c0",
+          "size": 4,
+          "offset": 21952
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x55c8",
+          "size": 104,
+          "offset": 21960
+        },
+        {
+          "name": "__cstring",
+          "address": "0x5630",
+          "size": 732,
+          "offset": 22064
+        },
+        {
+          "name": "__const",
+          "address": "0x5910",
+          "size": 8,
+          "offset": 22800
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x5918",
+          "size": 41,
+          "offset": 22808
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x5941",
+          "size": 999,
+          "offset": 22849
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x5d28",
+          "size": 204,
+          "offset": 23848
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x5df4",
+          "size": 176,
+          "offset": 24052
+        },
+        {
+          "name": "__got",
+          "address": "0x8000",
+          "size": 360,
+          "offset": 32768
+        },
+        {
+          "name": "__const",
+          "address": "0x8168",
+          "size": 176,
+          "offset": 33128
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x8218",
+          "size": 448,
+          "offset": 33304
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x83d8",
+          "size": 8,
+          "offset": 33752
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x83e0",
+          "size": 8,
+          "offset": 33760
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x83e8",
+          "size": 48,
+          "offset": 33768
+        },
+        {
+          "name": "__objc_const",
+          "address": "0xc000",
+          "size": 64,
+          "offset": 49152
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0xc040",
+          "size": 216,
+          "offset": 49216
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0xc118",
+          "size": 8,
+          "offset": 49432
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0xc120",
+          "size": 48,
+          "offset": 49440
+        },
+        {
+          "name": "__data",
+          "address": "0xc150",
+          "size": 96,
+          "offset": 49488
+        },
+        {
+          "name": "__bss",
+          "address": "0xc1b0",
+          "size": 232,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0xc298",
+          "size": 56,
+          "offset": 0
+        }
+      ],
+      "symbols": 76
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/CraneSB.dylib",
+      "size": 447488,
+      "sha256": "915378686eec137972ba5680f85eb812037fcb13e0455f3be993174f670a1d4b",
+      "mode": "0o755",
+      "identifier": "mirror__CraneSB.dylib",
+      "architectures": [
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x0",
+          "offset": 16384,
+          "size": 201584
+        },
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x80000002",
+          "offset": 229376,
+          "size": 218112
+        }
+      ],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "@rpath/libsandy.dylib",
+        "@rpath/libcrane.dylib",
+        "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+        "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+        "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+        "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication",
+        "/System/Library/Frameworks/UIKit.framework/UIKit",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x4000",
+          "size": 90464,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x1a160",
+          "size": 1236,
+          "offset": 106848
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x1a640",
+          "size": 10272,
+          "offset": 108096
+        },
+        {
+          "name": "__init_offsets",
+          "address": "0x1ce60",
+          "size": 12,
+          "offset": 118368
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x1ce70",
+          "size": 2040,
+          "offset": 118384
+        },
+        {
+          "name": "__cstring",
+          "address": "0x1d668",
+          "size": 6514,
+          "offset": 120424
+        },
+        {
+          "name": "__const",
+          "address": "0x1efe0",
+          "size": 96,
+          "offset": 126944
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x1f040",
+          "size": 15168,
+          "offset": 127040
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x22b80",
+          "size": 325,
+          "offset": 142208
+        },
+        {
+          "name": "__gcc_except_tab",
+          "address": "0x22cc8",
+          "size": 536,
+          "offset": 142536
+        },
+        {
+          "name": "__ustring",
+          "address": "0x22ee0",
+          "size": 20,
+          "offset": 143072
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x22ef4",
+          "size": 1839,
+          "offset": 143092
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x23624",
+          "size": 1352,
+          "offset": 144932
+        },
+        {
+          "name": "__eh_frame",
+          "address": "0x23b70",
+          "size": 160,
+          "offset": 146288
+        },
+        {
+          "name": "__got",
+          "address": "0x24000",
+          "size": 928,
+          "offset": 147456
+        },
+        {
+          "name": "__const",
+          "address": "0x243a0",
+          "size": 3392,
+          "offset": 148384
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x250e0",
+          "size": 6016,
+          "offset": 151776
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x26860",
+          "size": 40,
+          "offset": 157792
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x26888",
+          "size": 64,
+          "offset": 157832
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x268c8",
+          "size": 8,
+          "offset": 157896
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x268d0",
+          "size": 72,
+          "offset": 157904
+        },
+        {
+          "name": "__objc_arraydata",
+          "address": "0x26918",
+          "size": 16,
+          "offset": 157976
+        },
+        {
+          "name": "__objc_arrayobj",
+          "address": "0x26928",
+          "size": 48,
+          "offset": 157992
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x28000",
+          "size": 1920,
+          "offset": 163840
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x28780",
+          "size": 3832,
+          "offset": 165760
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0x29678",
+          "size": 16,
+          "offset": 169592
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x29688",
+          "size": 264,
+          "offset": 169608
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x29790",
+          "size": 24,
+          "offset": 169872
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x297a8",
+          "size": 20,
+          "offset": 169896
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x297c0",
+          "size": 400,
+          "offset": 169920
+        },
+        {
+          "name": "__data",
+          "address": "0x29950",
+          "size": 784,
+          "offset": 170320
+        },
+        {
+          "name": "__bss",
+          "address": "0x29c60",
+          "size": 3168,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0x2a8c0",
+          "size": 80,
+          "offset": 0
+        }
+      ],
+      "symbols": 256
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/MobileSubstrate/DynamicLibraries/CraneSupport.dylib",
+      "size": 446144,
+      "sha256": "809c49884793a461e510e977d673991ced7a3040c46a4242ae84ac58bc06e655",
+      "mode": "0o755",
+      "identifier": "mirror__CraneSupport.dylib",
+      "architectures": [
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x0",
+          "offset": 16384,
+          "size": 200240
+        },
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x80000002",
+          "offset": 229376,
+          "size": 216768
+        }
+      ],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/System/Library/Frameworks/Security.framework/Security",
+        "@rpath/libsandy.dylib",
+        "/usr/lib/libbsm.0.dylib",
+        "@rpath/libcrane.dylib",
+        "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreData.framework/CoreData",
+        "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x4000",
+          "size": 81564,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x17e9c",
+          "size": 1944,
+          "offset": 97948
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x18640",
+          "size": 6112,
+          "offset": 99904
+        },
+        {
+          "name": "__init_offsets",
+          "address": "0x19e20",
+          "size": 4,
+          "offset": 106016
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x19e28",
+          "size": 256,
+          "offset": 106024
+        },
+        {
+          "name": "__cstring",
+          "address": "0x19f28",
+          "size": 9398,
+          "offset": 106280
+        },
+        {
+          "name": "__const",
+          "address": "0x1c3e0",
+          "size": 418,
+          "offset": 115680
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x1c582",
+          "size": 131,
+          "offset": 116098
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x1c605",
+          "size": 6965,
+          "offset": 116229
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x1e13a",
+          "size": 470,
+          "offset": 123194
+        },
+        {
+          "name": "__gcc_except_tab",
+          "address": "0x1e310",
+          "size": 368,
+          "offset": 123664
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x1e480",
+          "size": 1496,
+          "offset": 124032
+        },
+        {
+          "name": "__eh_frame",
+          "address": "0x1ea58",
+          "size": 160,
+          "offset": 125528
+        },
+        {
+          "name": "__got",
+          "address": "0x20000",
+          "size": 1520,
+          "offset": 131072
+        },
+        {
+          "name": "__const",
+          "address": "0x205f0",
+          "size": 2936,
+          "offset": 132592
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x21168",
+          "size": 3968,
+          "offset": 135528
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x220e8",
+          "size": 8,
+          "offset": 139496
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x220f0",
+          "size": 16,
+          "offset": 139504
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x22100",
+          "size": 8,
+          "offset": 139520
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x22108",
+          "size": 48,
+          "offset": 139528
+        },
+        {
+          "name": "__objc_arraydata",
+          "address": "0x22138",
+          "size": 64,
+          "offset": 139576
+        },
+        {
+          "name": "__objc_arrayobj",
+          "address": "0x22178",
+          "size": 48,
+          "offset": 139640
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x24000",
+          "size": 328,
+          "offset": 147456
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x24148",
+          "size": 1928,
+          "offset": 147784
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0x248d0",
+          "size": 16,
+          "offset": 149712
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x248e0",
+          "size": 160,
+          "offset": 149728
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x24980",
+          "size": 8,
+          "offset": 149888
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x24988",
+          "size": 12,
+          "offset": 149896
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x24998",
+          "size": 80,
+          "offset": 149912
+        },
+        {
+          "name": "__data",
+          "address": "0x249e8",
+          "size": 224,
+          "offset": 149992
+        },
+        {
+          "name": "__bss",
+          "address": "0x24ac8",
+          "size": 816,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0x24df8",
+          "size": 216,
+          "offset": 0
+        }
+      ],
+      "symbols": 512
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/Library/PreferenceBundles/CranePrefs.bundle/CranePrefs",
+      "size": 897616,
+      "sha256": "e457247f892d9b7eb30b5931fdf2a64f8aeff9873313bca082cdef3c7c44b4f8",
+      "mode": "0o755",
+      "identifier": "mirror__CranePrefs",
+      "architectures": [
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x0",
+          "offset": 32768,
+          "size": 422320
+        },
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x80000002",
+          "offset": 458752,
+          "size": 438864
+        }
+      ],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/System/Library/Frameworks/UIKit.framework/UIKit",
+        "/System/Library/Frameworks/Security.framework/Security",
+        "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+        "/usr/lib/libz.1.dylib",
+        "/usr/lib/libiconv.2.dylib",
+        "@rpath/libcrane.dylib",
+        "/System/Library/PrivateFrameworks/Preferences.framework/Preferences",
+        "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+        "@rpath/AltList.framework/AltList",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+        "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+        "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x4000",
+          "size": 198412,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x3470c",
+          "size": 1788,
+          "offset": 214796
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x34e20",
+          "size": 19776,
+          "offset": 216608
+        },
+        {
+          "name": "__init_offsets",
+          "address": "0x39b60",
+          "size": 4,
+          "offset": 236384
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x39b68",
+          "size": 7608,
+          "offset": 236392
+        },
+        {
+          "name": "__cstring",
+          "address": "0x3b920",
+          "size": 9364,
+          "offset": 244000
+        },
+        {
+          "name": "__const",
+          "address": "0x3ddc0",
+          "size": 128,
+          "offset": 253376
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x3de40",
+          "size": 26209,
+          "offset": 253504
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x444a1",
+          "size": 1354,
+          "offset": 279713
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x449eb",
+          "size": 3080,
+          "offset": 281067
+        },
+        {
+          "name": "__gcc_except_tab",
+          "address": "0x455f4",
+          "size": 1084,
+          "offset": 284148
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x45a30",
+          "size": 3264,
+          "offset": 285232
+        },
+        {
+          "name": "__eh_frame",
+          "address": "0x466f0",
+          "size": 64,
+          "offset": 288496
+        },
+        {
+          "name": "__got",
+          "address": "0x48000",
+          "size": 1488,
+          "offset": 294912
+        },
+        {
+          "name": "__const",
+          "address": "0x485d0",
+          "size": 4296,
+          "offset": 296400
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x49698",
+          "size": 12288,
+          "offset": 300696
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x4c698",
+          "size": 272,
+          "offset": 312984
+        },
+        {
+          "name": "__objc_catlist",
+          "address": "0x4c7a8",
+          "size": 24,
+          "offset": 313256
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x4c7c0",
+          "size": 88,
+          "offset": 313280
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x4c818",
+          "size": 8,
+          "offset": 313368
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x4c820",
+          "size": 168,
+          "offset": 313376
+        },
+        {
+          "name": "__objc_arraydata",
+          "address": "0x4c8c8",
+          "size": 32,
+          "offset": 313544
+        },
+        {
+          "name": "__objc_arrayobj",
+          "address": "0x4c8e8",
+          "size": 96,
+          "offset": 313576
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x50000",
+          "size": 14704,
+          "offset": 327680
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x53970",
+          "size": 6456,
+          "offset": 342384
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0x552a8",
+          "size": 24,
+          "offset": 348840
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x552c0",
+          "size": 584,
+          "offset": 348864
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x55508",
+          "size": 192,
+          "offset": 349448
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x555c8",
+          "size": 460,
+          "offset": 349640
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x55798",
+          "size": 2720,
+          "offset": 350104
+        },
+        {
+          "name": "__data",
+          "address": "0x56238",
+          "size": 1824,
+          "offset": 352824
+        },
+        {
+          "name": "__bss",
+          "address": "0x56958",
+          "size": 1256,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0x56e40",
+          "size": 8,
+          "offset": 0
+        }
+      ],
+      "symbols": 818
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/usr/lib/libcrane.dylib",
+      "size": 290880,
+      "sha256": "2bb49c2ed0a1094efc39d97fd6792d2e70552d9b4110f3c002ca440004fe0535",
+      "mode": "0o755",
+      "identifier": "mirror__libcrane.dylib",
+      "architectures": [
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x0",
+          "offset": 16384,
+          "size": 126896
+        },
+        {
+          "cpu": "0x100000c",
+          "subtype": "0x80000002",
+          "offset": 147456,
+          "size": 143424
+        }
+      ],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "@rpath/libsandy.dylib",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x4000",
+          "size": 40668,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0xdedc",
+          "size": 672,
+          "offset": 57052
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0xe180",
+          "size": 6240,
+          "offset": 57728
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0xf9e0",
+          "size": 1536,
+          "offset": 63968
+        },
+        {
+          "name": "__cstring",
+          "address": "0xffe0",
+          "size": 3167,
+          "offset": 65504
+        },
+        {
+          "name": "__const",
+          "address": "0x10c40",
+          "size": 40,
+          "offset": 68672
+        },
+        {
+          "name": "__gcc_except_tab",
+          "address": "0x10c68",
+          "size": 564,
+          "offset": 68712
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x10e9c",
+          "size": 8904,
+          "offset": 69276
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x13164",
+          "size": 82,
+          "offset": 78180
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x131b6",
+          "size": 911,
+          "offset": 78262
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x13548",
+          "size": 912,
+          "offset": 79176
+        },
+        {
+          "name": "__got",
+          "address": "0x14000",
+          "size": 576,
+          "offset": 81920
+        },
+        {
+          "name": "__const",
+          "address": "0x14240",
+          "size": 1984,
+          "offset": 82496
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x14a00",
+          "size": 3104,
+          "offset": 84480
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x15620",
+          "size": 8,
+          "offset": 87584
+        },
+        {
+          "name": "__objc_nlclslist",
+          "address": "0x15628",
+          "size": 8,
+          "offset": 87592
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x15630",
+          "size": 16,
+          "offset": 87600
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x15640",
+          "size": 8,
+          "offset": 87616
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x15648",
+          "size": 144,
+          "offset": 87624
+        },
+        {
+          "name": "__objc_arraydata",
+          "address": "0x156d8",
+          "size": 248,
+          "offset": 87768
+        },
+        {
+          "name": "__objc_dictobj",
+          "address": "0x157d0",
+          "size": 80,
+          "offset": 88016
+        },
+        {
+          "name": "__objc_arrayobj",
+          "address": "0x15820",
+          "size": 192,
+          "offset": 88096
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x18000",
+          "size": 720,
+          "offset": 98304
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x182d0",
+          "size": 1872,
+          "offset": 99024
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0x18a20",
+          "size": 16,
+          "offset": 100896
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x18a30",
+          "size": 160,
+          "offset": 100912
+        },
+        {
+          "name": "__objc_superrefs",
+          "address": "0x18ad0",
+          "size": 8,
+          "offset": 101072
+        },
+        {
+          "name": "__objc_ivar",
+          "address": "0x18ad8",
+          "size": 48,
+          "offset": 101080
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x18b08",
+          "size": 80,
+          "offset": 101128
+        },
+        {
+          "name": "__data",
+          "address": "0x18b58",
+          "size": 200,
+          "offset": 101208
+        },
+        {
+          "name": "__bss",
+          "address": "0x18c20",
+          "size": 1184,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0x190c0",
+          "size": 24,
+          "offset": 0
+        }
+      ],
+      "symbols": 144
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/usr/local/bin/cranectl",
+      "size": 69712,
+      "sha256": "41f670e97e295b21f19bcccf23e80b8bed6cc4ffa945897797c9b167f8bc7bc7",
+      "mode": "0o755",
+      "identifier": "mirror__cranectl",
+      "architectures": [],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "@rpath/libcrane.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x100004000",
+          "size": 2056,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x100004808",
+          "size": 156,
+          "offset": 18440
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x1000048c0",
+          "size": 448,
+          "offset": 18624
+        },
+        {
+          "name": "__cstring",
+          "address": "0x100004a80",
+          "size": 326,
+          "offset": 19072
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x100004bc6",
+          "size": 580,
+          "offset": 19398
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x100004e0c",
+          "size": 96,
+          "offset": 19980
+        },
+        {
+          "name": "__got",
+          "address": "0x100008000",
+          "size": 120,
+          "offset": 32768
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x100008078",
+          "size": 32,
+          "offset": 32888
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x100008098",
+          "size": 8,
+          "offset": 32920
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x10000c000",
+          "size": 112,
+          "offset": 49152
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x10000c070",
+          "size": 16,
+          "offset": 49264
+        }
+      ],
+      "symbols": 23
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/usr/local/bin/cranehelperd_start",
+      "size": 68896,
+      "sha256": "367bd2a34ed61a90c2f3679531cf72eb8807474bf23e3fc6abbfba9cf528c6dd",
+      "mode": "0o755",
+      "identifier": "mirror__cranehelperd_start",
+      "architectures": [],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x100004000",
+          "size": 2028,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x1000047ec",
+          "size": 228,
+          "offset": 18412
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x1000048e0",
+          "size": 128,
+          "offset": 18656
+        },
+        {
+          "name": "__cstring",
+          "address": "0x100004960",
+          "size": 376,
+          "offset": 18784
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x100004ad8",
+          "size": 80,
+          "offset": 19160
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x100004b28",
+          "size": 136,
+          "offset": 19240
+        },
+        {
+          "name": "__got",
+          "address": "0x100008000",
+          "size": 168,
+          "offset": 32768
+        },
+        {
+          "name": "__const",
+          "address": "0x1000080a8",
+          "size": 64,
+          "offset": 32936
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x1000080e8",
+          "size": 64,
+          "offset": 33000
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x100008128",
+          "size": 8,
+          "offset": 33064
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x10000c000",
+          "size": 32,
+          "offset": 49152
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x10000c020",
+          "size": 16,
+          "offset": 49184
+        },
+        {
+          "name": "__bss",
+          "address": "0x10000c030",
+          "size": 3120,
+          "offset": 0
+        }
+      ],
+      "symbols": 31
+    },
+    {
+      "path": "payload/var/mobile/Library/pkgmirror/usr/local/libexec/cranehelperd",
+      "size": 116672,
+      "sha256": "eec48314165eb336c6bdd9174947121ca4c09d526ba28b0f825cf742841bd151",
+      "mode": "0o755",
+      "identifier": "mirror__cranehelperd",
+      "architectures": [],
+      "linked_libraries": [
+        "/usr/lib/libobjc.A.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Foundation",
+        "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+        "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+        "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+        "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreServices.framework/CoreServices",
+        "/System/Library/Frameworks/Security.framework/Security"
+      ],
+      "sections": [
+        {
+          "name": "__text",
+          "address": "0x100004000",
+          "size": 29496,
+          "offset": 16384
+        },
+        {
+          "name": "__stubs",
+          "address": "0x10000b338",
+          "size": 1236,
+          "offset": 45880
+        },
+        {
+          "name": "__objc_stubs",
+          "address": "0x10000b820",
+          "size": 3552,
+          "offset": 47136
+        },
+        {
+          "name": "__objc_methlist",
+          "address": "0x10000c600",
+          "size": 1216,
+          "offset": 50688
+        },
+        {
+          "name": "__cstring",
+          "address": "0x10000cac0",
+          "size": 2924,
+          "offset": 51904
+        },
+        {
+          "name": "__const",
+          "address": "0x10000d630",
+          "size": 76,
+          "offset": 54832
+        },
+        {
+          "name": "__gcc_except_tab",
+          "address": "0x10000d67c",
+          "size": 448,
+          "offset": 54908
+        },
+        {
+          "name": "__objc_methname",
+          "address": "0x10000d83c",
+          "size": 3976,
+          "offset": 55356
+        },
+        {
+          "name": "__objc_classname",
+          "address": "0x10000e7c4",
+          "size": 252,
+          "offset": 59332
+        },
+        {
+          "name": "__objc_methtype",
+          "address": "0x10000e8c0",
+          "size": 1224,
+          "offset": 59584
+        },
+        {
+          "name": "__unwind_info",
+          "address": "0x10000ed88",
+          "size": 640,
+          "offset": 60808
+        },
+        {
+          "name": "__got",
+          "address": "0x100010000",
+          "size": 1136,
+          "offset": 65536
+        },
+        {
+          "name": "__const",
+          "address": "0x100010470",
+          "size": 864,
+          "offset": 66672
+        },
+        {
+          "name": "__cfstring",
+          "address": "0x1000107d0",
+          "size": 3232,
+          "offset": 67536
+        },
+        {
+          "name": "__objc_classlist",
+          "address": "0x100011470",
+          "size": 48,
+          "offset": 70768
+        },
+        {
+          "name": "__objc_nlclslist",
+          "address": "0x1000114a0",
+          "size": 8,
+          "offset": 70816
+        },
+        {
+          "name": "__objc_protolist",
+          "address": "0x1000114a8",
+          "size": 40,
+          "offset": 70824
+        },
+        {
+          "name": "__objc_imageinfo",
+          "address": "0x1000114d0",
+          "size": 8,
+          "offset": 70864
+        },
+        {
+          "name": "__objc_arraydata",
+          "address": "0x1000114d8",
+          "size": 168,
+          "offset": 70872
+        },
+        {
+          "name": "__objc_arrayobj",
+          "address": "0x100011580",
+          "size": 96,
+          "offset": 71040
+        },
+        {
+          "name": "__objc_intobj",
+          "address": "0x1000115e0",
+          "size": 48,
+          "offset": 71136
+        },
+        {
+          "name": "__objc_const",
+          "address": "0x100014000",
+          "size": 2912,
+          "offset": 81920
+        },
+        {
+          "name": "__objc_selrefs",
+          "address": "0x100014b60",
+          "size": 1192,
+          "offset": 84832
+        },
+        {
+          "name": "__objc_protorefs",
+          "address": "0x100015008",
+          "size": 24,
+          "offset": 86024
+        },
+        {
+          "name": "__objc_classrefs",
+          "address": "0x100015020",
+          "size": 176,
+          "offset": 86048
+        },
+        {
+          "name": "__objc_data",
+          "address": "0x1000150d0",
+          "size": 480,
+          "offset": 86224
+        },
+        {
+          "name": "__data",
+          "address": "0x1000152b0",
+          "size": 480,
+          "offset": 86704
+        },
+        {
+          "name": "__bss",
+          "address": "0x100015490",
+          "size": 144,
+          "offset": 0
+        },
+        {
+          "name": "__common",
+          "address": "0x100015520",
+          "size": 24,
+          "offset": 0
+        }
+      ],
+      "symbols": 219
+    }
+  ]
+}

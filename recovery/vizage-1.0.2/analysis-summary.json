@@ -1,0 +1,50 @@
+[
+  {
+    "binary": "vizage.dylib",
+    "symbols": 2063,
+    "classes": 12,
+    "methods": 184,
+    "properties": 48,
+    "ivars": 62,
+    "categories": 0,
+    "function_starts": 10251,
+    "instructions": 1660520,
+    "metadata_errors": []
+  },
+  {
+    "binary": "vizage_managed_conf.dylib",
+    "symbols": 36,
+    "classes": 2,
+    "methods": 18,
+    "properties": 0,
+    "ivars": 0,
+    "categories": 0,
+    "function_starts": 26,
+    "instructions": 739,
+    "metadata_errors": []
+  },
+  {
+    "binary": "vizage_mediaserverd.dylib",
+    "symbols": 9,
+    "classes": 0,
+    "methods": 0,
+    "properties": 0,
+    "ivars": 0,
+    "categories": 0,
+    "function_starts": 3,
+    "instructions": 92,
+    "metadata_errors": []
+  },
+  {
+    "binary": "vizagesettings",
+    "symbols": 1964,
+    "classes": 17,
+    "methods": 225,
+    "properties": 66,
+    "ivars": 72,
+    "categories": 0,
+    "function_starts": 10047,
+    "instructions": 1599638,
+    "metadata_errors": []
+  }
+]

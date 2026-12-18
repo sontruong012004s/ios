@@ -1,0 +1,4092 @@
+[
+  {
+    "name": "radr://5614542",
+    "address": "0x5614542",
+    "type": 60
+  },
+  {
+    "name": "_CRBundle",
+    "address": "0x56e40",
+    "type": 15
+  },
+  {
+    "name": "_CRObjHasIvar",
+    "address": "0x333f4",
+    "type": 15
+  },
+  {
+    "name": "_CRPContainerChoicyOverwriteListController_init",
+    "address": "0x33df4",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPActiveContainerListItemsController",
+    "address": "0x55798",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPAlertWithLoadingBarController",
+    "address": "0x55810",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPApplicationConfigurationListController",
+    "address": "0x55838",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPApplicationListSubcontrollerController",
+    "address": "0x558b0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPBackupContainer",
+    "address": "0x56058",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPBackupOperation",
+    "address": "0x560a8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPBackupRestoreController",
+    "address": "0x560f8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPBackupRestoreProgressAlertController",
+    "address": "0x558d8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPBrowseContainerListController",
+    "address": "0x55950",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPCellRefreshingListItemsController",
+    "address": "0x559a0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPContainerConfigurationListController",
+    "address": "0x559c8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPContainerManager",
+    "address": "0x55a18",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPCreditsController",
+    "address": "0x55a90",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPCreditsMiniZipController",
+    "address": "0x55ae0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPCreditsZipArchiveController",
+    "address": "0x55b30",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPDestructiveTableCell",
+    "address": "0x55b58",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPGameCenterAccountsController",
+    "address": "0x55ba8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPInfoTableCell",
+    "address": "0x55bf8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPKeychainManager",
+    "address": "0x55c70",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPListController",
+    "address": "0x55cc0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPMultiBackupContainerSelectionCell",
+    "address": "0x55ce8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPMultiBackupContainerSelectionListController",
+    "address": "0x55d38",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPMultiBackupPresetListController",
+    "address": "0x55d88",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPNewBackupListController",
+    "address": "0x55dd8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPNonBlueButtonTableCell",
+    "address": "0x55e28",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPPreferenceMigrator",
+    "address": "0x55ea0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPPresetSelectionCell",
+    "address": "0x55ec8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPRestoreContainerMatchController",
+    "address": "0x55f18",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPRestoreOperation",
+    "address": "0x56148",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPRightAlignedEditableTableCell",
+    "address": "0x55f68",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPRootListController",
+    "address": "0x55fb8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CRPRootPageSuggestionProvider",
+    "address": "0x56030",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_ClientContainerCache",
+    "address": "0x561e8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_SSZipArchive",
+    "address": "0x56198",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPApplicationConfigurationListController._applicationSettings",
+    "address": "0x555cc",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPApplicationConfigurationListController._gameCenterSupportEnabledSpecifier",
+    "address": "0x555d0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupContainer._cachedApplicationName",
+    "address": "0x556e0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupContainer._cachedContainerName",
+    "address": "0x556e4",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupOperation._containersToBackup",
+    "address": "0x556f8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupOperation._zipArchive",
+    "address": "0x55704",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupRestoreController._activeNavigationController",
+    "address": "0x55734",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupRestoreController._documentPicker",
+    "address": "0x55740",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupRestoreController._documentPickerCompletion",
+    "address": "0x55744",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupRestoreController._operationQueue",
+    "address": "0x55738",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupRestoreController._presentationController",
+    "address": "0x5572c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupRestoreController._progressAlertController",
+    "address": "0x55730",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupRestoreController._progressAlertIsPresented",
+    "address": "0x5573c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupRestoreProgressAlertController._loadingBar",
+    "address": "0x555dc",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupRestoreProgressAlertController._processedContainerDescription",
+    "address": "0x55600",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPBackupRestoreProgressAlertController._processedFileName",
+    "address": "0x555fc",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._associatedGameCenterAccountSpecifier",
+    "address": "0x55628",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._authenticatedWithBiometrics",
+    "address": "0x55648",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._backupRestoreController",
+    "address": "0x55610",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._backupSpecifier",
+    "address": "0x5564c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._cachedSize",
+    "address": "0x55608",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._choicyConfigurationOverwriteSpecifier",
+    "address": "0x55634",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._choicyConfigurationOverwriteToggleSpecifier",
+    "address": "0x55638",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._choicyIntegrationGroupSpecifier",
+    "address": "0x5563c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._containerIdentifierSpecifier",
+    "address": "0x55618",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._containerNameSpecifier",
+    "address": "0x55620",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._containerSettings",
+    "address": "0x55644",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._deviceIdentifierSpecifier",
+    "address": "0x55624",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._fileInInteractionController",
+    "address": "0x55650",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._generateNewIdentifierSpecifier",
+    "address": "0x5562c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._interactionController",
+    "address": "0x55654",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._makeDefaultSpecifier",
+    "address": "0x5561c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._setCustomIdentifierSpecifier",
+    "address": "0x55630",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._sizeCached",
+    "address": "0x5560c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._sizeGroupSpecifier",
+    "address": "0x55640",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPContainerConfigurationListController._tapGestureRecognizer",
+    "address": "0x55614",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPGameCenterAccountsController._gameCenterAccounts",
+    "address": "0x55658",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPMultiBackupContainerSelectionListController._allContainersSortedByAppName",
+    "address": "0x55664",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPMultiBackupContainerSelectionListController._searchController",
+    "address": "0x55660",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPMultiBackupContainerSelectionListController._searchKey",
+    "address": "0x55668",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPMultiBackupContainerSelectionListController._selectedContainers",
+    "address": "0x5565c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPMultiBackupPresetListController._presets",
+    "address": "0x5566c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPNewBackupListController._containerName",
+    "address": "0x55674",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPNewBackupListController._encryptBackupSpecifier",
+    "address": "0x55680",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPNewBackupListController._includeKeychainSpecifier",
+    "address": "0x55684",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPNewBackupListController._isMultiSelection",
+    "address": "0x55670",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPNewBackupListController._nameGroupSpecifier",
+    "address": "0x556a0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPNewBackupListController._nameSpecifier",
+    "address": "0x556a8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPNewBackupListController._openDate",
+    "address": "0x55678",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPNewBackupListController._passwordSpecifier",
+    "address": "0x556a4",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPNewBackupListController._selectedPresetIdentifier",
+    "address": "0x55698",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPNewBackupListController._tapGestureRecognizer",
+    "address": "0x5567c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRestoreContainerMatchController._backupsToRestore",
+    "address": "0x556b8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRestoreContainerMatchController._containersInBackup",
+    "address": "0x556b4",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRestoreContainerMatchController._performedInitialMatching",
+    "address": "0x556bc",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRestoreContainerMatchController._specifiersByContainer",
+    "address": "0x556c4",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRestoreContainerMatchController._tapGestureRecognizer",
+    "address": "0x556c0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRestoreOperation._password",
+    "address": "0x5574c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRestoreOperation._tempExtractionPath",
+    "address": "0x55750",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRootListController._allSpecifiers",
+    "address": "0x556d0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRootListController._backupRestoreController",
+    "address": "0x556cc",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRootListController._documentPicker",
+    "address": "0x556dc",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRootListController._fileInInteractionController",
+    "address": "0x556d4",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_CRPRootListController._interactionController",
+    "address": "0x556d8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_ClientContainerCache._activeContainerCache",
+    "address": "0x5578c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_ClientContainerCache._activeContainerCacheQueue",
+    "address": "0x55790",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_IVAR_$_ClientContainerCache._daemonCenter",
+    "address": "0x55788",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPActiveContainerListItemsController",
+    "address": "0x557c0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPAlertWithLoadingBarController",
+    "address": "0x557e8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPApplicationConfigurationListController",
+    "address": "0x55860",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPApplicationListSubcontrollerController",
+    "address": "0x55888",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPBackupContainer",
+    "address": "0x56080",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPBackupOperation",
+    "address": "0x560d0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPBackupRestoreController",
+    "address": "0x56120",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPBackupRestoreProgressAlertController",
+    "address": "0x55900",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPBrowseContainerListController",
+    "address": "0x55928",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPCellRefreshingListItemsController",
+    "address": "0x55978",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPContainerConfigurationListController",
+    "address": "0x559f0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPContainerManager",
+    "address": "0x55a40",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPCreditsController",
+    "address": "0x55a68",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPCreditsMiniZipController",
+    "address": "0x55ab8",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPCreditsZipArchiveController",
+    "address": "0x55b08",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPDestructiveTableCell",
+    "address": "0x55b80",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPGameCenterAccountsController",
+    "address": "0x55bd0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPInfoTableCell",
+    "address": "0x55c20",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPKeychainManager",
+    "address": "0x55c48",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPListController",
+    "address": "0x55c98",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPMultiBackupContainerSelectionCell",
+    "address": "0x55d10",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPMultiBackupContainerSelectionListController",
+    "address": "0x55d60",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPMultiBackupPresetListController",
+    "address": "0x55db0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPNewBackupListController",
+    "address": "0x55e00",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPNonBlueButtonTableCell",
+    "address": "0x55e50",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPPreferenceMigrator",
+    "address": "0x55e78",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPPresetSelectionCell",
+    "address": "0x55ef0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPRestoreContainerMatchController",
+    "address": "0x55f40",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPRestoreOperation",
+    "address": "0x56170",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPRightAlignedEditableTableCell",
+    "address": "0x55f90",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPRootListController",
+    "address": "0x55fe0",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_CRPRootPageSuggestionProvider",
+    "address": "0x56008",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_ClientContainerCache",
+    "address": "0x56210",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_METACLASS_$_SSZipArchive",
+    "address": "0x561c0",
+    "type": 15
+  },
+  {
+    "name": "_SSZipArchiveErrorDomain",
+    "address": "0x494b0",
+    "type": 15
+  },
+  {
+    "name": "__fileIsSymbolicLink",
+    "address": "0x24b98",
+    "type": 15
+  },
+  {
+    "name": "__zipOpenEntry",
+    "address": "0x25c24",
+    "type": 15
+  },
+  {
+    "name": "_buildCraneTopic",
+    "address": "0x33314",
+    "type": 15
+  },
+  {
+    "name": "_caseSensitiveComparer",
+    "address": "0x1a7b0",
+    "type": 15
+  },
+  {
+    "name": "_clearActiveContainerCache",
+    "address": "0x334b8",
+    "type": 15
+  },
+  {
+    "name": "_clearOldPath",
+    "address": "0x1823c",
+    "type": 15
+  },
+  {
+    "name": "_clearTempPath",
+    "address": "0x17fa8",
+    "type": 15
+  },
+  {
+    "name": "_containerPathForContainer",
+    "address": "0x328b4",
+    "type": 15
+  },
+  {
+    "name": "_craneDylibInjectsInSafeModeEnabled",
+    "address": "0x331cc",
+    "type": 15
+  },
+  {
+    "name": "_cranehelperdPreferencesRemoteObjectProxy",
+    "address": "0x1a6c0",
+    "type": 15
+  },
+  {
+    "name": "_createDirectoryIfNotExists",
+    "address": "0x32958",
+    "type": 15
+  },
+  {
+    "name": "_decodeCraneTopic",
+    "address": "0x33370",
+    "type": 15
+  },
+  {
+    "name": "_deleteSlices",
+    "address": "0x8058",
+    "type": 15
+  },
+  {
+    "name": "_fill_fopen64_filefunc",
+    "address": "0x2782c",
+    "type": 15
+  },
+  {
+    "name": "_fill_fopen_filefunc",
+    "address": "0x27804",
+    "type": 15
+  },
+  {
+    "name": "_fill_memory_filefunc",
+    "address": "0x278f4",
+    "type": 15
+  },
+  {
+    "name": "_fill_win32_filefunc",
+    "address": "0x27854",
+    "type": 15
+  },
+  {
+    "name": "_fill_win32_filefunc64",
+    "address": "0x2787c",
+    "type": 15
+  },
+  {
+    "name": "_fill_win32_filefunc64A",
+    "address": "0x278a4",
+    "type": 15
+  },
+  {
+    "name": "_fill_win32_filefunc64W",
+    "address": "0x278cc",
+    "type": 15
+  },
+  {
+    "name": "_getInjectionPlatform",
+    "address": "0x32d38",
+    "type": 15
+  },
+  {
+    "name": "_getProcessName",
+    "address": "0x330d4",
+    "type": 15
+  },
+  {
+    "name": "_getSecurityAccessGroupsToIgnore",
+    "address": "0x32f2c",
+    "type": 15
+  },
+  {
+    "name": "_handleNotificationsSupportUpdate",
+    "address": "0x1a3c8",
+    "type": 15
+  },
+  {
+    "name": "_initLSDProtocol",
+    "address": "0x32fe8",
+    "type": 15
+  },
+  {
+    "name": "_initLibraryPath",
+    "address": "0x184e4",
+    "type": 15
+  },
+  {
+    "name": "_initPreferencesXPCConnection",
+    "address": "0x1a644",
+    "type": 15
+  },
+  {
+    "name": "_initUNProtocol",
+    "address": "0x32c70",
+    "type": 15
+  },
+  {
+    "name": "_isCraneTopic",
+    "address": "0x33364",
+    "type": 15
+  },
+  {
+    "name": "_isDylibLoaded",
+    "address": "0x33118",
+    "type": 15
+  },
+  {
+    "name": "_localize",
+    "address": "0x326dc",
+    "type": 15
+  },
+  {
+    "name": "_msleep",
+    "address": "0x33424",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_aes_create",
+    "address": "0x27d38",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_aes_decrypt",
+    "address": "0x27bd0",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_aes_delete",
+    "address": "0x27d68",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_aes_encrypt",
+    "address": "0x27b68",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_aes_reset",
+    "address": "0x27b3c",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_aes_set_decrypt_key",
+    "address": "0x27cb4",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_aes_set_encrypt_key",
+    "address": "0x27c38",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_aes_set_mode",
+    "address": "0x27d30",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_crc32_update",
+    "address": "0x27fd0",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_hmac_copy",
+    "address": "0x27efc",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_hmac_create",
+    "address": "0x27f30",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_hmac_delete",
+    "address": "0x27f6c",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_hmac_end",
+    "address": "0x27ea8",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_hmac_init",
+    "address": "0x27de4",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_hmac_reset",
+    "address": "0x27da8",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_hmac_set_algorithm",
+    "address": "0x27ef4",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_hmac_update",
+    "address": "0x27e78",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_pbkdf2",
+    "address": "0x27fe8",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_rand",
+    "address": "0x2791c",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_sha_begin",
+    "address": "0x27960",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_sha_create",
+    "address": "0x27ad0",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_sha_delete",
+    "address": "0x27b0c",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_sha_end",
+    "address": "0x27a44",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_sha_reset",
+    "address": "0x27958",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_sha_set_algorithm",
+    "address": "0x27ac8",
+    "type": 15
+  },
+  {
+    "name": "_mz_crypt_sha_update",
+    "address": "0x279d8",
+    "type": 15
+  },
+  {
+    "name": "_mz_dir_make",
+    "address": "0x28da0",
+    "type": 15
+  },
+  {
+    "name": "_mz_file_get_crc",
+    "address": "0x28e68",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_close_dir",
+    "address": "0x285f0",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_file_exists",
+    "address": "0x2837c",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_get_file_attribs",
+    "address": "0x2852c",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_get_file_date",
+    "address": "0x28418",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_get_file_size",
+    "address": "0x283c0",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_is_dir",
+    "address": "0x2861c",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_is_symlink",
+    "address": "0x28668",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_make_dir",
+    "address": "0x285a8",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_make_symlink",
+    "address": "0x286b4",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_ms_time",
+    "address": "0x28724",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_open_dir",
+    "address": "0x285e0",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_rand",
+    "address": "0x282c4",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_read_dir",
+    "address": "0x285e4",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_read_symlink",
+    "address": "0x286e0",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_rename",
+    "address": "0x2833c",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_set_file_attribs",
+    "address": "0x28584",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_set_file_date",
+    "address": "0x284fc",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_unlink",
+    "address": "0x2835c",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_utf8_string_create",
+    "address": "0x28258",
+    "type": 15
+  },
+  {
+    "name": "_mz_os_utf8_string_delete",
+    "address": "0x28298",
+    "type": 15
+  },
+  {
+    "name": "_mz_path_append_slash",
+    "address": "0x2882c",
+    "type": 15
+  },
+  {
+    "name": "_mz_path_combine",
+    "address": "0x28794",
+    "type": 15
+  },
+  {
+    "name": "_mz_path_compare_wc",
+    "address": "0x289b8",
+    "type": 15
+  },
+  {
+    "name": "_mz_path_convert_slashes",
+    "address": "0x28950",
+    "type": 15
+  },
+  {
+    "name": "_mz_path_get_filename",
+    "address": "0x28d4c",
+    "type": 15
+  },
+  {
+    "name": "_mz_path_has_slash",
+    "address": "0x28914",
+    "type": 15
+  },
+  {
+    "name": "_mz_path_remove_extension",
+    "address": "0x28cd0",
+    "type": 15
+  },
+  {
+    "name": "_mz_path_remove_filename",
+    "address": "0x28c5c",
+    "type": 15
+  },
+  {
+    "name": "_mz_path_remove_slash",
+    "address": "0x288b8",
+    "type": 15
+  },
+  {
+    "name": "_mz_path_resolve",
+    "address": "0x28a9c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_buffered_close",
+    "address": "0x29494",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_buffered_create",
+    "address": "0x294e8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_buffered_delete",
+    "address": "0x2952c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_buffered_error",
+    "address": "0x294e0",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_buffered_get_interface",
+    "address": "0x2955c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_buffered_is_open",
+    "address": "0x28f70",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_buffered_open",
+    "address": "0x28f50",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_buffered_read",
+    "address": "0x28f78",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_buffered_seek",
+    "address": "0x2916c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_buffered_tell",
+    "address": "0x29434",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_buffered_write",
+    "address": "0x292fc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_close",
+    "address": "0x2c1ac",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_copy",
+    "address": "0x2b994",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_copy_stream",
+    "address": "0x2ba70",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_copy_stream_to_end",
+    "address": "0x2bb84",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_copy_to_end",
+    "address": "0x2bb74",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_create",
+    "address": "0x2c28c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_delete",
+    "address": "0x2c2a8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_error",
+    "address": "0x2c214",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_find",
+    "address": "0x2bd7c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_find_reverse",
+    "address": "0x2bf64",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_get_interface",
+    "address": "0x2c240",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_get_prop_int64",
+    "address": "0x2c24c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_is_open",
+    "address": "0x2b5bc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_close",
+    "address": "0x297bc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_create",
+    "address": "0x2988c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_delete",
+    "address": "0x298d4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_error",
+    "address": "0x297c4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_get_buffer",
+    "address": "0x297d8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_get_buffer_at",
+    "address": "0x29800",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_get_buffer_at_current",
+    "address": "0x29834",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_get_buffer_length",
+    "address": "0x29870",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_get_interface",
+    "address": "0x2991c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_is_open",
+    "address": "0x295f8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_open",
+    "address": "0x29568",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_read",
+    "address": "0x2960c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_seek",
+    "address": "0x2973c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_set_buffer",
+    "address": "0x297cc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_set_buffer_limit",
+    "address": "0x2987c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_set_grow_size",
+    "address": "0x29884",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_tell",
+    "address": "0x29734",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_mem_write",
+    "address": "0x29688",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_open",
+    "address": "0x2b59c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_os_close",
+    "address": "0x29b38",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_os_create",
+    "address": "0x29b80",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_os_delete",
+    "address": "0x29bc0",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_os_error",
+    "address": "0x29b78",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_os_get_interface",
+    "address": "0x29bf0",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_os_is_open",
+    "address": "0x29a18",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_os_open",
+    "address": "0x29928",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_os_read",
+    "address": "0x29a2c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_os_seek",
+    "address": "0x299d0",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_os_tell",
+    "address": "0x29afc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_os_write",
+    "address": "0x29a94",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_close",
+    "address": "0x2a0c8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_create",
+    "address": "0x2a1a4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_delete",
+    "address": "0x2a1e8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_error",
+    "address": "0x2a0d4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_get_interface",
+    "address": "0x2a218",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_get_prop_int64",
+    "address": "0x2a114",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_get_verify",
+    "address": "0x2a0fc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_is_open",
+    "address": "0x29f10",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_open",
+    "address": "0x29bfc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_read",
+    "address": "0x29f24",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_seek",
+    "address": "0x2a0c0",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_set_password",
+    "address": "0x2a0dc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_set_prop_int64",
+    "address": "0x2a17c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_set_verify",
+    "address": "0x2a0ec",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_tell",
+    "address": "0x2a0b8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_pkcrypt_write",
+    "address": "0x29fd0",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_close",
+    "address": "0x2c3c4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_create",
+    "address": "0x2c448",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_delete",
+    "address": "0x2c488",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_error",
+    "address": "0x2c3cc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_get_prop_int64",
+    "address": "0x2c3f0",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_is_open",
+    "address": "0x2c2f4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_open",
+    "address": "0x2c2ec",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_read",
+    "address": "0x2c318",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_seek",
+    "address": "0x2c3bc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_set_prop_int64",
+    "address": "0x2c428",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_tell",
+    "address": "0x2c3b4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_raw_write",
+    "address": "0x2c374",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_read",
+    "address": "0x2b5dc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_read_int64",
+    "address": "0x2b814",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_read_uint16",
+    "address": "0x2b78c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_read_uint32",
+    "address": "0x2b7d0",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_read_uint64",
+    "address": "0x2b81c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_read_uint8",
+    "address": "0x2b660",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_seek",
+    "address": "0x2bce8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_set_base",
+    "address": "0x2c234",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_set_prop_int64",
+    "address": "0x2c26c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_close",
+    "address": "0x2a68c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_create",
+    "address": "0x2a768",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_delete",
+    "address": "0x2a7a8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_error",
+    "address": "0x2a6ec",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_get_interface",
+    "address": "0x2a7f4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_get_prop_int64",
+    "address": "0x2a6f4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_is_open",
+    "address": "0x2a388",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_open",
+    "address": "0x2a224",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_read",
+    "address": "0x2a39c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_seek",
+    "address": "0x2a5e8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_set_prop_int64",
+    "address": "0x2a734",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_tell",
+    "address": "0x2a5ac",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_split_write",
+    "address": "0x2a464",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_tell",
+    "address": "0x2bc80",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_write",
+    "address": "0x2b824",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_write_int64",
+    "address": "0x2b984",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_write_uint16",
+    "address": "0x2b96c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_write_uint32",
+    "address": "0x2b978",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_write_uint64",
+    "address": "0x2b98c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_write_uint8",
+    "address": "0x2b8b4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_close",
+    "address": "0x2ae44",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_create",
+    "address": "0x2aff8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_delete",
+    "address": "0x2b06c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_error",
+    "address": "0x2af38",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_get_interface",
+    "address": "0x2b0b8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_get_prop_int64",
+    "address": "0x2af60",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_is_open",
+    "address": "0x2abfc",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_open",
+    "address": "0x2a9a4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_read",
+    "address": "0x2ac10",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_seek",
+    "address": "0x2ae3c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_set_encryption_mode",
+    "address": "0x2af50",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_set_password",
+    "address": "0x2af40",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_set_prop_int64",
+    "address": "0x2afd0",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_tell",
+    "address": "0x2ae34",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_wzaes_write",
+    "address": "0x2ad60",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_close",
+    "address": "0x2b3e0",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_create",
+    "address": "0x2b50c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_delete",
+    "address": "0x2b560",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_error",
+    "address": "0x2b450",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_get_interface",
+    "address": "0x2b590",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_get_prop_int64",
+    "address": "0x2b45c",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_is_open",
+    "address": "0x2b190",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_open",
+    "address": "0x2b0c4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_read",
+    "address": "0x2b1a8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_seek",
+    "address": "0x2b3d8",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_set_prop_int64",
+    "address": "0x2b4c4",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_tell",
+    "address": "0x2b3d0",
+    "type": 15
+  },
+  {
+    "name": "_mz_stream_zlib_write",
+    "address": "0x2b2b4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_attrib_convert",
+    "address": "0x32114",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_attrib_is_dir",
+    "address": "0x30994",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_attrib_is_symlink",
+    "address": "0x31ce4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_attrib_posix_to_win32",
+    "address": "0x3227c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_attrib_win32_to_posix",
+    "address": "0x32230",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_close",
+    "address": "0x2f474",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_create",
+    "address": "0x2eab4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_delete",
+    "address": "0x2eaf0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_dosdate_to_time_t",
+    "address": "0x32498",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_dosdate_to_tm",
+    "address": "0x32408",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_close",
+    "address": "0x2f848",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_close_raw",
+    "address": "0x31bc4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_get_info",
+    "address": "0x31d70",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_get_local_info",
+    "address": "0x31d9c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_is_dir",
+    "address": "0x31c00",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_is_open",
+    "address": "0x2f828",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_is_symlink",
+    "address": "0x31c7c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_read",
+    "address": "0x312cc",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_read_close",
+    "address": "0x313ac",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_read_open",
+    "address": "0x2fa8c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_seek_local_header",
+    "address": "0x2fb68",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_set_extrafield",
+    "address": "0x31dc4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_write",
+    "address": "0x31344",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_write_close",
+    "address": "0x31724",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_entry_write_open",
+    "address": "0x30680",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_extrafield_contains",
+    "address": "0x31524",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_extrafield_find",
+    "address": "0x322d4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_extrafield_read",
+    "address": "0x32380",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_extrafield_write",
+    "address": "0x323cc",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_get_cd_mem_stream",
+    "address": "0x2f9ec",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_get_comment",
+    "address": "0x2f854",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_get_compression_method_string",
+    "address": "0x32668",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_get_disk_number_with_cd",
+    "address": "0x2fa6c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_get_entry",
+    "address": "0x31dec",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_get_number_entry",
+    "address": "0x2fa30",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_get_stream",
+    "address": "0x2f9a0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_get_version_madeby",
+    "address": "0x2f92c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_goto_entry",
+    "address": "0x31e00",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_goto_first_entry",
+    "address": "0x31e94",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_goto_next_entry",
+    "address": "0x31eac",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_locate_entry",
+    "address": "0x31ee0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_locate_first_entry",
+    "address": "0x32050",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_locate_next_entry",
+    "address": "0x320c4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_ntfs_to_unix_time",
+    "address": "0x32608",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_open",
+    "address": "0x2eb20",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_path_compare",
+    "address": "0x31f70",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_close",
+    "address": "0x2c544",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_create",
+    "address": "0x2d710",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_delete",
+    "address": "0x2d760",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_close",
+    "address": "0x2cbec",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_get_first_hash",
+    "address": "0x2cdb0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_get_hash",
+    "address": "0x2ce6c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_get_info",
+    "address": "0x2ca30",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_has_sign",
+    "address": "0x2cf70",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_is_dir",
+    "address": "0x2cfc0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_open",
+    "address": "0x2ca60",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_read",
+    "address": "0x2cb98",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_save",
+    "address": "0x2d098",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_save_buffer",
+    "address": "0x2d3cc",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_save_buffer_length",
+    "address": "0x2d494",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_save_file",
+    "address": "0x2d1ac",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_entry_save_process",
+    "address": "0x2cfd8",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_get_comment",
+    "address": "0x2d664",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_get_raw",
+    "address": "0x2d61c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_get_zip_cd",
+    "address": "0x2d63c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_get_zip_handle",
+    "address": "0x2d6ec",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_goto_first_entry",
+    "address": "0x2c9b0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_goto_next_entry",
+    "address": "0x2ccc0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_is_open",
+    "address": "0x2c4b8",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_locate_entry",
+    "address": "0x2cd40",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_open",
+    "address": "0x2c4d4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_open_buffer",
+    "address": "0x2c90c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_open_file",
+    "address": "0x2c774",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_open_file_in_memory",
+    "address": "0x2c7e8",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_save_all",
+    "address": "0x2d4c8",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_set_encoding",
+    "address": "0x2d6a4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_set_entry_cb",
+    "address": "0x2d6e4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_set_overwrite_cb",
+    "address": "0x2d6c4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_set_password",
+    "address": "0x2d60c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_set_password_cb",
+    "address": "0x2d6cc",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_set_pattern",
+    "address": "0x2d600",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_set_progress_cb",
+    "address": "0x2d6d4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_set_progress_interval",
+    "address": "0x2d6dc",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_set_raw",
+    "address": "0x2d614",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_set_recover",
+    "address": "0x2d680",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_set_sign_required",
+    "address": "0x2d6b4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_reader_unzip_cd",
+    "address": "0x2c5d8",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_set_cd_stream",
+    "address": "0x2f9c8",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_set_comment",
+    "address": "0x2f880",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_set_data_descriptor",
+    "address": "0x2f984",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_set_disk_number_with_cd",
+    "address": "0x2fa50",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_set_number_entry",
+    "address": "0x2fa14",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_set_recover",
+    "address": "0x2f968",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_set_version_madeby",
+    "address": "0x2f94c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_time_t_to_dos_date",
+    "address": "0x30a20",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_time_t_to_tm",
+    "address": "0x3250c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_tm_to_dosdate",
+    "address": "0x32584",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_unix_to_ntfs_time",
+    "address": "0x32640",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_add",
+    "address": "0x2e060",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_add_buffer",
+    "address": "0x2e20c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_add_file",
+    "address": "0x2e2c4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_add_info",
+    "address": "0x2e17c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_add_path",
+    "address": "0x2e4f0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_add_process",
+    "address": "0x2dfcc",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_close",
+    "address": "0x2dde4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_copy_from_reader",
+    "address": "0x2e740",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_create",
+    "address": "0x2ea18",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_delete",
+    "address": "0x2ea6c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_entry_close",
+    "address": "0x2da98",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_entry_open",
+    "address": "0x2d92c",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_entry_write",
+    "address": "0x2da44",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_get_raw",
+    "address": "0x2e8b0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_get_zip_handle",
+    "address": "0x2e874",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_is_open",
+    "address": "0x2dbfc",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_open",
+    "address": "0x2dc18",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_open_file",
+    "address": "0x2dc80",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_open_file_in_memory",
+    "address": "0x2dea4",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_aes",
+    "address": "0x2e8d0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_certificate",
+    "address": "0x2e900",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_comment",
+    "address": "0x2e8a0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_compress_level",
+    "address": "0x2e8e0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_compress_method",
+    "address": "0x2e8d8",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_entry_cb",
+    "address": "0x2ea10",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_follow_links",
+    "address": "0x2e8e8",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_overwrite_cb",
+    "address": "0x2e9f0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_password",
+    "address": "0x2e898",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_password_cb",
+    "address": "0x2e9f8",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_progress_cb",
+    "address": "0x2ea00",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_progress_interval",
+    "address": "0x2ea08",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_raw",
+    "address": "0x2e8a8",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_store_links",
+    "address": "0x2e8f0",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_set_zip_cd",
+    "address": "0x2e8f8",
+    "type": 15
+  },
+  {
+    "name": "_mz_zip_writer_zip_cd",
+    "address": "0x2d79c",
+    "type": 15
+  },
+  {
+    "name": "_normalizedContainerID",
+    "address": "0x32a90",
+    "type": 15
+  },
+  {
+    "name": "_pathForSlice",
+    "address": "0x8024",
+    "type": 15
+  },
+  {
+    "name": "_presentCommunicationWarningWhenNeeded",
+    "address": "0x1a228",
+    "type": 15
+  },
+  {
+    "name": "_requestAuthentication",
+    "address": "0x32ad8",
+    "type": 15
+  },
+  {
+    "name": "_safe_getExecutablePath",
+    "address": "0x3305c",
+    "type": 15
+  },
+  {
+    "name": "_unzClose",
+    "address": "0x26d68",
+    "type": 15
+  },
+  {
+    "name": "_unzCloseCurrentFile",
+    "address": "0x270cc",
+    "type": 15
+  },
+  {
+    "name": "_unzClose_MZ",
+    "address": "0x26ddc",
+    "type": 15
+  },
+  {
+    "name": "_unzEndOfFile",
+    "address": "0x277a0",
+    "type": 15
+  },
+  {
+    "name": "_unzGetCurrentFileInfo",
+    "address": "0x270e0",
+    "type": 15
+  },
+  {
+    "name": "_unzGetCurrentFileInfo64",
+    "address": "0x27248",
+    "type": 15
+  },
+  {
+    "name": "_unzGetFilePos",
+    "address": "0x274ac",
+    "type": 15
+  },
+  {
+    "name": "_unzGetFilePos64",
+    "address": "0x27598",
+    "type": 15
+  },
+  {
+    "name": "_unzGetGlobalComment",
+    "address": "0x26ef0",
+    "type": 15
+  },
+  {
+    "name": "_unzGetGlobalInfo",
+    "address": "0x26e1c",
+    "type": 15
+  },
+  {
+    "name": "_unzGetGlobalInfo64",
+    "address": "0x26e74",
+    "type": 15
+  },
+  {
+    "name": "_unzGetLocalExtrafield",
+    "address": "0x2761c",
+    "type": 15
+  },
+  {
+    "name": "_unzGetOffset",
+    "address": "0x274f0",
+    "type": 15
+  },
+  {
+    "name": "_unzGetOffset64",
+    "address": "0x275dc",
+    "type": 15
+  },
+  {
+    "name": "_unzGetStream",
+    "address": "0x277f8",
+    "type": 15
+  },
+  {
+    "name": "_unzGoToFilePos",
+    "address": "0x27514",
+    "type": 15
+  },
+  {
+    "name": "_unzGoToFilePos64",
+    "address": "0x27554",
+    "type": 15
+  },
+  {
+    "name": "_unzGoToFirstFile",
+    "address": "0x273ac",
+    "type": 15
+  },
+  {
+    "name": "_unzGoToNextFile",
+    "address": "0x273c4",
+    "type": 15
+  },
+  {
+    "name": "_unzLocateFile",
+    "address": "0x27408",
+    "type": 15
+  },
+  {
+    "name": "_unzOpen",
+    "address": "0x26bf8",
+    "type": 15
+  },
+  {
+    "name": "_unzOpen2",
+    "address": "0x26c68",
+    "type": 15
+  },
+  {
+    "name": "_unzOpen2_64",
+    "address": "0x26c6c",
+    "type": 15
+  },
+  {
+    "name": "_unzOpen64",
+    "address": "0x26c30",
+    "type": 15
+  },
+  {
+    "name": "_unzOpenCurrentFile",
+    "address": "0x27050",
+    "type": 15
+  },
+  {
+    "name": "_unzOpenCurrentFile2",
+    "address": "0x27078",
+    "type": 15
+  },
+  {
+    "name": "_unzOpenCurrentFile3",
+    "address": "0x26f5c",
+    "type": 15
+  },
+  {
+    "name": "_unzOpenCurrentFilePassword",
+    "address": "0x27064",
+    "type": 15
+  },
+  {
+    "name": "_unzOpen_MZ",
+    "address": "0x26ce8",
+    "type": 15
+  },
+  {
+    "name": "_unzReadCurrentFile",
+    "address": "0x27080",
+    "type": 15
+  },
+  {
+    "name": "_unzSeek",
+    "address": "0x276d0",
+    "type": 15
+  },
+  {
+    "name": "_unzSeek64",
+    "address": "0x276d8",
+    "type": 15
+  },
+  {
+    "name": "_unzSetOffset",
+    "address": "0x275f0",
+    "type": 15
+  },
+  {
+    "name": "_unzSetOffset64",
+    "address": "0x27608",
+    "type": 15
+  },
+  {
+    "name": "_unzTell",
+    "address": "0x276a8",
+    "type": 15
+  },
+  {
+    "name": "_unzTell64",
+    "address": "0x276bc",
+    "type": 15
+  },
+  {
+    "name": "_unztell",
+    "address": "0x27694",
+    "type": 15
+  },
+  {
+    "name": "_zipClose",
+    "address": "0x26b1c",
+    "type": 15
+  },
+  {
+    "name": "_zipClose2_64",
+    "address": "0x26b2c",
+    "type": 15
+  },
+  {
+    "name": "_zipClose2_MZ",
+    "address": "0x26b84",
+    "type": 15
+  },
+  {
+    "name": "_zipCloseFileInZip",
+    "address": "0x26af4",
+    "type": 15
+  },
+  {
+    "name": "_zipCloseFileInZip64",
+    "address": "0x26b08",
+    "type": 15
+  },
+  {
+    "name": "_zipCloseFileInZipRaw",
+    "address": "0x26ac8",
+    "type": 15
+  },
+  {
+    "name": "_zipCloseFileInZipRaw64",
+    "address": "0x26ae0",
+    "type": 15
+  },
+  {
+    "name": "_zipClose_64",
+    "address": "0x26b24",
+    "type": 15
+  },
+  {
+    "name": "_zipClose_MZ",
+    "address": "0x26be4",
+    "type": 15
+  },
+  {
+    "name": "_zipGetStream",
+    "address": "0x26bec",
+    "type": 15
+  },
+  {
+    "name": "_zipOpen",
+    "address": "0x26770",
+    "type": 15
+  },
+  {
+    "name": "_zipOpen2",
+    "address": "0x267b4",
+    "type": 15
+  },
+  {
+    "name": "_zipOpen2_64",
+    "address": "0x267fc",
+    "type": 15
+  },
+  {
+    "name": "_zipOpen64",
+    "address": "0x267b8",
+    "type": 15
+  },
+  {
+    "name": "_zipOpenNewFileInZip5",
+    "address": "0x2694c",
+    "type": 15
+  },
+  {
+    "name": "_zipOpen_MZ",
+    "address": "0x268ac",
+    "type": 15
+  },
+  {
+    "name": "_zipWriteInFileInZip",
+    "address": "0x26a80",
+    "type": 15
+  },
+  {
+    "name": "_CCCryptorCreate",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CCCryptorRelease",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CCCryptorUpdate",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CCHmacFinal",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CCHmacInit",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CCHmacUpdate",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CC_SHA1_Final",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CC_SHA1_Init",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CC_SHA1_Update",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CC_SHA256_Final",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CC_SHA256_Init",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CC_SHA256_Update",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFNotificationCenterAddObserver",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFNotificationCenterGetDarwinNotifyCenter",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFNotificationCenterPostNotification",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFStringConvertEncodingToNSStringEncoding",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CGRectZero",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSCalendarIdentifierGregorian",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSClassFromString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSCocoaErrorDomain",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileBusy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileCreationDate",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileExtensionHidden",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileGroupOwnerAccountID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileGroupOwnerAccountName",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileHFSCreatorCode",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileHFSTypeCode",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileImmutable",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileModificationDate",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileOwnerAccountID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileOwnerAccountName",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFilePosixPermissions",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileSize",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileSystemFreeSize",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSKeyValueChangeNewKey",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSLocalizedDescriptionKey",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSLog",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSPOSIXErrorDomain",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSTemporaryDirectory",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSURLFileSizeKey",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSURLIsDirectoryKey",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSURLNameKey",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_ATLApplicationListSubcontrollerController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_CraneManager",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_LAContext",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_LSApplicationProxy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSArray",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSAssertionHandler",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSBundle",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSByteCountFormatter",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSCalendar",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSCharacterSet",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSConstantArray",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSConstantIntegerNumber",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSData",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSDate",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSDateComponents",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSDateFormatter",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSDictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSError",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSException",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSFileManager",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSIndexPath",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSIndexSet",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSLocale",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableArray",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableDictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableSet",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSNull",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSNumber",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSObject",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSOperation",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSOperationQueue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSPropertyListSerialization",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSSet",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSThread",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSURL",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSUUID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSUserDefaults",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSXPCConnection",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSXPCInterface",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_PSEditableListController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_PSEditableTableCell",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_PSListController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_PSListItemsController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_PSSpecifier",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_PSTableCell",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_PSTextFieldSpecifier",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_UIAlertAction",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_UIAlertController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_UIApplication",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_UIBarButtonItem",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_UIColor",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_UIDocumentInteractionController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_UIDocumentPickerViewController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_UINavigationController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_UIProgressView",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_UISearchController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_UITapGestureRecognizer",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_IVAR_$_PSListController._specifiers",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_ATLApplicationListSubcontrollerController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_NSObject",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_NSOperation",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_PSEditableListController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_PSEditableTableCell",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_PSListController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_PSListItemsController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_PSTableCell",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_METACLASS_$_UIAlertController",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_SecRandomCopyBytes",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__Block_object_assign",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__Block_object_dispose",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__NSConcreteGlobalBlock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__NSConcreteStackBlock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__NSGetExecutablePath",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__Unwind_Resume",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___CFConstantStringClassReference",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___NSDictionary0__struct",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___chkstk_darwin",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___error",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___kCFBooleanFalse",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___kCFBooleanTrue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___memmove_chk",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___objc_personality_v0",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_fail",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_guard",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___tolower",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__dispatch_main_q",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__dyld_get_image_name",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__dyld_image_count",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__objc_empty_cache",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__xpc_type_dictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_bzero",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_calloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_chmod",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_class_addMethod",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_class_copyMethodList",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_class_getInstanceVariable",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_class_getSuperclass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_clock_get_time",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_closedir",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_crc32",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_deflate",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_deflateEnd",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_deflateInit2_",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_async",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_get_global_queue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_once",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_queue_attr_make_with_qos_class",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_queue_create",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_semaphore_create",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_semaphore_signal",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_semaphore_wait",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_sync",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_time",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dlopen",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dlsym",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_fclose",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_feof",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_ferror",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_fopen",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_fread",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_free",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_fseeko",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_ftello",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_fwrite",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_host_get_clock_service",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_inflate",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_inflateEnd",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_inflateInit2_",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kCFCoreFoundationVersionNumber",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_kSecRandomDefault",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_localtime_r",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_lstat",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_mach_host_self",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_mach_port_deallocate",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_mach_task_self_",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_malloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_memcmp",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_memcpy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_memmove",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_memset",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_method_getImplementation",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_method_getName",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_method_getTypeEncoding",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_method_setImplementation",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_mkdir",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_mktime",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_nanosleep",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_alloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_alloc_init",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_allocateClassPair",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_allocateProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autorelease",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autoreleasePoolPop",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autoreleasePoolPush",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autoreleaseReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_copyWeak",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_destroyWeak",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_enumerationMutation",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_exception_throw",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_getClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_getProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_initWeak",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_loadWeakRetained",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_msgSend",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_msgSendSuper2",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_class",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_isKindOfClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_new",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_opt_respondsToSelector",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_registerClassPair",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_registerProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_release",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retain",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutorelease",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutoreleaseReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutoreleasedReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainBlock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_setProperty_nonatomic_copy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_storeStrong",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_unsafeClaimAutoreleasedReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_object_getClass",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_opendir",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_protocol_addProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_rand",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_readdir",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_readlink",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_rename",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_snprintf",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_srand",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_stat",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strchr",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strcmp",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strcpy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlcat",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlcpy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlen",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strncat",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strncmp",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strncpy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strrchr",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_symlink",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_time",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_unlink",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_utime",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_connection_create_mach_service",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_connection_resume",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_connection_send_message_with_reply",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_connection_set_event_handler",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_create",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_get_string",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_set_bool",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_dictionary_set_int64",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_xpc_get_type",
+    "address": "0x0",
+    "type": 1
+  }
+]

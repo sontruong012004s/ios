@@ -1,0 +1,382 @@
+[
+  {
+    "name": "radr://5614542",
+    "address": "0x5614542",
+    "type": 60
+  },
+  {
+    "name": "_HCHookFunctions",
+    "address": "0x5148",
+    "type": 15
+  },
+  {
+    "name": "___LHHookFunctions",
+    "address": "0xc298",
+    "type": 15
+  },
+  {
+    "name": "_containerPathForContainer",
+    "address": "0x4a24",
+    "type": 15
+  },
+  {
+    "name": "_crane_activeContainerIdentifier",
+    "address": "0xc2a0",
+    "type": 15
+  },
+  {
+    "name": "_createDirectoryIfNotExists",
+    "address": "0x4ac8",
+    "type": 15
+  },
+  {
+    "name": "_initProtection",
+    "address": "0x5074",
+    "type": 15
+  },
+  {
+    "name": "_initUNProtocol",
+    "address": "0x4df8",
+    "type": 15
+  },
+  {
+    "name": "_localize",
+    "address": "0x484c",
+    "type": 15
+  },
+  {
+    "name": "_new_URLEnumeratorGetNextURL",
+    "address": "0x4ec0",
+    "type": 15
+  },
+  {
+    "name": "_new_readdir",
+    "address": "0x4fcc",
+    "type": 15
+  },
+  {
+    "name": "_new_readdir_r",
+    "address": "0x4f4c",
+    "type": 15
+  },
+  {
+    "name": "_new_unlink",
+    "address": "0x5028",
+    "type": 15
+  },
+  {
+    "name": "_normalizedContainerID",
+    "address": "0x4c00",
+    "type": 15
+  },
+  {
+    "name": "_org_URLEnumeratorGetNextURL",
+    "address": "0xc2b0",
+    "type": 15
+  },
+  {
+    "name": "_org_readdir",
+    "address": "0xc2b8",
+    "type": 15
+  },
+  {
+    "name": "_org_readdir_r",
+    "address": "0xc2c0",
+    "type": 15
+  },
+  {
+    "name": "_org_unlink",
+    "address": "0xc2c8",
+    "type": 15
+  },
+  {
+    "name": "_requestAuthentication",
+    "address": "0x4c48",
+    "type": 15
+  },
+  {
+    "name": "_safe_getBundleIdentifier",
+    "address": "0x44a8",
+    "type": 15
+  },
+  {
+    "name": "_sandbox_container_path_for_pid_hook",
+    "address": "0x44cc",
+    "type": 15
+  },
+  {
+    "name": "_sandbox_container_path_for_pid_orig",
+    "address": "0xc2a8",
+    "type": 15
+  },
+  {
+    "name": "_CFBundleGetIdentifier",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFBundleGetMainBundle",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFStringFind",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_CFURLGetString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_MSHookFunction",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileGroupOwnerAccountID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFileOwnerAccountID",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSFilePosixPermissions",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_NSHomeDirectory",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_LAContext",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSBundle",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSConstantIntegerNumber",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSDictionary",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSFileManager",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSThread",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__Block_object_assign",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__NSConcreteGlobalBlock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__NSConcreteStackBlock",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___CFConstantStringClassReference",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_fail",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_guard",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "__dispatch_main_q",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_async",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_get_global_queue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dispatch_once",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dlopen",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_dlsym",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_getenv",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_getpid",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_malloc",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_alloc_init",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_allocateProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autoreleaseReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_getProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_msgSend",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_registerProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_release",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retain",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutorelease",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutoreleasedReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_protocol_addProtocol",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_readdir",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_readdir_r",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_sandbox_container_path_for_pid",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_setenv",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlcat",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlcpy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strlen",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strncmp",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strncpy",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strstr",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_unlink",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_unsetenv",
+    "address": "0x0",
+    "type": 1
+  }
+]

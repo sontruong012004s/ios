@@ -1,0 +1,15 @@
+/* Address: 1000040c0 | FUN_1000040c0 */
+
+void FUN_1000040c0(undefined8 param_1,undefined8 param_2)
+
+{
+  if (DAT_1000154b8 != -1) {
+    _dispatch_once(&DAT_1000154b8,&PTR___NSConcreteGlobalBlock_100010490);
+  }
+                    /* WARNING: Could not recover jumptable at 0x0001000040fc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*DAT_1000154a8)(param_1,param_2);
+  return;
+}
+
+

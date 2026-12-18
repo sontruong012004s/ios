@@ -1,0 +1,61 @@
+[
+  {
+    "binary": "vizage.dylib",
+    "artifact_directory": "decompiled-application/vizage.dylib",
+    "functions_decompiled": 404,
+    "functions_failed": 1,
+    "objc_methods_total": 184,
+    "objc_methods_with_pseudocode": 184,
+    "objc_methods_without_pseudocode": [],
+    "export_complete": true,
+    "function_boundaries_in_selected_scope": 407,
+    "function_boundaries_without_pseudocode": [
+      "0x640b44",
+      "0x651638",
+      "0x65534c"
+    ],
+    "scope_limitations": "Region selection is a heuristic; unnamed code elsewhere may be omitted. Earlier third-party library functions are intentionally excluded."
+  },
+  {
+    "binary": "vizagesettings",
+    "artifact_directory": "decompiled-application/vizagesettings",
+    "functions_decompiled": 640,
+    "functions_failed": 0,
+    "objc_methods_total": 225,
+    "objc_methods_with_pseudocode": 225,
+    "objc_methods_without_pseudocode": [],
+    "export_complete": true,
+    "function_boundaries_in_selected_scope": 642,
+    "function_boundaries_without_pseudocode": [
+      "0x61671c",
+      "0x61a430"
+    ],
+    "scope_limitations": "Region selection is a heuristic; unnamed code elsewhere may be omitted. Earlier third-party library functions are intentionally excluded."
+  },
+  {
+    "binary": "vizage_managed_conf.dylib",
+    "artifact_directory": "decompiled-application/vizage_managed_conf.dylib",
+    "functions_decompiled": 26,
+    "functions_failed": 0,
+    "objc_methods_total": 18,
+    "objc_methods_with_pseudocode": 18,
+    "objc_methods_without_pseudocode": [],
+    "export_complete": true,
+    "function_boundaries_in_selected_scope": 26,
+    "function_boundaries_without_pseudocode": [],
+    "scope_limitations": "Region selection is a heuristic; unnamed code elsewhere may be omitted. Earlier third-party library functions are intentionally excluded."
+  },
+  {
+    "binary": "vizage_mediaserverd.dylib",
+    "artifact_directory": "decompiled-application/vizage_mediaserverd.dylib",
+    "functions_decompiled": 3,
+    "functions_failed": 0,
+    "objc_methods_total": 0,
+    "objc_methods_with_pseudocode": 0,
+    "objc_methods_without_pseudocode": [],
+    "export_complete": true,
+    "function_boundaries_in_selected_scope": 3,
+    "function_boundaries_without_pseudocode": [],
+    "scope_limitations": "Region selection is a heuristic; unnamed code elsewhere may be omitted. Earlier third-party library functions are intentionally excluded."
+  }
+]

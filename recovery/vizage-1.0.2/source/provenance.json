@@ -1,0 +1,40 @@
+{
+  "binary": "vizage_managed_conf.dylib (ARM64)",
+  "class": "VZPrefsManager",
+  "methods": [
+    {
+      "selector": "isTweak",
+      "address": "0x6e78"
+    },
+    {
+      "selector": "prefsPath",
+      "address": "0x6ea8"
+    },
+    {
+      "selector": "getPrefs",
+      "address": "0x6eec"
+    },
+    {
+      "selector": "setPrefsObject:forKey:",
+      "address": "0x6f30"
+    },
+    {
+      "selector": "removePrefsObjectForKey:",
+      "address": "0x6f9c"
+    },
+    {
+      "selector": "prefsObjectForKey:",
+      "address": "0x6ff0"
+    },
+    {
+      "selector": "savePrefs:",
+      "address": "0x7020"
+    },
+    {
+      "selector": "sharedInstance",
+      "address": "0x6e20"
+    }
+  ],
+  "verified_fixed_preferences_path": "/var/jb/var/mobile/Library/Preferences/com.foxfort.vizagesettings.plist",
+  "validation": "Static comparison to metadata, decompiler output and selector stubs. Not compiled or runtime validated."
+}

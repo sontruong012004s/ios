@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>label</key>
+			<string>Primary color</string>
+			<key>cellClass</key>
+			<string>PFSimpleLiteColorCell</string>
+			<key>libcolorpicker</key>
+			<dict>
+				<key>fallback</key>
+				<string>#000000</string>
+				<key>key</key>
+				<string>primaryColor</string>
+				<key>defaults</key>
+				<string>com.foxfort.vizagesettings</string>
+				<key>alpha</key>
+				<false/>
+				<key>PostNotification</key>
+				<string>com.foxfort.vizagesettings/settingschanged</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>label</key>
+			<string>Secondary color</string>
+			<key>cellClass</key>
+			<string>PFSimpleLiteColorCell</string>
+			<key>libcolorpicker</key>
+			<dict>
+				<key>fallback</key>
+				<string>#000000</string>
+				<key>key</key>
+				<string>secondaryColor</string>
+				<key>defaults</key>
+				<string>com.foxfort.vizagesettings</string>
+				<key>alpha</key>
+				<false/>
+				<key>PostNotification</key>
+				<string>com.foxfort.vizagesettings/settingschanged</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>label</key>
+			<string>Bar color</string>
+			<key>cellClass</key>
+			<string>PFSimpleLiteColorCell</string>
+			<key>libcolorpicker</key>
+			<dict>
+				<key>fallback</key>
+				<string>#000000</string>
+				<key>key</key>
+				<string>barColor</string>
+				<key>defaults</key>
+				<string>com.foxfort.vizagesettings</string>
+				<key>alpha</key>
+				<false/>
+				<key>PostNotification</key>
+				<string>com.foxfort.vizagesettings/settingschanged</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>label</key>
+			<string>Text/Icon color</string>
+			<key>cellClass</key>
+			<string>PFSimpleLiteColorCell</string>
+			<key>libcolorpicker</key>
+			<dict>
+				<key>fallback</key>
+				<string>#fdfdfd</string>
+				<key>key</key>
+				<string>textColor</string>
+				<key>defaults</key>
+				<string>com.foxfort.vizagesettings</string>
+				<key>alpha</key>
+				<false/>
+				<key>PostNotification</key>
+				<string>com.foxfort.vizagesettings/settingschanged</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>label</key>
+			<string>Tint color</string>
+			<key>cellClass</key>
+			<string>PFSimpleLiteColorCell</string>
+			<key>libcolorpicker</key>
+			<dict>
+				<key>fallback</key>
+				<string>#63a9c3</string>
+				<key>key</key>
+				<string>tintColor</string>
+				<key>defaults</key>
+				<string>com.foxfort.vizagesettings</string>
+				<key>alpha</key>
+				<false/>
+				<key>PostNotification</key>
+				<string>com.foxfort.vizagesettings/settingschanged</string>
+			</dict>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>Custom color options</string>
+</dict>
+</plist>

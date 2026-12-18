@@ -1,0 +1,26 @@
+[
+  {
+    "address": "0x7c80",
+    "end": "0x7cdc",
+    "size": 92,
+    "labels": [
+      "sub_7c80"
+    ]
+  },
+  {
+    "address": "0x7cdc",
+    "end": "0x7d78",
+    "size": 156,
+    "labels": [
+      "sub_7cdc"
+    ]
+  },
+  {
+    "address": "0x7d78",
+    "end": "0x7df0",
+    "size": 120,
+    "labels": [
+      "sub_7d78"
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "binary": "installed__CraneApplication",
+    "complete": true,
+    "functions_decompiled": 53,
+    "failures": []
+  },
+  {
+    "binary": "installed__CraneShortcuts",
+    "complete": true,
+    "functions_decompiled": 132,
+    "failures": []
+  },
+  {
+    "binary": "installed__Crane.dylib",
+    "complete": true,
+    "functions_decompiled": 84,
+    "failures": []
+  },
+  {
+    "binary": "installed__CraneSB.dylib",
+    "complete": true,
+    "functions_decompiled": 862,
+    "failures": []
+  },
+  {
+    "binary": "installed__CraneSupport.dylib",
+    "complete": true,
+    "functions_decompiled": 823,
+    "failures": []
+  },
+  {
+    "binary": "installed__CranePrefs",
+    "complete": true,
+    "functions_decompiled": 1942,
+    "failures": []
+  },
+  {
+    "binary": "installed__libcrane.dylib",
+    "complete": true,
+    "functions_decompiled": 478,
+    "failures": []
+  },
+  {
+    "binary": "installed__cranectl",
+    "complete": true,
+    "functions_decompiled": 30,
+    "failures": []
+  },
+  {
+    "binary": "installed__cranehelperd_start",
+    "complete": true,
+    "functions_decompiled": 38,
+    "failures": []
+  },
+  {
+    "binary": "installed__cranehelperd",
+    "complete": true,
+    "functions_decompiled": 349,
+    "failures": []
+  },
+  {
+    "binary": "mirror__CraneApplication",
+    "complete": true,
+    "functions_decompiled": 53,
+    "failures": []
+  },
+  {
+    "binary": "mirror__CraneShortcuts",
+    "complete": true,
+    "functions_decompiled": 132,
+    "failures": []
+  },
+  {
+    "binary": "mirror__Crane.dylib",
+    "complete": true,
+    "functions_decompiled": 84,
+    "failures": []
+  },
+  {
+    "binary": "mirror__CraneSB.dylib",
+    "complete": true,
+    "functions_decompiled": 862,
+    "failures": []
+  },
+  {
+    "binary": "mirror__CraneSupport.dylib",
+    "complete": true,
+    "functions_decompiled": 823,
+    "failures": []
+  },
+  {
+    "binary": "mirror__CranePrefs",
+    "complete": true,
+    "functions_decompiled": 1942,
+    "failures": []
+  },
+  {
+    "binary": "mirror__libcrane.dylib",
+    "complete": true,
+    "functions_decompiled": 478,
+    "failures": []
+  },
+  {
+    "binary": "mirror__cranectl",
+    "complete": true,
+    "functions_decompiled": 30,
+    "failures": []
+  },
+  {
+    "binary": "mirror__cranehelperd_start",
+    "complete": true,
+    "functions_decompiled": 38,
+    "failures": []
+  },
+  {
+    "binary": "mirror__cranehelperd",
+    "complete": true,
+    "functions_decompiled": 349,
+    "failures": []
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "name": "radr://5614542",
+    "address": "0x5614542",
+    "type": 60
+  },
+  {
+    "name": "__mh_execute_header",
+    "address": "0x100000000",
+    "type": 15
+  },
+  {
+    "name": "_main",
+    "address": "0x100004204",
+    "type": 15
+  },
+  {
+    "name": "_printUsage",
+    "address": "0x100004000",
+    "type": 15
+  },
+  {
+    "name": "_resolveContainer",
+    "address": "0x10000401c",
+    "type": 15
+  },
+  {
+    "name": "_OBJC_CLASS_$_CraneManager",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSString",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___CFConstantStringClassReference",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_fail",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "___stack_chk_guard",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_exit",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autoreleasePoolPop",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autoreleasePoolPush",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_autoreleaseReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_enumerationMutation",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_msgSend",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_release",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retain",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutorelease",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_objc_retainAutoreleasedReturnValue",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_printf",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_puts",
+    "address": "0x0",
+    "type": 1
+  },
+  {
+    "name": "_strcmp",
+    "address": "0x0",
+    "type": 1
+  }
+]

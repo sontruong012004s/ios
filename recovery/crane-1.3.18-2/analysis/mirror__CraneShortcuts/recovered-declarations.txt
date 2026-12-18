@@ -1,0 +1,129 @@
+// Ghidra inferred signatures, not verified compilable headers.
+
+// Namespace: <EXTERNAL>
+// 100006438 | undefined _NSClassFromString(void)
+// 100006450 | undefined _NSLog(void)
+// 10000645c | noreturn undefined ___stack_chk_fail(void)
+// 100006468 | undefined _dispatch_once(void)
+// 100006474 | undefined _dlopen(void)
+// 100006480 | undefined _dlsym(void)
+// 10000648c | void * _malloc(size_t param_1)
+// 100006498 | undefined _objc_alloc(void)
+// 1000064a4 | undefined _objc_alloc_init(void)
+// 1000064b0 | undefined _objc_autoreleaseReturnValue(void)
+// 1000064bc | undefined _objc_msgSendSuper2(void)
+// 1000064c8 | undefined _objc_opt_class(void)
+// 1000064d4 | undefined _objc_opt_isKindOfClass(void)
+// 1000064e0 | undefined _objc_opt_new(void)
+// 1000064ec | undefined _objc_release(void)
+// 1000064f8 | undefined _objc_retain(void)
+// 100006504 | undefined _objc_retainAutoreleasedReturnValue(void)
+// 100006510 | undefined _objc_unsafeClaimAutoreleasedReturnValue(void)
+// 10000651c | size_t _strlcat(char * param_1, char * param_2, size_t param_3)
+// 100006528 | size_t _strlcpy(char * param_1, char * param_2, size_t param_3)
+// 100006534 | size_t _strlen(char * param_1)
+// 100006540 | int _strncmp(char * param_1, char * param_2, size_t param_3)
+// 100018000 | undefined _NSClassFromString(void)
+// 100018008 | undefined _NSExtensionMain(void)
+// 100018010 | undefined _NSLog(void)
+// 1000180b8 | noreturn undefined ___stack_chk_fail(void)
+// 1000180d0 | undefined _dispatch_once(void)
+// 1000180d8 | undefined _dlopen(void)
+// 1000180e0 | undefined _dlsym(void)
+// 1000180e8 | void * _malloc(size_t param_1)
+// 1000180f0 | undefined _objc_alloc(void)
+// 1000180f8 | undefined _objc_alloc_init(void)
+// 100018100 | undefined _objc_autoreleaseReturnValue(void)
+// 100018108 | undefined _objc_msgSend(void)
+// 100018110 | undefined _objc_msgSendSuper2(void)
+// 100018118 | undefined _objc_opt_class(void)
+// 100018120 | undefined _objc_opt_isKindOfClass(void)
+// 100018128 | undefined _objc_opt_new(void)
+// 100018130 | undefined _objc_release(void)
+// 100018138 | undefined _objc_retain(void)
+// 100018140 | undefined _objc_retainAutoreleasedReturnValue(void)
+// 100018148 | undefined _objc_unsafeClaimAutoreleasedReturnValue(void)
+// 100018150 | size_t _strlcat(char * param_1, char * param_2, size_t param_3)
+// 100018158 | size_t _strlcpy(char * param_1, char * param_2, size_t param_3)
+// 100018160 | size_t _strlen(char * param_1)
+// 100018168 | int _strncmp(char * param_1, char * param_2, size_t param_3)
+
+// Namespace: ApplicationResolutionResult
+// 100005f30 | ID __cdecl successWithResolvedApplication:(ID param_1, SEL param_2, ID param_3)
+// 100005f6c | ID __cdecl disambiguationWithApplicationsToDisambiguate:(ID param_1, SEL param_2, ID param_3)
+// 100005fa8 | ID __cdecl confirmationRequiredWithApplicationToConfirm:(ID param_1, SEL param_2, ID param_3)
+// 100005fe4 | bool __cdecl supportsSecureCoding(ID param_1, SEL param_2)
+
+// Namespace: ContainerResolutionResult
+// 100005fec | ID __cdecl successWithResolvedContainer:(ID param_1, SEL param_2, ID param_3)
+// 100006028 | ID __cdecl disambiguationWithContainersToDisambiguate:(ID param_1, SEL param_2, ID param_3)
+// 100006064 | ID __cdecl confirmationRequiredWithContainerToConfirm:(ID param_1, SEL param_2, ID param_3)
+// 1000060a0 | bool __cdecl supportsSecureCoding(ID param_1, SEL param_2)
+
+// Namespace: CraneIntentHandlerShared
+// 1000047f0 | ID __cdecl _resolveApplicationIDs:(ID param_1, SEL param_2, ID param_3)
+// 1000049e4 | ID __cdecl availableApplications(ID param_1, SEL param_2)
+// 100004a60 | ID __cdecl allSupportedApplications(ID param_1, SEL param_2)
+// 100004adc | ID __cdecl availableContainersForApplication:(ID param_1, SEL param_2, ID param_3)
+
+// Namespace: CreateCraneContainerIntentHandler
+// 100004458 | void __cdecl handleCreateCraneContainer:completion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 1000045a0 | void __cdecl provideAppOptionsCollectionForCreateCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 100004630 | void __cdecl resolveAppForCreateCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 100004710 | void __cdecl resolveContainernameForCreateCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+
+// Namespace: CreateCraneContainerIntentResponse
+// 100005de8 | ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)
+// 100005e6c | long long __cdecl code(ID param_1, SEL param_2)
+// 100005e7c | void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)
+
+// Namespace: IntentHandler
+// 100004e48 | ID __cdecl handlerForIntent:(ID param_1, SEL param_2, ID param_3)
+
+// Namespace: NextCraneContainerIntentHandler
+// 10000541c | void __cdecl handleNextCraneContainer:completion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 10000563c | void __cdecl provideAppOptionsCollectionForNextCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 1000056cc | void __cdecl resolveAppForNextCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+
+// Namespace: NextCraneContainerIntentResponse
+// 100005ca0 | ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)
+// 100005d24 | long long __cdecl code(ID param_1, SEL param_2)
+// 100005d34 | void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)
+
+// Namespace: SetActiveCraneContainerIntentHandler
+// 100004000 | void __cdecl handleSetActiveCraneContainer:completion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 100004128 | void __cdecl provideAppOptionsCollectionForSetActiveCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 1000041b8 | void __cdecl provideContainerOptionsCollectionForSetActiveCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 100004288 | ID __cdecl defaultAppForSetActiveCraneContainer:(ID param_1, SEL param_2, ID param_3)
+// 100004290 | ID __cdecl defaultContainerForSetActiveCraneContainer:(ID param_1, SEL param_2, ID param_3)
+// 100004298 | void __cdecl resolveAppForSetActiveCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 100004378 | void __cdecl resolveContainerForSetActiveCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+
+// Namespace: SetActiveCraneContainerIntentResponse
+// 100005bfc | ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)
+// 100005c80 | long long __cdecl code(ID param_1, SEL param_2)
+// 100005c90 | void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)
+
+// Namespace: SetDefaultCraneContainerIntentHandler
+// 1000057ac | void __cdecl handleSetDefaultCraneContainer:completion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 1000058dc | void __cdecl provideAppOptionsCollectionForSetDefaultCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 10000596c | void __cdecl provideContainerOptionsCollectionForSetDefaultCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 100005a3c | void __cdecl resolveAppForSetDefaultCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 100005b1c | void __cdecl resolveContainerForSetDefaultCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+
+// Namespace: SetDefaultCraneContainerIntentResponse
+// 100005e8c | ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)
+// 100005f10 | long long __cdecl code(ID param_1, SEL param_2)
+// 100005f20 | void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)
+
+// Namespace: WipeCraneContainerIntentHandler
+// 100004fd0 | void __cdecl handleWipeCraneContainer:completion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 1000050fc | void __cdecl provideAppOptionsCollectionForWipeCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 10000518c | void __cdecl provideContainerOptionsCollectionForWipeCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 10000525c | void __cdecl resolveAppForWipeCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+// 10000533c | void __cdecl resolveContainerForWipeCraneContainer:withCompletion:(ID param_1, SEL param_2, ID param_3, ID param_4, undefined4 param_5)
+
+// Namespace: WipeCraneContainerIntentResponse
+// 100005d44 | ID __cdecl initWithCode:userActivity:(ID param_1, SEL param_2, long long param_3, ID param_4)
+// 100005dc8 | long long __cdecl code(ID param_1, SEL param_2)
+// 100005dd8 | void __cdecl setCode:(ID param_1, SEL param_2, long long param_3)

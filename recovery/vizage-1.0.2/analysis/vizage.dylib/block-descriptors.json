@@ -1,0 +1,275 @@
+[
+  {
+    "address": "0x6ec0a0",
+    "literal_size": 48,
+    "signature": "v8@?0",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6ec0d0",
+    "literal_size": 40,
+    "signature": "v24@?0^{opaqueCMSampleBuffer=}8@\"NSError\"16",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6ec100",
+    "literal_size": 48,
+    "signature": "v8@?0",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fd978",
+    "literal_size": 40,
+    "signature": "B24@?0@\"NSDictionary\"8@\"NSDictionary\"16",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fd9a8",
+    "literal_size": 40,
+    "signature": "v40@?0r^v8{_NSRange=QQ}16^B32",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fd9d8",
+    "literal_size": 32,
+    "signature": "B24@?0@\"NSString\"8@\"NSDictionary\"16",
+    "signature_offset": 16,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fda18",
+    "literal_size": 32,
+    "signature": "B24@?0@\"NSDictionary\"8@\"NSDictionary\"16",
+    "signature_offset": 16,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fda58",
+    "literal_size": 32,
+    "signature": "v8@?0",
+    "signature_offset": 16,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fda98",
+    "literal_size": 32,
+    "signature": "v16@?0@\"NSNotification\"8",
+    "signature_offset": 16,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fdad8",
+    "literal_size": 32,
+    "signature": "v16@?0@\"UIAlertAction\"8",
+    "signature_offset": 16,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fdb18",
+    "literal_size": 56,
+    "signature": "v8@?0",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fdb48",
+    "literal_size": 96,
+    "signature": "v8@?0",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fdbb8",
+    "literal_size": 32,
+    "signature": "v12@?0B8",
+    "signature_offset": 16,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fdc78",
+    "literal_size": 40,
+    "signature": "v8@?0",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fdce8",
+    "literal_size": 32,
+    "signature": "v32@?0@\"NSData\"8@\"NSURLResponse\"16@\"NSError\"24",
+    "signature_offset": 16,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fde88",
+    "literal_size": 40,
+    "signature": "v56@?0@\"NSString\"8{_NSRange=QQ}16{_NSRange=QQ}32^B48",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe138",
+    "literal_size": 40,
+    "signature": "v32@?0@8@16^B24",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe168",
+    "literal_size": 32,
+    "signature": "@\"NSDictionary\"16@?0@\"NSDictionary\"8",
+    "signature_offset": 16,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe1a8",
+    "literal_size": 48,
+    "signature": "v12@?0B8",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe1f8",
+    "literal_size": 48,
+    "signature": "v12@?0B8",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe228",
+    "literal_size": 40,
+    "signature": "v16@?0@\"UIAlertAction\"8",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe258",
+    "literal_size": 50,
+    "signature": "v8@?0",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe288",
+    "literal_size": 49,
+    "signature": "v12@?0B8",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe2b8",
+    "literal_size": 41,
+    "signature": "v8@?0",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe2e8",
+    "literal_size": 41,
+    "signature": "v8@?0",
+    "signature_offset": 16,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe308",
+    "literal_size": 40,
+    "signature": "v12@?0B8",
+    "signature_offset": 16,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe328",
+    "literal_size": 64,
+    "signature": "v12@?0B8",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe378",
+    "literal_size": 51,
+    "signature": "v8@?0",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe3a8",
+    "literal_size": 50,
+    "signature": "v12@?0B8",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe418",
+    "literal_size": 49,
+    "signature": "v8@?0",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe448",
+    "literal_size": 56,
+    "signature": "v12@?0C8",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe478",
+    "literal_size": 40,
+    "signature": "v12@?0C8",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe4a8",
+    "literal_size": 48,
+    "signature": "v12@?0C8",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe4d8",
+    "literal_size": 40,
+    "signature": "B24@?0@\"NSString\"8@\"NSDictionary\"16",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe508",
+    "literal_size": 40,
+    "signature": "v12@?0B8",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe538",
+    "literal_size": 40,
+    "signature": "v24@?0@\"UIImage\"8@\"UIImage\"16",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe568",
+    "literal_size": 32,
+    "signature": "v32@?0{?=qiIq}8",
+    "signature_offset": 16,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe5a8",
+    "literal_size": 40,
+    "signature": "v8@?0",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  },
+  {
+    "address": "0x6fe5d8",
+    "literal_size": 40,
+    "signature": "v12@?0B8",
+    "signature_offset": 32,
+    "note": "Descriptor candidate validated by embedded block signature; callback ownership and call-site mapping require separate verification."
+  }
+]

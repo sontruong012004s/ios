@@ -1,0 +1,2310 @@
+{
+  "classes": [
+    {
+      "name": "CaptureDelegate",
+      "methods": [
+        {
+          "selector": "init",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x2675e8",
+          "kind": "-"
+        },
+        {
+          "selector": "dealloc",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x267640",
+          "kind": "-"
+        },
+        {
+          "selector": "captureOutput:didOutputSampleBuffer:fromConnection:",
+          "type_encoding": "v40@0:8@16^{opaqueCMSampleBuffer=}24@32",
+          "implementation": "0x2676b0",
+          "kind": "-"
+        },
+        {
+          "selector": "getOutput",
+          "type_encoding": "^{_IplImage=iiiii[4c][4c]iiiii^{_IplROI}^{_IplImage}^v^{_IplTileInfo}i*i[4i][4i]*}16@0:8",
+          "implementation": "0x267708",
+          "kind": "-"
+        },
+        {
+          "selector": "updateImage",
+          "type_encoding": "i16@0:8",
+          "implementation": "0x267710",
+          "kind": "-"
+        }
+      ],
+      "superclass": "NSObject",
+      "properties": [
+        {
+          "name": "hash",
+          "attributes": "TQ,R"
+        },
+        {
+          "name": "superclass",
+          "attributes": "T#,R"
+        },
+        {
+          "name": "description",
+          "attributes": "T@\"NSString\",R,C"
+        },
+        {
+          "name": "debugDescription",
+          "attributes": "T@\"NSString\",R,C"
+        }
+      ],
+      "ivars": [
+        {
+          "name": "newFrame",
+          "type_encoding": "i",
+          "offset": 8,
+          "alignment_exponent": 2,
+          "size": 4
+        },
+        {
+          "name": "mCurrentImageBuffer",
+          "type_encoding": "^{__CVBuffer=}",
+          "offset": 16,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "imagedata",
+          "type_encoding": "*",
+          "offset": 24,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "image",
+          "type_encoding": "^{_IplImage=iiiii[4c][4c]iiiii^{_IplROI}^{_IplImage}^v^{_IplTileInfo}i*i[4i][4i]*}",
+          "offset": 32,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "bgr_imagedata",
+          "type_encoding": "*",
+          "offset": 40,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "bgr_image",
+          "type_encoding": "^{_IplImage=iiiii[4c][4c]iiiii^{_IplROI}^{_IplImage}^v^{_IplTileInfo}i*i[4i][4i]*}",
+          "offset": 48,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "bgr_image_r90",
+          "type_encoding": "^{_IplImage=iiiii[4c][4c]iiiii^{_IplROI}^{_IplImage}^v^{_IplTileInfo}i*i[4i][4i]*}",
+          "offset": 56,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "currSize",
+          "type_encoding": "Q",
+          "offset": 64,
+          "alignment_exponent": 3,
+          "size": 8
+        }
+      ],
+      "protocols": [
+        "AVCaptureVideoDataOutputSampleBufferDelegate"
+      ]
+    },
+    {
+      "name": "CvAbstractCamera",
+      "methods": [
+        {
+          "selector": "init",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x269e38",
+          "kind": "-"
+        },
+        {
+          "selector": "initWithParentView:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x269fcc",
+          "kind": "-"
+        },
+        {
+          "selector": "dealloc",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26a164",
+          "kind": "-"
+        },
+        {
+          "selector": "start",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26a1e8",
+          "kind": "-"
+        },
+        {
+          "selector": "pause",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26a290",
+          "kind": "-"
+        },
+        {
+          "selector": "stop",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26a2b8",
+          "kind": "-"
+        },
+        {
+          "selector": "switchCameras",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26a50c",
+          "kind": "-"
+        },
+        {
+          "selector": "deviceOrientationDidChange:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26a5b4",
+          "kind": "-"
+        },
+        {
+          "selector": "createCaptureSession",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26a624",
+          "kind": "-"
+        },
+        {
+          "selector": "createCaptureDevice",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26a744",
+          "kind": "-"
+        },
+        {
+          "selector": "createVideoPreviewLayer",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26a820",
+          "kind": "-"
+        },
+        {
+          "selector": "setDesiredCameraPosition:",
+          "type_encoding": "v24@0:8q16",
+          "implementation": "0x26aa38",
+          "kind": "-"
+        },
+        {
+          "selector": "startCaptureSession",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26ad70",
+          "kind": "-"
+        },
+        {
+          "selector": "createCaptureOutput",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26ae34",
+          "kind": "-"
+        },
+        {
+          "selector": "createCustomVideoPreview",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26ae80",
+          "kind": "-"
+        },
+        {
+          "selector": "updateOrientation",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26aecc",
+          "kind": "-"
+        },
+        {
+          "selector": "updateSize",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26aed0",
+          "kind": "-"
+        },
+        {
+          "selector": "lockFocus",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26b058",
+          "kind": "-"
+        },
+        {
+          "selector": "unlockFocus",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26b120",
+          "kind": "-"
+        },
+        {
+          "selector": "lockExposure",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26b1e8",
+          "kind": "-"
+        },
+        {
+          "selector": "unlockExposure",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26b2b0",
+          "kind": "-"
+        },
+        {
+          "selector": "lockBalance",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26b378",
+          "kind": "-"
+        },
+        {
+          "selector": "unlockBalance",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26b440",
+          "kind": "-"
+        },
+        {
+          "selector": "imageWidth",
+          "type_encoding": "i16@0:8",
+          "implementation": "0x26b508",
+          "kind": "-"
+        },
+        {
+          "selector": "setImageWidth:",
+          "type_encoding": "v20@0:8i16",
+          "implementation": "0x26b510",
+          "kind": "-"
+        },
+        {
+          "selector": "imageHeight",
+          "type_encoding": "i16@0:8",
+          "implementation": "0x26b518",
+          "kind": "-"
+        },
+        {
+          "selector": "setImageHeight:",
+          "type_encoding": "v20@0:8i16",
+          "implementation": "0x26b520",
+          "kind": "-"
+        },
+        {
+          "selector": "defaultFPS",
+          "type_encoding": "i16@0:8",
+          "implementation": "0x26b528",
+          "kind": "-"
+        },
+        {
+          "selector": "setDefaultFPS:",
+          "type_encoding": "v20@0:8i16",
+          "implementation": "0x26b530",
+          "kind": "-"
+        },
+        {
+          "selector": "defaultAVCaptureDevicePosition",
+          "type_encoding": "q16@0:8",
+          "implementation": "0x26b538",
+          "kind": "-"
+        },
+        {
+          "selector": "setDefaultAVCaptureDevicePosition:",
+          "type_encoding": "v24@0:8q16",
+          "implementation": "0x26b540",
+          "kind": "-"
+        },
+        {
+          "selector": "defaultAVCaptureVideoOrientation",
+          "type_encoding": "q16@0:8",
+          "implementation": "0x26b548",
+          "kind": "-"
+        },
+        {
+          "selector": "setDefaultAVCaptureVideoOrientation:",
+          "type_encoding": "v24@0:8q16",
+          "implementation": "0x26b550",
+          "kind": "-"
+        },
+        {
+          "selector": "defaultAVCaptureSessionPreset",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26b558",
+          "kind": "-"
+        },
+        {
+          "selector": "setDefaultAVCaptureSessionPreset:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26b560",
+          "kind": "-"
+        },
+        {
+          "selector": "captureSession",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26b568",
+          "kind": "-"
+        },
+        {
+          "selector": "setCaptureSession:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26b570",
+          "kind": "-"
+        },
+        {
+          "selector": "captureVideoPreviewLayer",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26b578",
+          "kind": "-"
+        },
+        {
+          "selector": "setCaptureVideoPreviewLayer:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26b580",
+          "kind": "-"
+        },
+        {
+          "selector": "videoCaptureConnection",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26b588",
+          "kind": "-"
+        },
+        {
+          "selector": "setVideoCaptureConnection:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26b590",
+          "kind": "-"
+        },
+        {
+          "selector": "running",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x26b598",
+          "kind": "-"
+        },
+        {
+          "selector": "captureSessionLoaded",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x26b5a0",
+          "kind": "-"
+        },
+        {
+          "selector": "useAVCaptureVideoPreviewLayer",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x26b5a8",
+          "kind": "-"
+        },
+        {
+          "selector": "setUseAVCaptureVideoPreviewLayer:",
+          "type_encoding": "v20@0:8B16",
+          "implementation": "0x26b5b0",
+          "kind": "-"
+        },
+        {
+          "selector": "parentView",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26b5b8",
+          "kind": "-"
+        },
+        {
+          "selector": "setParentView:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26b5c0",
+          "kind": "-"
+        }
+      ],
+      "superclass": "NSObject",
+      "properties": [
+        {
+          "name": "captureVideoPreviewLayer",
+          "attributes": "T@\"AVCaptureVideoPreviewLayer\",&,N,VcaptureVideoPreviewLayer"
+        },
+        {
+          "name": "captureSession",
+          "attributes": "T@\"AVCaptureSession\",&,N,VcaptureSession"
+        },
+        {
+          "name": "videoCaptureConnection",
+          "attributes": "T@\"AVCaptureConnection\",&,N,VvideoCaptureConnection"
+        },
+        {
+          "name": "running",
+          "attributes": "TB,R,N,Vrunning"
+        },
+        {
+          "name": "captureSessionLoaded",
+          "attributes": "TB,R,N,VcaptureSessionLoaded"
+        },
+        {
+          "name": "defaultFPS",
+          "attributes": "Ti,N,VdefaultFPS"
+        },
+        {
+          "name": "defaultAVCaptureDevicePosition",
+          "attributes": "Tq,N,VdefaultAVCaptureDevicePosition"
+        },
+        {
+          "name": "defaultAVCaptureVideoOrientation",
+          "attributes": "Tq,N,VdefaultAVCaptureVideoOrientation"
+        },
+        {
+          "name": "useAVCaptureVideoPreviewLayer",
+          "attributes": "TB,N,VuseAVCaptureVideoPreviewLayer"
+        },
+        {
+          "name": "defaultAVCaptureSessionPreset",
+          "attributes": "T@\"NSString\",&,N,VdefaultAVCaptureSessionPreset"
+        },
+        {
+          "name": "imageWidth",
+          "attributes": "Ti,N,VimageWidth"
+        },
+        {
+          "name": "imageHeight",
+          "attributes": "Ti,N,VimageHeight"
+        },
+        {
+          "name": "parentView",
+          "attributes": "T@\"UIView\",&,N,VparentView"
+        }
+      ],
+      "ivars": [
+        {
+          "name": "currentDeviceOrientation",
+          "type_encoding": "q",
+          "offset": 8,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "cameraAvailable",
+          "type_encoding": "B",
+          "offset": 16,
+          "alignment_exponent": 0,
+          "size": 1
+        },
+        {
+          "name": "running",
+          "type_encoding": "B",
+          "offset": 17,
+          "alignment_exponent": 0,
+          "size": 1
+        },
+        {
+          "name": "captureSessionLoaded",
+          "type_encoding": "B",
+          "offset": 18,
+          "alignment_exponent": 0,
+          "size": 1
+        },
+        {
+          "name": "useAVCaptureVideoPreviewLayer",
+          "type_encoding": "B",
+          "offset": 19,
+          "alignment_exponent": 0,
+          "size": 1
+        },
+        {
+          "name": "imageWidth",
+          "type_encoding": "i",
+          "offset": 20,
+          "alignment_exponent": 2,
+          "size": 4
+        },
+        {
+          "name": "imageHeight",
+          "type_encoding": "i",
+          "offset": 24,
+          "alignment_exponent": 2,
+          "size": 4
+        },
+        {
+          "name": "defaultFPS",
+          "type_encoding": "i",
+          "offset": 28,
+          "alignment_exponent": 2,
+          "size": 4
+        },
+        {
+          "name": "defaultAVCaptureDevicePosition",
+          "type_encoding": "q",
+          "offset": 32,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "defaultAVCaptureVideoOrientation",
+          "type_encoding": "q",
+          "offset": 40,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "defaultAVCaptureSessionPreset",
+          "type_encoding": "@\"NSString\"",
+          "offset": 48,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "captureSession",
+          "type_encoding": "@\"AVCaptureSession\"",
+          "offset": 56,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "captureVideoPreviewLayer",
+          "type_encoding": "@\"AVCaptureVideoPreviewLayer\"",
+          "offset": 64,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "videoCaptureConnection",
+          "type_encoding": "@\"AVCaptureConnection\"",
+          "offset": 72,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "parentView",
+          "type_encoding": "@\"UIView\"",
+          "offset": 80,
+          "alignment_exponent": 3,
+          "size": 8
+        }
+      ],
+      "protocols": []
+    },
+    {
+      "name": "CvPhotoCamera",
+      "methods": [
+        {
+          "selector": "setDelegate:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26b5c8",
+          "kind": "-"
+        },
+        {
+          "selector": "delegate",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26b5d8",
+          "kind": "-"
+        },
+        {
+          "selector": "takePicture",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26b5e8",
+          "kind": "-"
+        },
+        {
+          "selector": "stop",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26b85c",
+          "kind": "-"
+        },
+        {
+          "selector": "createStillImageOutput",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26b8b0",
+          "kind": "-"
+        },
+        {
+          "selector": "createCaptureOutput",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26bb94",
+          "kind": "-"
+        },
+        {
+          "selector": "createCustomVideoPreview",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26bba0",
+          "kind": "-"
+        },
+        {
+          "selector": "stillImageOutput",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26bba4",
+          "kind": "-"
+        },
+        {
+          "selector": "setStillImageOutput:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26bbb4",
+          "kind": "-"
+        }
+      ],
+      "superclass": "CvAbstractCamera",
+      "properties": [
+        {
+          "name": "stillImageOutput",
+          "attributes": "T@\"AVCaptureStillImageOutput\",&,N,VstillImageOutput"
+        },
+        {
+          "name": "delegate",
+          "attributes": "T@\"<CvPhotoCameraDelegate>\",W,N"
+        }
+      ],
+      "ivars": [
+        {
+          "name": "stillImageOutput",
+          "type_encoding": "@\"AVCaptureStillImageOutput\"",
+          "offset": 24,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_delegate",
+          "type_encoding": "@\"<CvPhotoCameraDelegate>\"",
+          "offset": 32,
+          "alignment_exponent": 3,
+          "size": 8
+        }
+      ],
+      "protocols": []
+    },
+    {
+      "name": "CvVideoCamera",
+      "methods": [
+        {
+          "selector": "setDelegate:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26bbc0",
+          "kind": "-"
+        },
+        {
+          "selector": "delegate",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26bbd0",
+          "kind": "-"
+        },
+        {
+          "selector": "initWithParentView:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x26bbe0",
+          "kind": "-"
+        },
+        {
+          "selector": "start",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26bc64",
+          "kind": "-"
+        },
+        {
+          "selector": "stop",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26bd8c",
+          "kind": "-"
+        },
+        {
+          "selector": "adjustLayoutToInterfaceOrientation:",
+          "type_encoding": "v24@0:8q16",
+          "implementation": "0x26bef0",
+          "kind": "-"
+        },
+        {
+          "selector": "layoutPreviewLayer",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26c1ac",
+          "kind": "-"
+        },
+        {
+          "selector": "createVideoDataOutput",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26c40c",
+          "kind": "-"
+        },
+        {
+          "selector": "createVideoFileOutput",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26c950",
+          "kind": "-"
+        },
+        {
+          "selector": "createCaptureOutput",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26cc48",
+          "kind": "-"
+        },
+        {
+          "selector": "createCustomVideoPreview",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26cc9c",
+          "kind": "-"
+        },
+        {
+          "selector": "pixelBufferFromCGImage:",
+          "type_encoding": "^{__CVBuffer=}24@0:8^{CGImage=}16",
+          "implementation": "0x26ccf4",
+          "kind": "-"
+        },
+        {
+          "selector": "captureOutput:didOutputSampleBuffer:fromConnection:",
+          "type_encoding": "v40@0:8@16^{opaqueCMSampleBuffer=}24@32",
+          "implementation": "0x26cefc",
+          "kind": "-"
+        },
+        {
+          "selector": "updateOrientation",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26d66c",
+          "kind": "-"
+        },
+        {
+          "selector": "saveVideo",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x26d740",
+          "kind": "-"
+        },
+        {
+          "selector": "videoFileURL",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26d794",
+          "kind": "-"
+        },
+        {
+          "selector": "videoFileString",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26d844",
+          "kind": "-"
+        },
+        {
+          "selector": "grayscaleMode",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x26d89c",
+          "kind": "-"
+        },
+        {
+          "selector": "setGrayscaleMode:",
+          "type_encoding": "v20@0:8B16",
+          "implementation": "0x26d8ac",
+          "kind": "-"
+        },
+        {
+          "selector": "customPreviewLayer",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26d8bc",
+          "kind": "-"
+        },
+        {
+          "selector": "setCustomPreviewLayer:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26d8cc",
+          "kind": "-"
+        },
+        {
+          "selector": "videoDataOutput",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26d8d8",
+          "kind": "-"
+        },
+        {
+          "selector": "setVideoDataOutput:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26d8e8",
+          "kind": "-"
+        },
+        {
+          "selector": "recordVideo",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x26d8f4",
+          "kind": "-"
+        },
+        {
+          "selector": "setRecordVideo:",
+          "type_encoding": "v20@0:8B16",
+          "implementation": "0x26d904",
+          "kind": "-"
+        },
+        {
+          "selector": "rotateVideo",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x26d914",
+          "kind": "-"
+        },
+        {
+          "selector": "setRotateVideo:",
+          "type_encoding": "v20@0:8B16",
+          "implementation": "0x26d924",
+          "kind": "-"
+        },
+        {
+          "selector": "recordAssetWriterInput",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26d934",
+          "kind": "-"
+        },
+        {
+          "selector": "setRecordAssetWriterInput:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26d944",
+          "kind": "-"
+        },
+        {
+          "selector": "recordPixelBufferAdaptor",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26d950",
+          "kind": "-"
+        },
+        {
+          "selector": "setRecordPixelBufferAdaptor:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26d960",
+          "kind": "-"
+        },
+        {
+          "selector": "recordAssetWriter",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x26d96c",
+          "kind": "-"
+        },
+        {
+          "selector": "setRecordAssetWriter:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x26d97c",
+          "kind": "-"
+        }
+      ],
+      "superclass": "CvAbstractCamera",
+      "properties": [
+        {
+          "name": "customPreviewLayer",
+          "attributes": "T@\"CALayer\",&,N,VcustomPreviewLayer"
+        },
+        {
+          "name": "videoDataOutput",
+          "attributes": "T@\"AVCaptureVideoDataOutput\",&,N,VvideoDataOutput"
+        },
+        {
+          "name": "delegate",
+          "attributes": "T@\"<CvVideoCameraDelegate>\",W,N"
+        },
+        {
+          "name": "grayscaleMode",
+          "attributes": "TB,N,VgrayscaleMode"
+        },
+        {
+          "name": "recordVideo",
+          "attributes": "TB,N,VrecordVideo"
+        },
+        {
+          "name": "rotateVideo",
+          "attributes": "TB,N,VrotateVideo"
+        },
+        {
+          "name": "recordAssetWriterInput",
+          "attributes": "T@\"AVAssetWriterInput\",&,N,VrecordAssetWriterInput"
+        },
+        {
+          "name": "recordPixelBufferAdaptor",
+          "attributes": "T@\"AVAssetWriterInputPixelBufferAdaptor\",&,N,VrecordPixelBufferAdaptor"
+        },
+        {
+          "name": "recordAssetWriter",
+          "attributes": "T@\"AVAssetWriter\",&,N,VrecordAssetWriter"
+        },
+        {
+          "name": "hash",
+          "attributes": "TQ,R"
+        },
+        {
+          "name": "superclass",
+          "attributes": "T#,R"
+        },
+        {
+          "name": "description",
+          "attributes": "T@\"NSString\",R,C"
+        },
+        {
+          "name": "debugDescription",
+          "attributes": "T@\"NSString\",R,C"
+        }
+      ],
+      "ivars": [
+        {
+          "name": "videoDataOutput",
+          "type_encoding": "@\"AVCaptureVideoDataOutput\"",
+          "offset": 24,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "videoDataOutputQueue",
+          "type_encoding": "@\"NSObject<OS_dispatch_queue>\"",
+          "offset": 32,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "customPreviewLayer",
+          "type_encoding": "@\"CALayer\"",
+          "offset": 40,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "lastSampleTime",
+          "type_encoding": "{?=\"value\"q\"timescale\"i\"flags\"I\"epoch\"q}",
+          "offset": 48,
+          "alignment_exponent": 2,
+          "size": 24
+        },
+        {
+          "name": "recordingCountDown",
+          "type_encoding": "i",
+          "offset": 72,
+          "alignment_exponent": 2,
+          "size": 4
+        },
+        {
+          "name": "_delegate",
+          "type_encoding": "@\"<CvVideoCameraDelegate>\"",
+          "offset": 80,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "grayscaleMode",
+          "type_encoding": "B",
+          "offset": 88,
+          "alignment_exponent": 0,
+          "size": 1
+        },
+        {
+          "name": "recordVideo",
+          "type_encoding": "B",
+          "offset": 89,
+          "alignment_exponent": 0,
+          "size": 1
+        },
+        {
+          "name": "rotateVideo",
+          "type_encoding": "B",
+          "offset": 90,
+          "alignment_exponent": 0,
+          "size": 1
+        },
+        {
+          "name": "recordAssetWriterInput",
+          "type_encoding": "@\"AVAssetWriterInput\"",
+          "offset": 96,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "recordPixelBufferAdaptor",
+          "type_encoding": "@\"AVAssetWriterInputPixelBufferAdaptor\"",
+          "offset": 104,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "recordAssetWriter",
+          "type_encoding": "@\"AVAssetWriter\"",
+          "offset": 112,
+          "alignment_exponent": 3,
+          "size": 8
+        }
+      ],
+      "protocols": [
+        "AVCaptureVideoDataOutputSampleBufferDelegate"
+      ]
+    },
+    {
+      "name": "VZERootListController",
+      "methods": [
+        {
+          "selector": "viewDidLoad",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x60ec70",
+          "kind": "-"
+        },
+        {
+          "selector": "performUserSpaceReboot",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x60ecd0",
+          "kind": "-"
+        }
+      ],
+      "superclass": "FoxPrefsRootListController",
+      "properties": [],
+      "ivars": [],
+      "protocols": []
+    },
+    {
+      "name": "VZETweaksController",
+      "methods": [],
+      "superclass": "FoxTweaksRootListController",
+      "properties": [],
+      "ivars": [],
+      "protocols": []
+    },
+    {
+      "name": "FacesViewController",
+      "methods": [
+        {
+          "selector": "viewDidLoad",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x60ed98",
+          "kind": "-"
+        },
+        {
+          "selector": "viewWillAppear:",
+          "type_encoding": "v20@0:8B16",
+          "implementation": "0x60f2f0",
+          "kind": "-"
+        },
+        {
+          "selector": "loadFaces",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x60f338",
+          "kind": "-"
+        },
+        {
+          "selector": "didEnrollFace",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x60f4b4",
+          "kind": "-"
+        },
+        {
+          "selector": "showAddFaceScreen:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x60f4b8",
+          "kind": "-"
+        },
+        {
+          "selector": "collectionView:numberOfItemsInSection:",
+          "type_encoding": "q32@0:8@16q24",
+          "implementation": "0x60f5b8",
+          "kind": "-"
+        },
+        {
+          "selector": "collectionView:cellForItemAtIndexPath:",
+          "type_encoding": "@32@0:8@16@24",
+          "implementation": "0x60f5c8",
+          "kind": "-"
+        },
+        {
+          "selector": "deleteFace:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x60f680",
+          "kind": "-"
+        },
+        {
+          "selector": "showRecogniseFace:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x60f864",
+          "kind": "-"
+        },
+        {
+          "selector": "facesCollectionView",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x60f868",
+          "kind": "-"
+        },
+        {
+          "selector": "setFacesCollectionView:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x60f878",
+          "kind": "-"
+        },
+        {
+          "selector": ".cxx_destruct",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x60f88c",
+          "kind": "-"
+        }
+      ],
+      "superclass": "PSViewController",
+      "properties": [
+        {
+          "name": "facesCollectionView",
+          "attributes": "T@\"UICollectionView\",&,N,V_facesCollectionView"
+        },
+        {
+          "name": "hash",
+          "attributes": "TQ,R"
+        },
+        {
+          "name": "superclass",
+          "attributes": "T#,R"
+        },
+        {
+          "name": "description",
+          "attributes": "T@\"NSString\",R,C"
+        },
+        {
+          "name": "debugDescription",
+          "attributes": "T@\"NSString\",R,C"
+        }
+      ],
+      "ivars": [
+        {
+          "name": "faces",
+          "type_encoding": "@\"NSArray\"",
+          "offset": 8,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_facesCollectionView",
+          "type_encoding": "@\"UICollectionView\"",
+          "offset": 16,
+          "alignment_exponent": 3,
+          "size": 8
+        }
+      ],
+      "protocols": [
+        "UICollectionViewDelegate",
+        "UICollectionViewDataSource",
+        "UICollectionViewDelegateFlowLayout",
+        "FaceCollectionViewCellDelegate",
+        "AddFaceViewControllerDelegate"
+      ]
+    },
+    {
+      "name": "FaceCollectionViewCell",
+      "methods": [
+        {
+          "selector": "setFace:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x60f8cc",
+          "kind": "-"
+        },
+        {
+          "selector": "initWithFrame:",
+          "type_encoding": "@48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16",
+          "implementation": "0x60f948",
+          "kind": "-"
+        },
+        {
+          "selector": "deleteFace:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x6101f0",
+          "kind": "-"
+        },
+        {
+          "selector": "delegate",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x610230",
+          "kind": "-"
+        },
+        {
+          "selector": "setDelegate:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x610240",
+          "kind": "-"
+        },
+        {
+          "selector": "imageView",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x610254",
+          "kind": "-"
+        },
+        {
+          "selector": "setImageView:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x610264",
+          "kind": "-"
+        },
+        {
+          "selector": "deleteButton",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x610278",
+          "kind": "-"
+        },
+        {
+          "selector": "setDeleteButton:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x610288",
+          "kind": "-"
+        },
+        {
+          "selector": ".cxx_destruct",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x61029c",
+          "kind": "-"
+        }
+      ],
+      "superclass": "UICollectionViewCell",
+      "properties": [
+        {
+          "name": "delegate",
+          "attributes": "T@\"<FaceCollectionViewCellDelegate>\",&,N,V_delegate"
+        },
+        {
+          "name": "imageView",
+          "attributes": "T@\"UIImageView\",&,N,V_imageView"
+        },
+        {
+          "name": "deleteButton",
+          "attributes": "T@\"UIButton\",&,N,V_deleteButton"
+        }
+      ],
+      "ivars": [
+        {
+          "name": "currentFace",
+          "type_encoding": "@\"VZFace\"",
+          "offset": 8,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_delegate",
+          "type_encoding": "@\"<FaceCollectionViewCellDelegate>\"",
+          "offset": 16,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_imageView",
+          "type_encoding": "@\"UIImageView\"",
+          "offset": 24,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_deleteButton",
+          "type_encoding": "@\"UIButton\"",
+          "offset": 32,
+          "alignment_exponent": 3,
+          "size": 8
+        }
+      ],
+      "protocols": []
+    },
+    {
+      "name": "AddFaceViewController",
+      "methods": [
+        {
+          "selector": "initWithDelegate:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x610304",
+          "kind": "-"
+        },
+        {
+          "selector": "viewDidLoad",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x610384",
+          "kind": "-"
+        },
+        {
+          "selector": "viewWillAppear:",
+          "type_encoding": "v20@0:8B16",
+          "implementation": "0x6112ec",
+          "kind": "-"
+        },
+        {
+          "selector": "viewDidDisappear:",
+          "type_encoding": "v20@0:8B16",
+          "implementation": "0x6113e4",
+          "kind": "-"
+        },
+        {
+          "selector": "configureSession",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x611474",
+          "kind": "-"
+        },
+        {
+          "selector": "captureOutput:didOutputSampleBuffer:fromConnection:",
+          "type_encoding": "v40@0:8@16^{opaqueCMSampleBuffer=}24@32",
+          "implementation": "0x611970",
+          "kind": "-"
+        },
+        {
+          "selector": "showAlertWithTitle:message:cancelText:cb:",
+          "type_encoding": "v48@0:8@16@24@32@?40",
+          "implementation": "0x611dd4",
+          "kind": "-"
+        },
+        {
+          "selector": "dismiss:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x612028",
+          "kind": "-"
+        },
+        {
+          "selector": "saveFace:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x612034",
+          "kind": "-"
+        },
+        {
+          "selector": "session",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x612148",
+          "kind": "-"
+        },
+        {
+          "selector": "setSession:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x612158",
+          "kind": "-"
+        },
+        {
+          "selector": "sessionQueue",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x61216c",
+          "kind": "-"
+        },
+        {
+          "selector": "setSessionQueue:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x61217c",
+          "kind": "-"
+        },
+        {
+          "selector": "previewView",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x612190",
+          "kind": "-"
+        },
+        {
+          "selector": "setPreviewView:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x6121a0",
+          "kind": "-"
+        },
+        {
+          "selector": "captionLabel",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6121b4",
+          "kind": "-"
+        },
+        {
+          "selector": "setCaptionLabel:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x6121c4",
+          "kind": "-"
+        },
+        {
+          "selector": "saveButton",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6121d8",
+          "kind": "-"
+        },
+        {
+          "selector": "setSaveButton:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x6121e8",
+          "kind": "-"
+        },
+        {
+          "selector": ".cxx_destruct",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x6121fc",
+          "kind": "-"
+        }
+      ],
+      "superclass": "UIViewController",
+      "properties": [
+        {
+          "name": "session",
+          "attributes": "T@\"AVCaptureSession\",&,N,V_session"
+        },
+        {
+          "name": "sessionQueue",
+          "attributes": "T@\"NSObject<OS_dispatch_queue>\",&,N,V_sessionQueue"
+        },
+        {
+          "name": "previewView",
+          "attributes": "T@\"CameraPreviewView\",&,N,V_previewView"
+        },
+        {
+          "name": "captionLabel",
+          "attributes": "T@\"UILabel\",&,N,V_captionLabel"
+        },
+        {
+          "name": "saveButton",
+          "attributes": "T@\"UIButton\",&,N,V_saveButton"
+        },
+        {
+          "name": "hash",
+          "attributes": "TQ,R"
+        },
+        {
+          "name": "superclass",
+          "attributes": "T#,R"
+        },
+        {
+          "name": "description",
+          "attributes": "T@\"NSString\",R,C"
+        },
+        {
+          "name": "debugDescription",
+          "attributes": "T@\"NSString\",R,C"
+        }
+      ],
+      "ivars": [
+        {
+          "name": "croppedFaceImage",
+          "type_encoding": "@\"CIImage\"",
+          "offset": 8,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "lastFaceFullImage",
+          "type_encoding": "@\"CIImage\"",
+          "offset": 16,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "delegate",
+          "type_encoding": "@\"<AddFaceViewControllerDelegate>\"",
+          "offset": 24,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_session",
+          "type_encoding": "@\"AVCaptureSession\"",
+          "offset": 32,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_sessionQueue",
+          "type_encoding": "@\"NSObject<OS_dispatch_queue>\"",
+          "offset": 40,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_previewView",
+          "type_encoding": "@\"CameraPreviewView\"",
+          "offset": 48,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_captionLabel",
+          "type_encoding": "@\"UILabel\"",
+          "offset": 56,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_saveButton",
+          "type_encoding": "@\"UIButton\"",
+          "offset": 64,
+          "alignment_exponent": 3,
+          "size": 8
+        }
+      ],
+      "protocols": [
+        "AVCaptureVideoDataOutputSampleBufferDelegate"
+      ]
+    },
+    {
+      "name": "CameraPreviewView",
+      "methods": [
+        {
+          "selector": "session",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6122c0",
+          "kind": "-"
+        },
+        {
+          "selector": "setSession:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x612304",
+          "kind": "-"
+        },
+        {
+          "selector": "layerClass",
+          "type_encoding": "#16@0:8",
+          "implementation": "0x6122b4",
+          "kind": "+"
+        }
+      ],
+      "superclass": "UIView",
+      "properties": [
+        {
+          "name": "session",
+          "attributes": "T@\"AVCaptureSession\",&,N"
+        }
+      ],
+      "ivars": [],
+      "protocols": []
+    },
+    {
+      "name": "VZManager",
+      "methods": [
+        {
+          "selector": "loadModelsIfNeeded",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x612404",
+          "kind": "-"
+        },
+        {
+          "selector": "extractFaceFromImage:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x612534",
+          "kind": "-"
+        },
+        {
+          "selector": "enrollFaceImage:fullSizeImage:",
+          "type_encoding": "B32@0:8@16@24",
+          "implementation": "0x6125e0",
+          "kind": "-"
+        },
+        {
+          "selector": "enrollFace:",
+          "type_encoding": "B24@0:8@16",
+          "implementation": "0x6127ac",
+          "kind": "-"
+        },
+        {
+          "selector": "hasEnrolledFaces",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x612990",
+          "kind": "-"
+        },
+        {
+          "selector": "getEnrolledFaces",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6129e4",
+          "kind": "-"
+        },
+        {
+          "selector": "deleteEnrolledFace:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x612bf8",
+          "kind": "-"
+        },
+        {
+          "selector": "isFaceRecognised:",
+          "type_encoding": "B24@0:8@16",
+          "implementation": "0x612ef8",
+          "kind": "-"
+        },
+        {
+          "selector": "getBestMatchForFace:croppedFace:",
+          "type_encoding": "@32@0:8@16^@24",
+          "implementation": "0x612f3c",
+          "kind": "-"
+        },
+        {
+          "selector": "activateRetinaFlash",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x6131b8",
+          "kind": "-"
+        },
+        {
+          "selector": "disableRetinaFlash",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x613474",
+          "kind": "-"
+        },
+        {
+          "selector": "resizeCIImage:scale:",
+          "type_encoding": "@28@0:8@16f24",
+          "implementation": "0x613688",
+          "kind": "-"
+        },
+        {
+          "selector": "authenticateFace:",
+          "type_encoding": "v24@0:8@?16",
+          "implementation": "0x613824",
+          "kind": "-"
+        },
+        {
+          "selector": "authenticateFaceReturningImage:",
+          "type_encoding": "v24@0:8@?16",
+          "implementation": "0x6138f4",
+          "kind": "-"
+        },
+        {
+          "selector": "startCamera",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x6139f4",
+          "kind": "-"
+        },
+        {
+          "selector": "stopCamera",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x613a3c",
+          "kind": "-"
+        },
+        {
+          "selector": "prepareCameraSession",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x613ae8",
+          "kind": "-"
+        },
+        {
+          "selector": "switchCamera",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x613eb0",
+          "kind": "-"
+        },
+        {
+          "selector": "captureOutput:didOutputSampleBuffer:fromConnection:",
+          "type_encoding": "v40@0:8@16^{opaqueCMSampleBuffer=}24@32",
+          "implementation": "0x614210",
+          "kind": "-"
+        },
+        {
+          "selector": "isFaceReal:",
+          "type_encoding": "B24@0:8@16",
+          "implementation": "0x614404",
+          "kind": "-"
+        },
+        {
+          "selector": "boostExposurePreviewIfRequired:",
+          "type_encoding": "v24@0:8^{opaqueCMSampleBuffer=}16",
+          "implementation": "0x6144c0",
+          "kind": "-"
+        },
+        {
+          "selector": "hasLoadedModels",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x614954",
+          "kind": "-"
+        },
+        {
+          "selector": "setHasLoadedModels:",
+          "type_encoding": "v20@0:8B16",
+          "implementation": "0x61495c",
+          "kind": "-"
+        },
+        {
+          "selector": "useAntiSpoofing",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x614964",
+          "kind": "-"
+        },
+        {
+          "selector": "setUseAntiSpoofing:",
+          "type_encoding": "v20@0:8B16",
+          "implementation": "0x61496c",
+          "kind": "-"
+        },
+        {
+          "selector": "isAuthenticating",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x614974",
+          "kind": "-"
+        },
+        {
+          "selector": "setIsAuthenticating:",
+          "type_encoding": "v20@0:8B16",
+          "implementation": "0x61497c",
+          "kind": "-"
+        },
+        {
+          "selector": "useFlash",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x614984",
+          "kind": "-"
+        },
+        {
+          "selector": "setUseFlash:",
+          "type_encoding": "v20@0:8B16",
+          "implementation": "0x61498c",
+          "kind": "-"
+        },
+        {
+          "selector": "session",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x614994",
+          "kind": "-"
+        },
+        {
+          "selector": "setSession:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x61499c",
+          "kind": "-"
+        },
+        {
+          "selector": "flashView",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6149a8",
+          "kind": "-"
+        },
+        {
+          "selector": "setFlashView:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x6149b0",
+          "kind": "-"
+        },
+        {
+          "selector": "dataOutputQueue",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6149bc",
+          "kind": "-"
+        },
+        {
+          "selector": "setDataOutputQueue:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x6149c4",
+          "kind": "-"
+        },
+        {
+          "selector": "currentDevice",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x6149d0",
+          "kind": "-"
+        },
+        {
+          "selector": "setCurrentDevice:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x6149d8",
+          "kind": "-"
+        },
+        {
+          "selector": "didProcessFrame",
+          "type_encoding": "@?16@0:8",
+          "implementation": "0x6149e4",
+          "kind": "-"
+        },
+        {
+          "selector": "setDidProcessFrame:",
+          "type_encoding": "v24@0:8@?16",
+          "implementation": "0x6149ec",
+          "kind": "-"
+        },
+        {
+          "selector": ".cxx_destruct",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x6149f4",
+          "kind": "-"
+        },
+        {
+          "selector": "sharedInstance",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x612368",
+          "kind": "+"
+        }
+      ],
+      "superclass": "NSObject",
+      "properties": [
+        {
+          "name": "hasLoadedModels",
+          "attributes": "TB,N,V_hasLoadedModels"
+        },
+        {
+          "name": "useAntiSpoofing",
+          "attributes": "TB,N,V_useAntiSpoofing"
+        },
+        {
+          "name": "isAuthenticating",
+          "attributes": "TB,N,V_isAuthenticating"
+        },
+        {
+          "name": "useFlash",
+          "attributes": "TB,N,V_useFlash"
+        },
+        {
+          "name": "session",
+          "attributes": "T@\"AVCaptureSession\",&,N,V_session"
+        },
+        {
+          "name": "flashView",
+          "attributes": "T@\"UIView\",&,N,V_flashView"
+        },
+        {
+          "name": "dataOutputQueue",
+          "attributes": "T@\"NSObject<OS_dispatch_queue>\",&,N,V_dataOutputQueue"
+        },
+        {
+          "name": "currentDevice",
+          "attributes": "T@\"AVCaptureDevice\",&,N,V_currentDevice"
+        },
+        {
+          "name": "didProcessFrame",
+          "attributes": "T@?,C,N,V_didProcessFrame"
+        },
+        {
+          "name": "hash",
+          "attributes": "TQ,R"
+        },
+        {
+          "name": "superclass",
+          "attributes": "T#,R"
+        },
+        {
+          "name": "description",
+          "attributes": "T@\"NSString\",R,C"
+        },
+        {
+          "name": "debugDescription",
+          "attributes": "T@\"NSString\",R,C"
+        }
+      ],
+      "ivars": [
+        {
+          "name": "lastScreenBrightness",
+          "type_encoding": "d",
+          "offset": 8,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "currentCameraFrameNumber",
+          "type_encoding": "i",
+          "offset": 16,
+          "alignment_exponent": 2,
+          "size": 4
+        },
+        {
+          "name": "videoDataOutput",
+          "type_encoding": "@\"AVCaptureVideoDataOutput\"",
+          "offset": 24,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "dataOutputSynchronizer",
+          "type_encoding": "@\"AVCaptureDataOutputSynchronizer\"",
+          "offset": 32,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "faceSpoofer",
+          "type_encoding": "@\"MN3AntiSpoofer\"",
+          "offset": 40,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "currentAuthenticationBlock",
+          "type_encoding": "@?",
+          "offset": 48,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "authenticationStartTime",
+          "type_encoding": "d",
+          "offset": 56,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_hasLoadedModels",
+          "type_encoding": "B",
+          "offset": 64,
+          "alignment_exponent": 0,
+          "size": 1
+        },
+        {
+          "name": "_useAntiSpoofing",
+          "type_encoding": "B",
+          "offset": 65,
+          "alignment_exponent": 0,
+          "size": 1
+        },
+        {
+          "name": "_isAuthenticating",
+          "type_encoding": "B",
+          "offset": 66,
+          "alignment_exponent": 0,
+          "size": 1
+        },
+        {
+          "name": "_useFlash",
+          "type_encoding": "B",
+          "offset": 67,
+          "alignment_exponent": 0,
+          "size": 1
+        },
+        {
+          "name": "_session",
+          "type_encoding": "@\"AVCaptureSession\"",
+          "offset": 72,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_flashView",
+          "type_encoding": "@\"UIView\"",
+          "offset": 80,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_dataOutputQueue",
+          "type_encoding": "@\"NSObject<OS_dispatch_queue>\"",
+          "offset": 88,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_currentDevice",
+          "type_encoding": "@\"AVCaptureDevice\"",
+          "offset": 96,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_didProcessFrame",
+          "type_encoding": "@?",
+          "offset": 104,
+          "alignment_exponent": 3,
+          "size": 8
+        }
+      ],
+      "protocols": [
+        "AVCaptureVideoDataOutputSampleBufferDelegate"
+      ]
+    },
+    {
+      "name": "FaceNet",
+      "methods": [
+        {
+          "selector": "fixNilCGimage:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x6155dc",
+          "kind": "+"
+        },
+        {
+          "selector": "convertImageToBGRMat:",
+          "type_encoding": "{Mat=iiii****^{MatAllocator}^{UMatData}{MatSize=^i}{MatStep=^Q[2Q]}}24@0:8@16",
+          "implementation": "0x615704",
+          "kind": "+"
+        },
+        {
+          "selector": "doesFaceMatch:withFace:",
+          "type_encoding": "B32@0:8@16@24",
+          "implementation": "0x6158dc",
+          "kind": "+"
+        },
+        {
+          "selector": "doesFaceMatch:withVector:",
+          "type_encoding": "B32@0:8@16@24",
+          "implementation": "0x615b40",
+          "kind": "+"
+        },
+        {
+          "selector": "extractFaceFeatureVector:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x615ec0",
+          "kind": "+"
+        },
+        {
+          "selector": "loadNeuralNetwork:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x61609c",
+          "kind": "+"
+        },
+        {
+          "selector": "convertImageToGray:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x616164",
+          "kind": "+"
+        },
+        {
+          "selector": "laplacian:",
+          "type_encoding": "i24@0:8@16",
+          "implementation": "0x6162ec",
+          "kind": "+"
+        }
+      ],
+      "superclass": "NSObject",
+      "properties": [],
+      "ivars": [],
+      "protocols": []
+    },
+    {
+      "name": "MTCNNFaceDetector",
+      "methods": [
+        {
+          "selector": "loadNeuralNetwork:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x61996c",
+          "kind": "+"
+        },
+        {
+          "selector": "fixNilCGimage:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x619a34",
+          "kind": "+"
+        },
+        {
+          "selector": "convertImageToBGRMat:",
+          "type_encoding": "{Mat=iiii****^{MatAllocator}^{UMatData}{MatSize=^i}{MatStep=^Q[2Q]}}24@0:8@16",
+          "implementation": "0x619b5c",
+          "kind": "+"
+        },
+        {
+          "selector": "getCroppedFace:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x619d34",
+          "kind": "+"
+        }
+      ],
+      "superclass": "NSObject",
+      "properties": [],
+      "ivars": [],
+      "protocols": []
+    },
+    {
+      "name": "MN3AntiSpoofer",
+      "methods": [
+        {
+          "selector": "init",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x61c328",
+          "kind": "-"
+        },
+        {
+          "selector": "isFaceReal:",
+          "type_encoding": "B24@0:8@16",
+          "implementation": "0x61c4cc",
+          "kind": "-"
+        },
+        {
+          "selector": ".cxx_destruct",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x61c76c",
+          "kind": "-"
+        }
+      ],
+      "superclass": "NSObject",
+      "properties": [],
+      "ivars": [
+        {
+          "name": "spoofScores",
+          "type_encoding": "@\"NSMutableArray\"",
+          "offset": 8,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "vnModel",
+          "type_encoding": "@\"VNCoreMLModel\"",
+          "offset": 16,
+          "alignment_exponent": 3,
+          "size": 8
+        }
+      ],
+      "protocols": []
+    },
+    {
+      "name": "VZFace",
+      "methods": [
+        {
+          "selector": "initWithFeatureVector:fullSizeImage:",
+          "type_encoding": "@32@0:8@16@24",
+          "implementation": "0x61c79c",
+          "kind": "-"
+        },
+        {
+          "selector": "dictionaryRepresentation",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x61c880",
+          "kind": "-"
+        },
+        {
+          "selector": "fullImage",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x61caa8",
+          "kind": "-"
+        },
+        {
+          "selector": "setFullImage:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x61cab0",
+          "kind": "-"
+        },
+        {
+          "selector": "identifier",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x61cabc",
+          "kind": "-"
+        },
+        {
+          "selector": "setIdentifier:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x61cac4",
+          "kind": "-"
+        },
+        {
+          "selector": "featureVector",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x61cad0",
+          "kind": "-"
+        },
+        {
+          "selector": "setFeatureVector:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x61cad8",
+          "kind": "-"
+        },
+        {
+          "selector": ".cxx_destruct",
+          "type_encoding": "v16@0:8",
+          "implementation": "0x61cae4",
+          "kind": "-"
+        },
+        {
+          "selector": "faceFromDictionary:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x61c9a4",
+          "kind": "+"
+        }
+      ],
+      "superclass": "NSObject",
+      "properties": [
+        {
+          "name": "fullImage",
+          "attributes": "T@\"UIImage\",&,N,V_fullImage"
+        },
+        {
+          "name": "identifier",
+          "attributes": "T@\"NSString\",&,N,V_identifier"
+        },
+        {
+          "name": "featureVector",
+          "attributes": "T@\"NSArray\",&,N,V_featureVector"
+        }
+      ],
+      "ivars": [
+        {
+          "name": "_fullImage",
+          "type_encoding": "@\"UIImage\"",
+          "offset": 8,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_identifier",
+          "type_encoding": "@\"NSString\"",
+          "offset": 16,
+          "alignment_exponent": 3,
+          "size": 8
+        },
+        {
+          "name": "_featureVector",
+          "type_encoding": "@\"NSArray\"",
+          "offset": 24,
+          "alignment_exponent": 3,
+          "size": 8
+        }
+      ],
+      "protocols": []
+    },
+    {
+      "name": "VZPrefsManager",
+      "methods": [
+        {
+          "selector": "isTweak",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x61cb90",
+          "kind": "-"
+        },
+        {
+          "selector": "prefsPath",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x61cbfc",
+          "kind": "-"
+        },
+        {
+          "selector": "getPrefs",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x61cc88",
+          "kind": "-"
+        },
+        {
+          "selector": "setPrefsObject:forKey:",
+          "type_encoding": "v32@0:8@16@24",
+          "implementation": "0x61ccfc",
+          "kind": "-"
+        },
+        {
+          "selector": "removePrefsObjectForKey:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x61cdb8",
+          "kind": "-"
+        },
+        {
+          "selector": "prefsObjectForKey:",
+          "type_encoding": "@24@0:8@16",
+          "implementation": "0x61ce4c",
+          "kind": "-"
+        },
+        {
+          "selector": "savePrefs:",
+          "type_encoding": "B24@0:8@16",
+          "implementation": "0x61cec4",
+          "kind": "-"
+        },
+        {
+          "selector": "sharedInstance",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x61cb20",
+          "kind": "+"
+        }
+      ],
+      "superclass": "NSObject",
+      "properties": [],
+      "ivars": [],
+      "protocols": []
+    },
+    {
+      "name": "VZPasscodeManager",
+      "methods": [
+        {
+          "selector": "isNativePasscodeSet",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x61cfdc",
+          "kind": "-"
+        },
+        {
+          "selector": "isPasscodeSet",
+          "type_encoding": "B16@0:8",
+          "implementation": "0x61d024",
+          "kind": "-"
+        },
+        {
+          "selector": "getPasscode",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x61d070",
+          "kind": "-"
+        },
+        {
+          "selector": "isPasscodeNumeric:",
+          "type_encoding": "B24@0:8@16",
+          "implementation": "0x61d130",
+          "kind": "-"
+        },
+        {
+          "selector": "setPasscode:",
+          "type_encoding": "v24@0:8@16",
+          "implementation": "0x61d1cc",
+          "kind": "-"
+        },
+        {
+          "selector": "changePasscodeFrom:to:outError:",
+          "type_encoding": "B40@0:8@16@24^@32",
+          "implementation": "0x61d294",
+          "kind": "-"
+        },
+        {
+          "selector": "doesPasscodeMatch:",
+          "type_encoding": "B24@0:8@16",
+          "implementation": "0x61d2b0",
+          "kind": "-"
+        },
+        {
+          "selector": "encryptData:key:iv:",
+          "type_encoding": "@40@0:8@16@24@32",
+          "implementation": "0x61d318",
+          "kind": "-"
+        },
+        {
+          "selector": "decryptData:key:iv:",
+          "type_encoding": "@40@0:8@16@24@32",
+          "implementation": "0x61d4c0",
+          "kind": "-"
+        },
+        {
+          "selector": "sharedInstance",
+          "type_encoding": "@16@0:8",
+          "implementation": "0x61cf6c",
+          "kind": "+"
+        }
+      ],
+      "superclass": "NSObject",
+      "properties": [],
+      "ivars": [],
+      "protocols": []
+    }
+  ],
+  "categories": [],
+  "errors": []
+}

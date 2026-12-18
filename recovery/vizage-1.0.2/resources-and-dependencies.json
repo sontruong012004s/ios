@@ -1,0 +1,208 @@
+{
+  "configuration_files": [
+    {
+      "path": "var\\jb\\Library\\libSandy\\vizage_profile.plist",
+      "keys": [
+        "Extensions",
+        "AllowedProcesses"
+      ]
+    },
+    {
+      "path": "var\\jb\\Library\\PreferenceLoader\\Preferences\\vizagesettings.plist",
+      "keys": [
+        "entry"
+      ]
+    },
+    {
+      "path": "var\\jb\\Library\\PreferenceBundles\\vizagesettings.bundle\\custom_colors.plist",
+      "keys": [
+        "items",
+        "title"
+      ]
+    },
+    {
+      "path": "var\\jb\\Library\\PreferenceBundles\\vizagesettings.bundle\\Info.plist",
+      "keys": [
+        "CFBundleShortVersionString",
+        "CFBundleIdentifier",
+        "CFBundleSignature",
+        "CFBundleInfoDictionaryVersion",
+        "CFBundleDevelopmentRegion",
+        "CFBundleExecutable",
+        "CFBundlePackageType",
+        "CFBundleVersion",
+        "NSPrincipalClass"
+      ]
+    },
+    {
+      "path": "var\\jb\\Library\\PreferenceBundles\\vizagesettings.bundle\\my_tweaks.plist",
+      "keys": [
+        "bundle",
+        "hash",
+        "items",
+        "title"
+      ]
+    },
+    {
+      "path": "var\\jb\\Library\\PreferenceBundles\\vizagesettings.bundle\\Root.plist",
+      "keys": [
+        "items",
+        "title"
+      ]
+    },
+    {
+      "path": "var\\jb\\Library\\MobileSubstrate\\DynamicLibraries\\vizage.plist",
+      "keys": [
+        "Filter"
+      ]
+    },
+    {
+      "path": "var\\jb\\Library\\MobileSubstrate\\DynamicLibraries\\vizage_managed_conf.plist",
+      "keys": [
+        "Filter"
+      ]
+    },
+    {
+      "path": "var\\jb\\Library\\MobileSubstrate\\DynamicLibraries\\vizage_mediaserverd.plist",
+      "keys": [
+        "Filter"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "name": "det1.param",
+      "layers": 12,
+      "blobs": 13,
+      "layer_types": [
+        "Convolution",
+        "Input",
+        "PReLU",
+        "Pooling",
+        "Softmax",
+        "Split"
+      ],
+      "weights_present": true
+    },
+    {
+      "name": "det2.param",
+      "layers": 15,
+      "blobs": 16,
+      "layer_types": [
+        "Convolution",
+        "InnerProduct",
+        "Input",
+        "PReLU",
+        "Pooling",
+        "Softmax",
+        "Split"
+      ],
+      "weights_present": true
+    },
+    {
+      "name": "det3.param",
+      "layers": 20,
+      "blobs": 22,
+      "layer_types": [
+        "Convolution",
+        "Dropout",
+        "InnerProduct",
+        "Input",
+        "PReLU",
+        "Pooling",
+        "Softmax",
+        "Split"
+      ],
+      "weights_present": true
+    },
+    {
+      "name": "ncnn.param",
+      "layers": 160,
+      "blobs": 172,
+      "layer_types": [
+        "BatchNorm",
+        "BinaryOp",
+        "Convolution",
+        "ConvolutionDepthWise",
+        "InnerProduct",
+        "Input",
+        "PReLU",
+        "Split"
+      ],
+      "weights_present": true
+    }
+  ],
+  "linked_libraries": {
+    "vizage.dylib": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/System/Library/Frameworks/UIKit.framework/UIKit",
+      "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+      "/System/Library/Frameworks/CoreVideo.framework/CoreVideo",
+      "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+      "/System/Library/Frameworks/CoreImage.framework/CoreImage",
+      "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+      "/System/Library/Frameworks/AVFoundation.framework/AVFoundation",
+      "/System/Library/Frameworks/CoreML.framework/CoreML",
+      "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+      "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+      "/System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication",
+      "/System/Library/Frameworks/Security.framework/Security",
+      "@rpath/libfoxfortutils.dylib",
+      "@rpath/libsandy.dylib",
+      "/usr/lib/libMobileGestalt.dylib",
+      "/System/Library/PrivateFrameworks/SpringBoardUIServices.framework/SpringBoardUIServices",
+      "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+      "/usr/lib/libc++.1.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/Vision.framework/Vision"
+    ],
+    "vizage_managed_conf.dylib": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+      "/usr/lib/libc++.1.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "vizage_mediaserverd.dylib": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "@rpath/CydiaSubstrate.framework/CydiaSubstrate",
+      "/usr/lib/libc++.1.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "vizagesettings": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/System/Library/Frameworks/UIKit.framework/UIKit",
+      "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+      "/System/Library/Frameworks/CoreVideo.framework/CoreVideo",
+      "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+      "/System/Library/Frameworks/CoreImage.framework/CoreImage",
+      "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+      "/System/Library/Frameworks/AVFoundation.framework/AVFoundation",
+      "/System/Library/Frameworks/CoreML.framework/CoreML",
+      "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+      "/usr/lib/libMobileGestalt.dylib",
+      "@rpath/libfoxfortutils.dylib",
+      "/System/Library/PrivateFrameworks/Preferences.framework/Preferences",
+      "/usr/lib/libc++.1.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/Vision.framework/Vision"
+    ]
+  },
+  "build_evidence": {
+    "opencv": "4.5.0-pre",
+    "opencv_linkage": "static (embedded build string)",
+    "opencv_source_revision": "unknown",
+    "ncnn": "embedded symbols and model files; exact version unknown",
+    "original_compiler": "Apple clang 12.0.5.12050022 (embedded OpenCV build string)",
+    "note": "Third-party library build evidence does not identify all original tweak build settings."
+  }
+}
