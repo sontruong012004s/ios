@@ -29,22 +29,20 @@ SHA256: 22bc07718ea1d5488ba864bce986463ed2ad3af4827294a790ba6041d4c5ad39
 
 Package: com.foxfort.vizage
 Name: Vizage
-Description: Vizage - experimental Apply reboot mitigation
- Local 1.0.3 repack removes the Settings userspace reboot button.
- Not an official upstream release; device validation pending.
+Description: Unlock your device with your face
 Maintainer: FoxfortMobile
 Author: FoxfortMobile
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.1), preferenceloader, com.foxfort.foxforttools (>= 1.4.8)
 Conflicts: me.krit.lockdown, org.mr.lockdown, com.hackyouriphone.lockdown, com.wxhbts.lockdown, com.trappledestek.lockdown, net.cadoth.fakepass, com.foxfort.checkl0ck
-Icon: file:///var/jb/Library/PreferenceBundles/vizagesettings.bundle/icon@3x.png
+Icon: file:///Library/PreferenceBundles/vizagesettings.bundle/icon@3x.png
 Architecture: iphoneos-arm64
-Version: 1.0.3
+Version: 1.0.2
 Installed-Size: 36568
-Filename: ./com.foxfort.vizage_1.0.3_iphoneos-arm64.deb
-Size: 18118838
-MD5sum: 897cbebe503208e4742c81de5cc00540
-SHA256: bc3b3c80d9dc506643192e849e8e13836ac6c256030ea00872ceece8dd85098b
+Filename: ./com.foxfort.vizage_1.0.2_iphoneos-arm64.deb
+Size: 18118686
+MD5sum: be40e86a80fd7d685307e2db3381cbc8
+SHA256: 109976b3f51a0fba1091a7c072225ebc62a7f4d0b2631d15baad09be7426576a
 
 Package: com.opa334.crane
 Name: Crane
