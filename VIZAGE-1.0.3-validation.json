@@ -1,0 +1,22 @@
+{
+  "version": "1.0.3",
+  "status": "experimental mitigation; not device validated",
+  "reported_device": "iPhone 6s / iOS 15.8.8",
+  "dopamine_version": "not supplied",
+  "source_sha256": "109976b3f51a0fba1091a7c072225ebc62a7f4d0b2631d15baad09be7426576a",
+  "package_sha256": "bc3b3c80d9dc506643192e849e8e13836ac6c256030ea00872ceece8dd85098b",
+  "changed_payload_files": [
+    "var/jb/Library/PreferenceBundles/vizagesettings.bundle/Root.plist"
+  ],
+  "unchanged_payload_files": 73,
+  "binary_changes": 0,
+  "settings_values_and_notifications_preserved": true,
+  "removed_settings_action": "performUserSpaceReboot",
+  "retained_binary_method": "performUserSpaceReboot remains in the unmodified binary; only the plist entry point is removed",
+  "limitations": [
+    "Root cause of reported hang not established without logs.",
+    "Does not correct independent crashes, memory pressure or conflicts while loading the tweak.",
+    "Does not automatically restart SpringBoard or system daemons; full settings activation is not guaranteed.",
+    "Not advertised as the default APT upgrade."
+  ]
+}
